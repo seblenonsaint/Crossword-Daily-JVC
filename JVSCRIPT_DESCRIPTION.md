@@ -14,6 +14,7 @@ Un bouton « Mots du jour » apparaît à côté du titre du forum (« Forum Bla
 - Plus de 800 mots, sans répétition d'un jour à l'autre (un mot ne revient jamais avant 4 jours).
 - Tapez vos lettres. **Les accents comptent** (ÉTÉ n'est pas ETE) : touches mortes ou barre d'accents sous la grille. Un mot juste se verrouille tout seul.
 - Score simple et affiché : temps de jeu + 30 s par indice + 15 s par vérification. Plus bas = mieux.
+- **Grilles précédentes** : rejouez tous les anciens défis avec les flèches ‹ › (elles ne comptent pas dans la série).
 - Série de jours terminés, record et meilleur temps.
 - Bouton « Partager » : copie un résultat sans spoiler.
 
