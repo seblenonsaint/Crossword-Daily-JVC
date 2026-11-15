@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.1.0 — 2 063 nouveaux mots, rotation sans répétition rapprochée, mots composés
+- **Dictionnaire : 838 → 2 901 mots** (2 063 nouveaux, tous uniques, force 1 à 6, orthographe et indice vérifiés par `tests/v2.test.js`). Littérature, arts, histoire, sciences, médecine, droit, musique, géographie, vocabulaire soutenu, métiers, nature, expressions. 137 sont des **mots composés** (`ARC-EN-CIEL`, `SOUS-COTÉ`, `AUJOURD'HUI`, `LIEU-DIT`…).
+- **Nouvelle rotation (génération `d2` / algorithme `g2`) à partir du 16/11/2026.** Les mots sont rangés en 9 strates (longueur × palier). Chaque strate a son paquet mélangé de façon déterministe, découpé en tranches par blocs de 3 jours : un mot n'est « en jeu » qu'une fois par cycle, et un mot de la fin d'un paquet ne peut pas revenir dans la première partie du suivant. Dans un bloc, les jours sont rejoués dans l'ordre et les mots déjà posés sont retirés. Un mot resté en queue de tranche passe en tête au cycle suivant. Si les contraintes sont impossibles, trois paliers de secours (tranche du bloc → tranche la plus lointaine dans le temps → dictionnaire entier sans la tranche de la veille). Tout dépend **uniquement de la date** : jamais du joueur.
+- **Sélection multicritère** : parmi 3 grilles valides, on garde celle qui a le plus de mots, de croisements, la meilleure répartition des six forces, le moins de zones vides 3×3 et le plus de mots « de tête de paquet ». Limite de calcul : 12 essais par palier.
+- **Anciennes grilles strictement identiques** : avant le 16/11/2026, le moteur, le dictionnaire (838 mots) et les clés de stockage (`v03`, `v05`) sont inchangés. Les grilles du nouveau mode sont enregistrées sous `v06`. Stats, séries et chronos conservés. `GENERATIONS` permet d'ajouter plus tard une génération `d3` sans toucher aux précédentes.
+- **Mots composés** : forme lexicale (`lex`), lettres de la grille (`w`, accents conservés), forme normalisée (`key`) et forme affichée sont séparées. Les séparateurs ne prennent **aucune case** (`ARC-EN-CIEL` = 9 cases, indice « (3-2-4) »), un petit repère rouge marque la frontière dans la grille. **Coller** une réponse complète (« pomme de terre », « aujourd'hui ») répartit les lettres dans les cases ; rien n'est révélé.
+- **Listes de définitions plus aérées** : espace entre les définitions, numéros en couleur, séparateur léger, badge de force plus lisible, mot sélectionné marqué par une bordure colorée.
+- **Bouton flottant « Mots du jour » en bas à gauche supprimé** (il ne revient que si le bouton de la page est introuvable, ou avec `localStorage.setItem('cdj:floating','1')`).
+- Outils : `tools/check-words.js` (validation des listes `words/*.txt`), `tools/embed-words.js` (intégration dans le script), `tools/tune2.js` (réglage de la rotation). Mesures avant/après dans `tests/metrics-before.json` et `tests/metrics-after.json`.
+- L'ancienne version 1.0.0 est conservée dans `old/crossword-daily-jvc.v1.0.0.user.js`.
+
+## 0.10.0 — outils de test totalement masqués, aucun secret dans le script
+- **Plus aucun élément administratif dans l'interface publique** : le cadenas, le champ mot de passe et leurs textes n'existent plus dans le DOM. Les outils de test locaux ne sont créés qu'après une commande dédiée dans la console du navigateur.
+- **Plus aucun mot de passe, empreinte, sel ni dérivation de clé dans le script.** Les anciens mécanismes (0.7.x à 0.9.x) sont supprimés du stockage et n'ouvrent plus rien.
+- Les outils locaux agissent **uniquement sur le navigateur où ils sont ouverts** : ils ne donnent accès à aucune donnée d'autres joueurs. Session de 15 minutes d'inactivité, bouton « Fermer les outils », journal local des opérations sensibles (50 dernières, modifiable par l'utilisateur donc informatif).
+- Nouveau document `ARCHITECTURE.md` : étude de faisabilité de l'identification JVC, de la sauvegarde durable et d'une vraie administration (qui exige un serveur).
+
 ## 0.9.0 — accès administrateur protégé par mot de passe
 - Le mode testeur ne s'ouvre plus avec un simple drapeau `localStorage` : un **cadenas 🔒** discret, sous les statistiques, ouvre un champ **mot de passe**. Le script ne contient pas le mot de passe, seulement son **empreinte PBKDF2-SHA256 salée** (150 000 itérations).
 - Accès valable pour **l'onglet en cours** ; case « Rester connecté sur cet appareil » pour le mémoriser. Blocage de 30 s après 5 mauvais essais. Les jetons invalides sont supprimés. L'ancien drapeau `cdj:admin` (0.7.x) n'ouvre plus rien.
