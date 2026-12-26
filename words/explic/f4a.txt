@@ -1,0 +1,280 @@
+LOGIQUE|Art de raisonner correctement : enchaîner des idées de façon cohérente, sans contradiction.|Si tous les chats sont des animaux et que Félix est un chat, Félix est un animal.
+MÉMOIRE|Capacité du cerveau à enregistrer, garder et retrouver des informations. En informatique : composant qui stocke des données.|
+ESPRIT|Siège de la pensée et de l'intelligence. Aussi : être surnaturel, fantôme. « Avoir de l'esprit » : faire preuve d'humour.|
+RAISON|Faculté de penser, de juger et de distinguer le vrai du faux. Aussi : motif d'un acte.|
+ÉCLIPSE|Moment où un astre en cache un autre. À l'éclipse de Soleil, la Lune passe devant lui ; à l'éclipse de Lune, la Terre la plonge dans son ombre.|
+BIBLIOTHÈQUE|Lieu où l'on peut consulter ou emprunter des livres. Aussi : meuble à étagères pour les ranger.|
+ESCRIME|Sport de combat où deux adversaires se touchent avec une arme à lame : épée, fleuret ou sabre.|
+MODÉRATEUR|Sur un forum, personne qui veille au respect des règles et supprime les messages interdits. Au sens général : celui qui tempère.|
+LABYRINTHE|Réseau de chemins où l'on se perd facilement. Le plus célèbre, dans la légende grecque, abritait le Minotaure.|
+SORCIER|Dans les contes, homme qui pratique la magie et jette des sorts. Au figuré : très habile.|
+POTION|Boisson aux pouvoirs magiques ou médicinaux. Dans Astérix, celle de Panoramix donne une force surhumaine.|
+DONJON|Tour principale d'un château fort, dernier refuge en cas d'attaque. Dans un jeu vidéo : souterrain rempli de monstres.|
+EXPÉRIENCE|Connaissance acquise en pratiquant. Aussi : essai scientifique pour vérifier une idée, ou points qui font progresser un personnage de jeu.|
+VIRTUEL|Qui n'existe pas dans le monde réel mais seulement en simulation ou sur écran, comme un monde de jeu vidéo.|
+MÉLODIE|Suite de notes qui forme un air qu'on peut chanter ou fredonner.|
+RYTHME|Façon dont les sons, les mouvements ou les événements se répartissent dans le temps : le battement régulier d'un morceau, d'un cœur…|
+CHORALE|Groupe de personnes qui chantent ensemble, souvent à plusieurs voix.|
+DÉTECTIVE|Personne qui mène des enquêtes pour découvrir la vérité. Sherlock Holmes est un détective de fiction.|
+ENQUÊTE|Recherche d'informations pour établir les faits : celle de la police sur un crime, ou d'un journaliste sur un sujet.|
+MOLÉCULE|Groupe d'atomes liés entre eux. L'eau est une molécule : deux atomes d'hydrogène et un d'oxygène (H2O).|
+GÈNE|Portion d'ADN qui contient une consigne pour fabriquer une protéine : c'est ainsi que se transmettent certains caractères, comme la couleur des yeux.|
+ALGÈBRE|Branche des mathématiques qui utilise des lettres pour représenter des nombres inconnus, afin de résoudre des équations.|Dans x + 3 = 5, on trouve x = 2.
+HYDROGÈNE|Plus léger de tous les éléments, de symbole H. Avec l'oxygène, il forme l'eau. C'est le combustible des étoiles.|
+GRAVITÉ|Force qui attire les corps les uns vers les autres. Sur Terre, elle nous maintient au sol et fait tomber les objets.|
+ÉLECTRICITÉ|Énergie produite par le déplacement de charges électriques (des électrons). Elle alimente nos lampes et nos appareils.|
+AIMANT|Objet qui attire le fer et certains métaux. Il possède un pôle nord et un pôle sud.|
+BATTERIE|Appareil qui stocke de l'énergie électrique pour la restituer plus tard. En musique : ensemble des percussions d'un groupe.|
+TÉLESCOPE|Instrument d'optique, avec lentilles et miroirs, qui permet d'observer des objets très lointains comme les astres.|
+MICROSCOPE|Instrument qui grossit les objets trop petits pour être vus à l'œil nu, comme les cellules ou les microbes.|
+FOSSILE|Reste ou trace d'un être vivant ancien conservé dans la roche : os, coquille, empreinte.|
+ÉVOLUTION|Transformation lente des espèces vivantes au fil des générations, expliquée par Darwin avec la sélection naturelle.|
+EMPIRE|Vaste territoire de plusieurs peuples, gouverné par un empereur : l'Empire romain, l'Empire de Napoléon.|
+CLÉOPÂTRE|Dernière reine d'Égypte antique (69-30 av. J.-C.), alliée de Jules César puis de Marc Antoine.|
+HERCULE|Héros de la mythologie romaine (Héraclès chez les Grecs), célèbre pour sa force et ses douze travaux.|
+ULYSSE|Roi d'Ithaque, héros rusé de l'Odyssée d'Homère. Il met dix ans à rentrer de la guerre de Troie.|
+CROISADE|Expédition militaire chrétienne, entre le XIe et le XIIIe siècle, pour reprendre Jérusalem aux musulmans.|
+STRASBOURG|Ville d'Alsace, au bord du Rhin, siège du Parlement européen et célèbre pour sa cathédrale.|
+PYRÉNÉES|Chaîne de montagnes entre la France et l'Espagne, qui culmine au pic d'Aneto. Elle abrite l'Andorre.|
+LOIRE|Plus long fleuve de France (1 006 km), bordé des châteaux de la Renaissance : Chambord, Chenonceau…|
+RHÔNE|Fleuve qui naît en Suisse (Valais), traverse Lyon et se jette dans la Méditerranée.|
+NORMANDIE|Région du nord-ouest de la France, célèbre pour son camembert, ses falaises et les plages du Débarquement du 6 juin 1944.|
+PROVENCE|Région du sud-est de la France, connue pour ses champs de lavande, ses cigales, son soleil et son accent.|
+ALSACE|Région de l'est de la France, à la frontière allemande, connue pour ses vins blancs, sa choucroute et ses maisons à colombages.|
+SAGESSE|Qualité de celui qui juge bien, agit avec prudence et mesure, grâce à l'expérience.|
+CHANCE|Hasard favorable : être au bon endroit au bon moment, sans l'avoir cherché. Synonyme : veine.|
+DESTIN|Suite d'événements censée être fixée à l'avance et que rien ne pourrait changer.|
+HONNEUR|Sentiment de sa propre dignité et respect de ses engagements. « Parole d'honneur » : promesse sacrée.|
+HASARD|Ce qui arrive sans cause connue ni volonté : tirer un dé, par exemple.|
+MYSTÈRE|Chose difficile à expliquer ou secrète, qui suscite la curiosité.|
+DELTA|Embouchure d'un fleuve qui se divise en plusieurs bras, en forme de triangle (comme la lettre grecque Δ). Celui du Nil est célèbre.|
+STEPPE|Grande plaine herbeuse et sèche, sans arbres, d'Asie centrale et d'Europe de l'Est.|
+TUNDRA|Plaine glacée des hautes latitudes, où seuls poussent mousses et lichens. On écrit aussi « toundra ».|
+EVEREST|Plus haut sommet du monde, à 8 849 m, dans l'Himalaya, entre le Népal et la Chine.|
+AMAZONE|Fleuve le plus puissant du monde, en Amérique du Sud, bordé de la plus grande forêt tropicale. Dans la mythologie : femme guerrière.|
+DANUBE|Deuxième plus long fleuve d'Europe, qui traverse dix pays, dont l'Autriche et la Hongrie, de l'Allemagne à la mer Noire.|
+TAMISE|Fleuve du sud de l'Angleterre qui traverse Londres, avec Big Ben et Tower Bridge sur ses rives.|
+ANDES|Longue chaîne de montagnes qui borde l'ouest de l'Amérique du Sud, de la Colombie au Chili.|
+SAHARA|Plus grand désert chaud du monde, qui couvre une grande partie du nord de l'Afrique.|
+ISLANDE|Île volcanique du nord de l'Atlantique, pays des geysers et des glaciers. Sa capitale est Reykjavik.|
+NORVÈGE|Pays de Scandinavie aux fjords célèbres. Sa capitale est Oslo.|
+AUTRICHE|Pays d'Europe centrale, pays des Alpes et de Mozart. Sa capitale est Vienne.|
+HONGRIE|Pays d'Europe centrale traversé par le Danube. Sa capitale est Budapest.|
+POLOGNE|Pays d'Europe de l'Est, à l'est de l'Allemagne. Sa capitale est Varsovie.|
+TURQUIE|Pays à cheval sur l'Europe et l'Asie, dont Istanbul est la plus grande ville. Sa capitale est Ankara.|
+TUNISIE|Pays d'Afrique du Nord, sur la Méditerranée, qui abrite les ruines de Carthage. Sa capitale est Tunis.|
+SÉNÉGAL|Pays d'Afrique de l'Ouest, sur l'Atlantique. Sa capitale est Dakar.|
+MADAGASCAR|Grande île de l'océan Indien, à l'est de l'Afrique, célèbre pour ses lémuriens et ses baobabs.|
+MOLIÈRE|Grand auteur de théâtre du XVIIe siècle (1622-1673), auteur de comédies comme Le Misanthrope, L'Avare et Tartuffe.|
+HUGO|Victor Hugo (1802-1885), écrivain français : Les Misérables, Notre-Dame de Paris, des poèmes aussi.|
+BALZAC|Honoré de Balzac (1799-1850), romancier français, auteur de La Comédie humaine, immense ensemble de romans sur la société de son temps.|
+VOLTAIRE|Philosophe des Lumières (1694-1778), auteur de Candide, défenseur de la tolérance et de la liberté d'expression.|
+CAMUS|Albert Camus (1913-1960), écrivain français, auteur de L'Étranger et de La Peste. Prix Nobel de littérature en 1957.|
+GOTHIQUE|Style d'architecture du Moyen Âge, aux voûtes sur croisées d'ogives et aux hauts vitraux, comme Notre-Dame de Paris.|
+FRESQUE|Peinture réalisée sur un mur dont l'enduit est encore frais, pour que la couleur s'y fixe. La Chapelle Sixtine en est un exemple.|
+MOSAÏQUE|Décor fait de petits morceaux de pierre, de verre ou de céramique, assemblés pour former une image. Typique de l'Antiquité romaine.|
+DYNASTIE|Suite de souverains issus d'une même famille : les Capétiens, les Bourbons, les pharaons d'une même lignée.|
+RÉPUBLIQUE|Régime politique où le pouvoir n'est pas héréditaire : les dirigeants sont choisis, souvent par élection. La France en est une.|
+TYRAN|Dirigeant qui prend le pouvoir ou l'exerce par la force, sans respecter la loi. Au figuré : personne autoritaire et cruelle.|
+OLYMPE|Montagne de Grèce où, selon la mythologie, vivaient les dieux, dont Zeus.|
+ILIADE|Poème d'Homère qui raconte un épisode de la guerre de Troie, notamment la colère d'Achille.|
+PHÉNIX|Oiseau mythique qui, après avoir brûlé, renaît de ses cendres. Symbole de renaissance.|
+ZÉNITH|Point du ciel situé à la verticale au-dessus de la tête de l'observateur. Au figuré : le sommet, l'apogée.|
+GEYSER|Source d'eau chaude qui jaillit par intermittence en un puissant jet de vapeur. Le mot vient d'un geyser islandais, Geysir.|
+ALLIAGE|Mélange de plusieurs métaux (ou d'un métal et d'un autre élément). L'acier est un alliage de fer et de carbone.|
+BRONZE|Alliage de cuivre et d'étain, qui a donné son nom à l'âge du bronze. Utilisé pour les statues et les cloches.|
+CUIVRE|Métal rougeâtre, bon conducteur de chaleur et d'électricité, qu'on trouve dans les fils électriques et les casseroles.|
+PLOMB|Métal gris, mou et très lourd, de symbole Pb. Il est toxique : on ne l'utilise plus dans les peintures ni les canalisations.|
+MERCURE|Métal liquide à température ambiante, toxique, de symbole Hg. Aussi : planète la plus proche du Soleil, et dieu messager romain.|
+SONNET|Poème de quatorze vers : deux quatrains puis deux tercets. Ronsard et Baudelaire en ont écrit.|
+ODE|Poème lyrique qui célèbre quelqu'un ou quelque chose, comme l'« Ode à la joie ».|
+SYNONYME|Mot de sens très proche d'un autre, qu'on peut souvent employer à sa place.|« Joli » et « beau » sont des synonymes.
+MONARCHIE|Régime politique dirigé par un roi ou une reine, dont le pouvoir se transmet en général dans la famille.|
+LOOT|Dans un jeu vidéo, butin laissé par un ennemi vaincu ou trouvé dans un coffre : armes, argent, équipements.|
+PATCH|Mise à jour qui corrige des erreurs ou ajuste l'équilibre d'un jeu ou d'un logiciel. Le mot signifie « rustine ».|
+PING|Temps (en millisecondes) qu'un signal met pour aller à un serveur et revenir. Plus il est bas, plus la connexion est réactive.|
+SKIN|Dans un jeu vidéo, apparence d'un personnage ou d'une arme, qui change l'aspect sans changer les capacités.|
+PERSIENNE|Volet extérieur composé de lames inclinées, qui laissent passer l'air et un peu de lumière.|
+TRAVERSIN|Long coussin cylindrique placé en travers du lit, sous l'oreiller, pour soutenir la tête.|
+MITAINE|Gant qui laisse les doigts à découvert, ou qui n'a qu'un compartiment pour les quatre doigts.|
+FENOUIL|Légume au bulbe blanc et à saveur d'anis, qu'on mange cru ou cuit. Ses graines parfument les plats.|
+TAPIOCA|Fécule tirée du manioc, vendue en petites perles, qu'on utilise pour épaissir les soupes ou faire des desserts.|
+LÉGUMINEUSE|Plante dont les graines poussent dans une gousse : haricot, lentille, pois, fève. Riche en protéines.|
+PROFITEROLE|Petit chou garni de glace à la vanille et nappé de chocolat chaud.|
+LANGOUSTE|Grand crustacé marin sans pinces, aux longues antennes, à la chair très recherchée. Ne pas confondre avec le homard.|
+CIBOULETTE|Herbe aromatique aux fines tiges vertes creuses, au goût d'oignon doux. On la coupe sur les omelettes et les salades.|
+SAFRAN|Épice dorée tirée de la fleur du crocus, la plus chère du monde, qui colore la paëlla et la bouillabaisse.|
+BÊCHE|Outil de jardinage à lame plate et manche droit, qu'on enfonce dans la terre avec le pied pour la retourner.|
+TENAILLES|Outil à deux branches articulées pour serrer, couper ou arracher, comme les clous.|
+SACOCHE|Sac à bandoulière, de cuir ou de toile, qui sert à porter des documents ou des outils.|
+RETRAIT|Action de retirer : prendre de l'argent à un distributeur, se retirer d'un lieu, recul d'une mer.|
+ALBATROS|Grand oiseau de mer aux ailes très longues (jusqu'à 3,5 m), qui plane des heures au-dessus des océans. Baudelaire en a fait un poème.|
+ANACONDA|Énorme serpent d'Amérique du Sud, non venimeux, qui étouffe ses proies. Il vit dans l'eau des marais.|
+BARRACUDA|Grand poisson de mer tropicale, au corps fuselé et aux dents très aiguës.|
+BLAIREAU|Mammifère nocturne trapu, au museau rayé de noir et blanc, qui vit dans un terrier. Aussi : pinceau de rasage.|
+BOUQUETIN|Chèvre sauvage de montagne, mâle aux grandes cornes recourbées, qu'on voit dans les Alpes.|
+CAIMAN|Reptile proche du crocodile, d'Amérique centrale et du Sud.|
+CHACAL|Mammifère sauvage proche du loup, qui se nourrit de proies et de charognes, d'Afrique et d'Asie.|
+CORMORAN|Gros oiseau marin noir, qui plonge pour attraper des poissons et sèche ses ailes écartées.|
+COYOTE|Mammifère sauvage proche du loup, d'Amérique du Nord, qui hurle la nuit.|
+ÉPERVIER|Petit rapace diurne, rapide, qui chasse les petits oiseaux dans les bois et les jardins.|
+ÉTOURNEAU|Oiseau noir tacheté, très sociable, qui forme en automne d'immenses nuées aux figures mouvantes.|
+FOURMILIER|Mammifère d'Amérique du Sud, au long museau sans dents et à la langue collante, qui se nourrit de fourmis et de termites.|
+IBIS|Grand oiseau échassier au bec long et courbé vers le bas. Il était sacré dans l'Égypte antique.|
+ORQUE|Grand dauphin noir et blanc, redoutable chasseur marin, parfois appelé « baleine tueuse ».|
+PIVERT|Oiseau au plumage vert qui frappe l'écorce des arbres de son bec pour y trouver des insectes.|
+ROSSIGNOL|Petit oiseau brun célèbre pour son chant mélodieux, surtout la nuit au printemps.|
+SALAMANDRE|Amphibien noir tacheté de jaune, qui vit dans les forêts humides. Elle sécrète un liquide irritant.|
+SCARABÉE|Coléoptère à carapace dure et brillante. Chez les Égyptiens, le scarabée sacré représentait la renaissance.|
+ALOÈS|Plante grasse aux feuilles épaisses et charnues, dont le gel soigne la peau, brûlures et coups de soleil.|
+ANÉMONE|Fleur printanière colorée. L'anémone de mer, elle, est un animal marin à tentacules, qui vit fixé aux rochers.|
+BRUYÈRE|Arbrisseau des landes aux petites fleurs roses ou violettes. Pipe en « bruyère » : fabriquée dans sa racine.|
+CAMÉLIA|Arbuste à belles fleurs roses, rouges ou blanches, qui fleurit en hiver ou au printemps. « La Dame aux camélias » est un roman de Dumas fils.|
+CAPUCINE|Fleur orangée, jaune ou rouge, dont les feuilles et les fleurs se mangent en salade, au goût poivré.|
+CHÂTAIGNIER|Grand arbre qui donne les châtaignes. Ne pas confondre avec le marronnier, dont les marrons ne se mangent pas.|
+CIPRÈS|Conifère élancé en forme de flamme, fréquent dans les pays chauds et les cimetières.|
+EDELWEISS|Petite fleur des hautes montagnes, blanche et couverte d'un duvet laineux. Symbole des Alpes.|
+ÉPICÉA|Conifère aux aiguilles piquantes, souvent choisi comme sapin de Noël.|
+GLYCINE|Plante grimpante aux grappes parfumées de fleurs mauves, qui orne souvent les façades.|
+HÊTRE|Grand arbre de forêt à écorce lisse et grise, qui donne les faines, ses petits fruits.|
+JACINTHE|Fleur de printemps, en grappe, très parfumée, qui pousse à partir d'un bulbe.|
+MAGNOLIA|Arbre ou arbuste aux grandes fleurs blanches ou roses, au printemps.|
+NÉNUPHAR|Plante aquatique aux larges feuilles rondes qui flottent et aux belles fleurs. Monet l'a peint dans ses « Nymphéas ».|
+PERVENCHE|Petite plante couverte de fleurs bleu-violet. « Pervenche » désigne aussi, familièrement, une contractuelle.|
+PRIMEVÈRE|Fleur qui annonce le printemps, jaune pâle ou colorée. Son nom veut dire « première du printemps ».|
+RHUBARBE|Plante dont on mange les longues tiges rouges, très acides, cuites en compote ou en tarte.|
+SEQUOIA|Conifère géant de Californie, parmi les plus grands arbres du monde : certains dépassent 100 m.|
+YUCCA|Plante d'appartement ou de jardin aux feuilles longues et pointues en forme d'épées.|
+BOURRASQUE|Coup de vent violent et soudain, souvent accompagné de pluie, qui dure peu.|
+CREVASSE|Profonde fente dans un glacier ou un champ de neige. Elle peut être cachée sous la neige : c'est un danger en montagne.|
+CUMULUS|Gros nuage blanc, aux contours bien dessinés, qui ressemble à un chou-fleur ou du coton.|
+DÉPRESSION|Zone de basse pression atmosphérique, qui amène souvent pluie et vent. Aussi : état de grande tristesse, maladie.|
+ÉROSION|Usure lente du relief par l'eau, le vent ou la glace, qui emporte la terre et la roche.|
+GÉLÉE|Gel léger du petit matin, qui dépose une fine couche de givre blanc sur l'herbe. Aussi : préparation à base de jus de fruit.|
+HUMUS|Couche de terre sombre et riche, formée par la décomposition des feuilles et des plantes mortes. Il nourrit les plantes.|
+LAGON|Étendue d'eau calme et peu profonde, abritée de la mer par un récif de corail ou un atoll.|
+PÉNINSULE|Territoire entouré d'eau sur presque tout son contour, sauf d'un côté. L'Italie et la Bretagne en sont.|
+PRÉCIPICE|Gouffre à pic, très profond. Au figuré : situation dangereuse, à la veille d'une chute.|
+RÉCIF|Rocher ou barrière de corail situé juste sous la surface de la mer, dangereux pour les bateaux.|
+BAROMÈTRE|Instrument qui mesure la pression de l'air et permet de prévoir le temps. Au figuré : indicateur de l'opinion.|
+ÉCOSYSTÈME|Ensemble formé par un milieu (étang, forêt…) et tous les êtres vivants qui y vivent et interagissent.|
+HÉMISPHÈRE|Moitié de la Terre : Nord et Sud, ou Est et Ouest. Aussi : moitié du cerveau.|
+LATITUDE|Position d'un lieu au nord ou au sud de l'équateur, mesurée en degrés. Les parallèles la repèrent.|
+LONGITUDE|Position d'un lieu à l'est ou à l'ouest du méridien de Greenwich, mesurée en degrés.|
+MÉRIDIEN|Demi-cercle imaginaire qui relie les deux pôles. Le méridien de Greenwich, d'origine, passe à Londres.|
+ORANG-OUTAN|Grand singe roux d'Asie du Sud-Est, vivant dans les arbres de Bornéo et Sumatra. Son nom malais signifie « homme de la forêt ».|
+HERMINE|Petit animal au pelage brun l'été et blanc l'hiver. Sa fourrure blanche ornait les manteaux des rois. Symbole de la Bretagne.|
+FAON|Petit du cerf, du daim ou du chevreuil, au pelage tacheté de blanc.|
+ÉCLAIRCIE|Moment où le ciel se dégage entre deux averses ou deux périodes nuageuses, laissant passer le soleil.|
+ASTÉROÏDE|Petit corps rocheux qui tourne autour du Soleil, surtout entre Mars et Jupiter. Un astéroïde aurait provoqué la disparition des dinosaures.|
+MÉTÉORITE|Morceau de roche ou de métal venu de l'espace et tombé sur Terre. En traversant l'atmosphère, il brille : c'est une étoile filante.|
+URANUS|Septième planète du système solaire, bleu-vert, qui tourne couchée sur le côté. Dans la mythologie, dieu du ciel.|
+POLAIRE|Qui concerne les pôles de la Terre. L'étoile Polaire indique le nord dans le ciel de l'hémisphère nord.|
+ORION|Constellation facile à reconnaître avec ses trois étoiles alignées, la « ceinture ». Aussi un chasseur géant de la mythologie.|
+TROPIQUE|Chacune des deux lignes imaginaires (Cancer au nord, Capricorne au sud) qui limitent la zone chaude de la Terre.|
+LAGUNE|Étendue d'eau salée peu profonde, séparée de la mer par une bande de sable. Venise est bâtie sur une lagune.|
+MARÉCAGE|Terrain humide et bourbeux, couvert d'eau stagnante et de végétation. Synonyme : marais.|
+GOUFFRE|Trou naturel très profond dans le sol ou dans la mer, aux parois abruptes. Au figuré : gros dépense, abîme.|
+DOLMEN|Monument préhistorique en pierre : une grande dalle posée sur des pierres dressées, souvent un tombeau. On en trouve beaucoup en Bretagne.|
+NÉRON|Empereur romain de 54 à 68, resté célèbre pour sa cruauté. Selon la légende, il aurait joué de la lyre pendant l'incendie de Rome.|
+CLOVIS|Roi des Francs (466-511), qui se fit baptiser vers 496 et fonda le royaume franc. Il fut le premier roi chrétien des Francs.|
+AMPÈRE|Unité qui mesure l'intensité d'un courant électrique, de symbole A. Le nom vient de André-Marie Ampère, physicien français.|
+ARSENIC|Élément chimique de numéro 33, très toxique. Il a longtemps servi de poison.|
+BRONCHE|Conduit qui amène l'air de la trachée vers chaque poumon, et qui se ramifie en tubes plus fins. La bronchite est son inflammation.|
+COMBUSTION|Réaction chimique qui dégage de la chaleur et souvent de la lumière : une bougie qui brûle, un moteur qui tourne.|
+CONDUCTEUR|Matière qui laisse passer le courant électrique ou la chaleur, comme les métaux. Aussi : celui qui conduit un véhicule.|
+CORROSION|Destruction lente d'un métal par une réaction chimique avec l'air ou l'eau. La rouille est la corrosion du fer.|
+DENSITÉ|Rapport entre la masse d'un objet et son volume : ce qui est dense est lourd pour sa taille. Le plomb est plus dense que le bois.|
+DYNAMO|Petit générateur qui transforme le mouvement en électricité, comme celui qui allume la lampe d'un vélo.|
+ÉVAPORATION|Passage lent d'un liquide à l'état de gaz, à sa surface, sans ébullition. C'est ainsi que sèche le linge.|
+FRÉQUENCE|Nombre de fois qu'un phénomène se répète en une seconde (mesurée en hertz) ; ou nombre de fois qu'il se produit en général.|
+FRICTION|Frottement de deux surfaces l'une contre l'autre. Au figuré : tension entre des personnes.|
+GÉNÉTIQUE|Science de l'hérédité : elle étudie les gènes et la façon dont ils transmettent les caractères d'une génération à l'autre.|
+GÉNOME|Ensemble complet des gènes (de l'ADN) d'un être vivant. Le génome humain a été séquencé en 2003.|
+GÉOLOGIE|Science qui étudie la Terre : ses roches, son histoire, ses volcans, ses séismes.|
+GLUCOSE|Sucre simple, principale source d'énergie des cellules. Il circule dans le sang : c'est le taux dont parle la glycémie.|
+GRAPHITE|Forme du carbone, noire et douce, qui laisse une trace : c'est la « mine » des crayons à papier.|
+HORMONE|Substance fabriquée par une glande et transportée par le sang, qui règle certaines fonctions du corps : croissance, sommeil, stress.|
+IMMUNITÉ|Capacité de l'organisme à résister aux microbes et aux virus, grâce à ses défenses. Un vaccin la renforce.|
+INSULINE|Hormone fabriquée par le pancréas, qui fait baisser le taux de sucre dans le sang. Les diabétiques en manquent ou y résistent.|
+JOULE|Unité d'énergie, de symbole J, du nom du physicien anglais James Joule.|
+LITHIUM|Métal le plus léger, très réactif, utilisé dans les batteries des téléphones et des voitures électriques.|
+MAGNÉTISME|Propriété de certains corps d'attirer ou de repousser le fer, comme un aimant. La Terre elle-même agit comme un aimant géant.|
+MEMBRANE|Fine paroi souple qui entoure une cellule ou en sépare des parties, et ne laisse passer que certaines substances.|
+MINERAI|Roche contenant un métal en quantité exploitable, qu'on extrait dans une mine et qu'on traite pour obtenir le métal.|
+MUTATION|Modification accidentelle de l'ADN d'un être vivant, qui peut changer un caractère. Aussi : changement d'un poste.|
+NÉON|Gaz rare qui produit une lumière rouge-orangé quand on le soumet à un courant. Il éclaire les enseignes lumineuses.|
+NICKEL|Métal blanc argenté, dur et résistant à la rouille, utilisé pour les pièces de monnaie et l'acier inoxydable. Au figuré : très propre.|
+OHM|Unité de résistance électrique, de symbole Ω, du nom du physicien allemand Georg Ohm.|
+OXYDE|Composé d'un élément avec l'oxygène. La rouille est un oxyde de fer.|
+PIGMENT|Substance colorée, minérale ou organique, qu'on utilise dans les peintures. Aussi : ce qui colore la peau, la mélanine.|
+PLANCTON|Ensemble de très petits organismes qui flottent dans l'eau et dont se nourrissent de nombreux animaux marins, dont la baleine.|
+PLATINE|Métal blanc argenté, plus rare que l'or, utilisé en bijouterie et dans les pots catalytiques. Aussi : tourne-disque, ou couleur blond très clair.|
+PROTÉINE|Molécule essentielle du corps, qui forme les muscles, les cheveux et les enzymes. On en trouve dans la viande, les œufs et les légumineuses.|
+RADIATION|Émission d'énergie sous forme d'ondes ou de particules : lumière, rayons X, rayonnement d'un élément radioactif.|
+RÉACTEUR|Moteur à réaction d'un avion, ou cœur d'une centrale nucléaire où se produisent les réactions.|
+RÉSISTANCE|Capacité à tenir bon face à une force. En électricité : opposition d'un matériau au passage du courant (mesurée en ohms). Aussi : mouvement qui s'oppose à un occupant.|
+SILICIUM|Élément chimique de numéro 14, très abondant dans le sable, utilisé pour fabriquer les puces électroniques.|
+SODIUM|Métal mou et très réactif. Combiné au chlore, il donne le sel de cuisine.|
+SOLVANT|Liquide capable de dissoudre une autre substance, comme l'eau pour le sel, ou l'acétone pour le vernis à ongles.|
+SPECTRE|Étalement de la lumière en couleurs, comme dans l'arc-en-ciel. Aussi : fantôme, ou menace.|
+SYNTHÈSE|Fabrication d'une substance complexe à partir d'éléments plus simples. Aussi : résumé d'ensemble qui réunit plusieurs éléments.|
+TANGENTE|Droite qui touche une courbe en un seul point, sans la traverser. En trigonométrie : rapport entre le sinus et le cosinus.|
+TITANE|Métal léger, très solide et résistant à la corrosion, utilisé dans l'aviation et pour les prothèses.|
+TRANSISTOR|Minuscule composant électronique qui amplifie ou commute un courant. Un processeur en contient des milliards.|
+TURBINE|Roue à pales entraînée par un fluide (eau, vapeur, gaz) pour produire du mouvement ou de l'électricité, dans un barrage ou un avion.|
+ZINC|Métal bleuté qui protège l'acier de la rouille (galvanisation). Aussi : toit parisien, et comptoir de café.|
+ZOOLOGIE|Science qui étudie les animaux, leur anatomie, leurs comportements et leur classification.|
+FONCTION|En mathématiques, relation qui à chaque nombre x associe un seul nombre y. Aussi : rôle d'une personne ou d'un objet.|La fonction f(x) = 2x double chaque nombre.
+PROBABILITÉ|Mesure de la chance qu'un événement se produise, entre 0 (impossible) et 1 (certain).|Au dé, la probabilité d'obtenir un 6 est de 1 sur 6.
+STATISTIQUE|Science qui recueille, classe et interprète des données chiffrées pour en tirer des conclusions. Aussi : un chiffre issu d'un tel calcul.|
+TRAPÈZE|Quadrilatère qui a deux côtés parallèles. Aussi : agrès de cirque, barre suspendue à des cordes.|
+VECTEUR|Flèche qui représente une grandeur avec une direction, un sens et une longueur, comme une force ou une vitesse. Aussi : ce qui transmet une maladie.|
+COMBUSTIBLE|Matière qui brûle pour produire de la chaleur ou de l'énergie : bois, charbon, pétrole, gaz.|
+CRAMPON|Pointe fixée sous une semelle pour mieux adhérer à la glace, la neige ou l'herbe (rugby, football, alpinisme).|
+DÉMOLITION|Destruction d'un bâtiment ou d'une construction, par exemple avec une pelleteuse ou des explosifs.|
+ÉCLUSE|Dispositif sur un canal qui permet à un bateau de passer d'un niveau d'eau à un autre, grâce à des portes et à un bassin qu'on remplit ou vide.|
+GÉNÉRATEUR|Appareil qui produit de l'électricité ou toute autre forme d'énergie. Aussi : ce qui engendre.|
+INGÉNIERIE|Ensemble des activités de conception et de réalisation de systèmes techniques : ponts, machines, logiciels.|
+PROTOTYPE|Premier exemplaire d'un objet ou d'une machine, construit pour le tester avant de le fabriquer en série.|
+RAFFINERIE|Usine qui transforme le pétrole brut en essence, gazole, kérosène et autres produits.|
+SOUDURE|Assemblage de deux pièces, de métal le plus souvent, par fusion ou avec un métal d'apport. Aussi : l'endroit assemblé.|
+TÉLÉGRAPHE|Appareil qui envoie des messages codés à distance par signaux électriques, inventé au XIXe siècle. Samuel Morse a créé le code utilisé.|
+VANNE|Grand robinet qui règle le débit d'un liquide dans un canal ou un tuyau. Aussi : remarque moqueuse, plaisanterie.|
+ADRÉNALINE|Hormone libérée en cas de peur ou d'effort, qui accélère le cœur et prépare le corps à agir ou à fuir. Le « shoot d'adrénaline » désigne ce coup d'excitation.|
+ANESTHÉSIE|Perte provisoire de la sensibilité à la douleur (locale) ou de la conscience (générale), provoquée par un médicament, pour opérer sans souffrir.|
+CARDIOLOGUE|Médecin spécialiste du cœur et des vaisseaux sanguins.|
+CLAVICULE|Os long et fin qui relie le sternum à l'épaule. C'est l'os qu'on se casse souvent en tombant du vélo.|
+FÉMUR|Os de la cuisse, le plus long et le plus solide du corps humain.|
+GREFFE|Transplantation d'un organe, d'un tissu ou d'une partie de plante sur un autre. On greffe un rein, de la peau, ou un arbre fruitier.|
+MOELLE|Tissu mou au centre des os qui fabrique les cellules du sang. La moelle épinière, elle, est dans la colonne vertébrale et transmet les messages du cerveau.|
+PÉDIATRE|Médecin spécialiste des enfants, de la naissance à l'adolescence.|
+PNEUMONIE|Infection des poumons, causée par un virus ou une bactérie, qui provoque fièvre, toux et difficultés à respirer.|
+PROTHÈSE|Dispositif qui remplace un membre, un organe ou une partie du corps : jambe artificielle, dent, hanche.|
+RÉÉDUCATION|Ensemble de soins et d'exercices pour retrouver l'usage d'un membre ou d'une fonction après un accident ou une maladie.|
+RÉTINE|Membrane au fond de l'œil qui capte la lumière et envoie les images au cerveau par le nerf optique.|
+ROTULE|Petit os plat et arrondi à l'avant du genou. Aussi : pièce d'articulation mécanique.|
+SÉRUM|Partie liquide du sang. Aussi : solution injectée en perfusion, ou produit de soin pour la peau. Un « sérum antivenimeux » soigne les morsures.|
+TENDON|Cordon solide qui attache un muscle à un os. Le plus grand du corps est le tendon d'Achille, au talon.|
+THORAX|Partie du corps entre le cou et l'abdomen, qui contient le cœur et les poumons, protégée par les côtes.|
+VERTÈBRE|Chacun des petits os empilés qui forment la colonne vertébrale et protègent la moelle épinière.|
+COTISATION|Somme versée régulièrement à un organisme (syndicat, assurance, club, caisse de retraite) pour y adhérer ou financer ses services.|
+ÉCHÉANCE|Date limite à laquelle une somme doit être payée ou une tâche terminée.|
+FAILLITE|Situation d'une entreprise qui ne peut plus payer ses dettes et doit cesser son activité. Au figuré : échec complet.|
+FISCALITÉ|Ensemble des règles qui organisent les impôts et les taxes d'un pays.|
+FRANCHISE|Sincérité de celui qui dit ce qu'il pense. Aussi : part des frais qui reste à la charge de l'assuré, ou droit d'exploiter une marque.|
+PATRIMOINE|Ensemble des biens (argent, maisons, objets) qu'une personne possède, ou héritage culturel d'un pays (monuments, traditions).|
+PÉNURIE|Manque important d'un produit ou d'une ressource, qui n'est plus disponible en quantité suffisante.|
+CAUTION|Garantie donnée par quelqu'un qui s'engage à payer à la place d'une autre personne si elle ne le fait pas. Aussi : somme déposée en garantie, comme pour un logement.|
+CLAUSE|Disposition particulière d'un contrat ou d'un traité, qui fixe une condition ou une règle.|
+LITIGE|Désaccord entre deux parties, que la justice peut avoir à trancher.|
+MAGISTRAT|Personne qui rend la justice (juge) ou requiert au nom de la société (procureur).|
+PROCUREUR|Magistrat qui représente l'État et défend l'intérêt de la société dans un procès, en demandant une sanction pour l'accusé.|
+BASSON|Instrument à vent en bois, à anche double, au son grave, qui ressemble à un gros tube plié en deux.|
+CLAVECIN|Instrument à clavier, ancêtre du piano, dont les cordes sont pincées et non frappées. Très utilisé à l'époque baroque.|
+CONCERTO|Œuvre musicale pour un instrument soliste et un orchestre, qui dialoguent. Il comprend souvent trois mouvements.|
+CONTREBASSE|Le plus grand et le plus grave des instruments à cordes frottées de l'orchestre. On en joue debout ou assis sur un tabouret.|
+CRESCENDO|En musique, augmentation progressive de l'intensité sonore. Au figuré : montée graduelle.|
+HAUTBOIS|Instrument à vent en bois, à anche double, au son clair et aigu. C'est lui qui donne le la à l'orchestre.|
+MANDOLINE|Petit instrument à cordes pincées, né à Naples, au son vif et tremblé. Aussi : ustensile de cuisine pour trancher en fines lamelles.|
+OCTAVE|Intervalle de huit notes entre deux notes de même nom, par exemple entre un do et le do suivant. Le deuxième son a une fréquence double.|

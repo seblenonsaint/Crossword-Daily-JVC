@@ -1,0 +1,226 @@
+CHAT|A small house cat that purrs, hunts mice and stretches in the sun. Its young is the kitten. A cat.|
+CHIEN|A pet that barks, descended from the wolf. It is called "man's best friend". There are hundreds of breeds. A dog.|
+LUNE|The only natural satellite of the Earth. It takes about a month to go around us and changes shape with its phases. The Moon.|
+SOLEIL|The star at the centre of our solar system, which gives us light and heat. Also: a sunflower, or the day star. The Sun.|
+MER|A large area of salt water, smaller than an ocean: the Mediterranean, the North Sea. A sea.|
+LAC|A stretch of fresh water surrounded by land, bigger than a pond: Lake Geneva, Lake Annecy. A lake.|
+PLAGE|A strip of sand or pebbles at the seaside, where people swim and relax. A beach.|
+PLUIE|Water that falls from the sky in drops when the clouds are full. Rain.|
+NEIGE|Frozen water that falls in white flakes when it is very cold. Snow.|
+VENT|Moving air that you feel on your skin. It can be soft (a breeze) or violent (a storm). Wind.|
+ARBRE|A large plant with a trunk, branches and leaves or needles. It can live hundreds of years. A tree.|
+FLEUR|The coloured part of a plant, which becomes a fruit after fertilisation. We give them as a bouquet. A flower.|
+ROSE|A scented flower of the rose bush, with thorns on the stem. Also: a colour between red and white. A rose, pink.|
+POMME|The round fruit of the apple tree, green, yellow or red, crunchy and sweet. An apple.|
+POIRE|The fruit of the pear tree, bell-shaped, with soft, juicy flesh. A pear.|
+CITRON|A yellow citrus fruit, very sour, rich in vitamin C. Also: a bright yellow colour. A lemon.|
+ORANGE|A round citrus fruit with orange skin, sweet and juicy, used for juice. Also: the colour between red and yellow.|
+TABLE|A piece of furniture with a top on legs, for eating, working or putting things on. Also: a chart (multiplication table).|
+CHAISE|A seat with a back and no arms, for one person. A chair.|
+PORTE|A moving panel that closes an opening: of a house, a room or a car. A door.|
+MAISON|A building where you live. Also: home, family, or a company (publishing house). A house.|
+TOIT|The top part of a building, which covers it and protects from rain: tiles, slate, terrace. Also: a home (to have a roof over your head). A roof.|
+MUR|A vertical wall of stone, brick or concrete, which forms or separates rooms or surrounds land. A wall.|
+LIVRE|A set of printed, bound pages that you read. Also: an old currency (pound sterling). A book.|
+STYLO|A tool for writing with ink, ballpoint or nib. Short for "stylographe". A pen.|
+ÉCOLE|A place where children learn to read, write and count. Also: an art movement (the Impressionist school). A school.|
+JOUR|A period of 24 hours, the time the Earth takes to spin once. Also: the light period (the day dawns). A day.|
+NUIT|The period of darkness between sunset and sunrise. Night.|
+MATIN|The start of the day, from dawn until noon. Morning.|
+SOIR|The end of the day, at nightfall. Evening.|
+HIVER|The coldest season of the year, from December to March in the north: snow, short days. Winter.|
+ÉTÉ|The hottest season, from June to September: long days and holidays. Summer.|
+ROUTE|A road built for vehicles that links places. Also: a route, a direction. A road.|
+TRAIN|A vehicle on rails made of carriages pulled by a locomotive. The TGV is a high-speed train.|
+AVION|A machine with wings and an engine that flies in the air and carries passengers or freight. A plane.|
+VÉLO|A two-wheeled vehicle you move by pedalling. Short for "vélocipède". A bike.|
+BATEAU|A vehicle that floats and travels on water: sailing boat, ferry, barge. A boat.|
+VILLE|A big settlement of people, larger than a village, with streets, shops and services. A town, a city.|
+RUE|A way lined with houses in a town or village. A street.|
+AMI|A person you are attached to through friendship, with whom you share moments and secrets. Feminine: amie. A friend.|
+FAMILLE|All the parents and children, and their relatives. Also: a group of close species in biology. A family.|
+ENFANT|A young human between birth and the teenage years. Also: someone's son or daughter, at any age. A child.|
+FRÈRE|A boy who has the same parents as another child. Also: a monk, or a close friend. A brother.|
+SOEUR|A girl who has the same parents as another child. Also: a nun. A sister.|
+JEU|An activity you do for fun, alone or with others: a board game, a video game. Also: a pack of cards. A game.|
+RIRE|To show your joy through sounds and facial movements. Also a noun: the act of laughing. To laugh.|
+JOIE|A strong feeling of happiness and pleasure, shown by smiling or laughing. Joy.|
+PEUR|An emotion felt when facing a real or imagined danger. It makes the heart beat faster. Fear.|
+MAIN|The end of the arm, with five fingers, used to touch, hold and grasp. A hand.|
+PIED|The end of the leg, on which you walk. Also: an old unit of length, the base of a piece of furniture. A foot.|
+TÊTE|The upper part of the body, which holds the brain, eyes, nose and mouth. Also: the front of a line. A head.|
+OEIL|The organ of sight. Plural: "yeux". We have two eyes, each with a pupil, an iris and a retina. An eye.|
+NEZ|The organ of smell, in the middle of the face, also used for breathing. A nose.|
+BOUCHE|The opening of the face, with teeth and tongue, used to eat, speak and breathe. A mouth.|
+COEUR|A muscle organ that pumps blood around the body by beating. Also: the seat of feelings, or a symbol of love. A heart.|
+BLEU|The colour of the sky on a clear day and of the sea. Also: a bruise (avoir un bleu). Blue.|
+ROUGE|The colour of blood, a ripe tomato and the traffic light that means stop. Red.|
+VERT|The colour of grass and leaves. Also: ecological, or unripe. Green.|
+BLANC|The colour of snow and milk. Also: an empty space in a text. White.|
+NOIR|The colour of the night or ink, no light. Black.|
+GRIS|A colour between white and black, like ash or storm clouds. Grey.|
+LION|A large African cat with tawny fur, the male having a mane. It is called the "king of the animals". A lion.|
+TIGRE|A large Asian cat with orange fur striped with black. The biggest of the cats. A tiger.|
+LOUP|A wild animal close to the dog, living in packs in forests and howling at the moon. A wolf.|
+OURS|A big mammal with thick fur that walks on the whole sole of its feet and hibernates in winter. A bear.|
+CHEVAL|A large animal with a mane and hooves, tamed long ago for riding, pulling and racing. Its female is the mare. A horse.|
+VACHE|The female of the bull, a large farm animal that gives milk and meat. Its young is the calf. A cow.|
+MOUTON|A farm animal with a thick fleece, raised for wool, meat and milk. The female is the ewe, the young the lamb. A sheep.|
+POULE|A farmyard bird, the female of the cock, that lays eggs. Its young is the chick. A hen.|
+CANARD|A bird with a flat bill and webbed feet, which swims and quacks. Also: a false news story, or a sugar lump dipped in coffee. A duck.|
+LAPIN|A small mammal with long ears and a short tail, which digs burrows. It likes carrots. A rabbit.|
+SOURIS|A small grey rodent with a long tail, which nibbles. Also: a small device linked to a computer that you move to move the cursor. A mouse.|
+SINGE|A mammal close to humans, with nimble hands, often living in trees: chimpanzee, macaque, baboon. A monkey.|
+GIRAFE|An African animal with a very long neck, the tallest land animal, which eats acacia leaves. A giraffe.|
+ÉLÉPHANT|The biggest land animal, with big ears, long tusks and a trunk, living in herds. An elephant.|
+POISSON|A vertebrate animal that lives in water, breathes through gills and swims with fins. Also: a zodiac sign. A fish.|
+ABEILLE|A striped insect that visits flowers, makes honey and wax, and lives in a hive. A bee.|
+SERPENT|A legless reptile with a long body that crawls. Some are poisonous. Also: the symbol of the devil in the Bible. A snake.|
+TORTUE|A slow reptile with a shell, living on land or in water. She wins the race against the hare. A tortoise, a turtle.|
+DRAGON|A fantastic winged monster that breathes fire and guards treasure in legends. In China, a symbol of luck. A dragon.|
+BRAS|The limb of the body that goes from the shoulder to the hand, with the elbow in the middle. An arm.|
+JAMBE|The limb of the body that carries its weight and is used to walk, from the hip to the foot. A leg.|
+DENT|A hard organ in the mouth, used to bite and chew. An adult has 32. A tooth.|
+LANGUE|A moving organ of the mouth, used to taste, swallow and speak. Also: a people's system of words (French, English). A tongue, a language.|
+OREILLE|The organ of hearing, on each side of the head. The outer part, the pinna, catches sounds. An ear.|
+PAIN|A basic food made of flour, water, salt and yeast, baked in the oven: baguette, country loaf. Bread.|
+FROMAGE|A food made of curdled milk, like camembert, brie or emmental. France has over a thousand. Cheese.|
+LAIT|A white liquid made by mammals to feed their young. We drink mostly cow's. Milk.|
+OEUF|An oval protected by a shell, laid by birds. A hen's can be eaten: fried, boiled, in an omelette. An egg.|
+SUCRE|A sweet substance used to sweeten food. It comes from sugar cane or beet. Sugar.|
+SEL|A white substance that boosts the taste of food. It is taken from the sea or from mines. Its chemical formula is NaCl. Salt.|
+CAFÉ|A hot, bitter drink made from roasted seeds of the coffee plant. Also: a place where you drink. Coffee, a café.|
+GÂTEAU|A sweet baked pastry, eaten as dessert or for a birthday. A cake.|
+BONBON|A small sweet treat, hard, soft or jelly, that you suck or chew. A sweet (candy).|
+SOUPE|A hot liquid dish made of vegetables, meat or fish cooked in water or broth. Soup.|
+FRAISE|A small, sweet, scented red fruit whose seeds are on the outside. Grows in spring. A strawberry.|
+BANANE|A long yellow fruit with thick skin, rich in potassium, that grows in bunches on banana trees. A banana.|
+EAU|A clear liquid with no taste, vital for life, which makes up 60% of our body. Its formula is H2O. Water.|
+LIT|A piece of furniture where you sleep, made of a base, a mattress and sheets. Also: the bottom of a river. A bed.|
+LAMPE|A device that gives light, with a bulb, electric or oil. A lamp.|
+CLÉ|A small metal object used to open or close a lock. Also: a solution (the key to a mystery), or a music sign. A key.|
+BALAI|A tool with a handle and bristles, to clean the floor by pushing dust. In tales, it is the witches' means of transport. A broom.|
+VALISE|A big rectangular bag with a handle, where you pack your clothes for a trip. A suitcase.|
+SAC|A flexible container of cloth, paper or plastic, with or without handles, to carry or store things. A bag.|
+CHAPEAU|A head covering with or without a brim, worn on the head. Figuratively: "Chapeau!" means well done. A hat.|
+ROBE|A women's garment in one piece, covering the upper body and legs. Also: an animal's coat, or the colour of a wine. A dress.|
+VOITURE|A four-wheeled motor vehicle to carry a few people. Also: a train carriage. A car.|
+CAMION|A big motor vehicle to carry heavy goods. A lorry (truck).|
+MOTO|A two-wheeled motor vehicle that you straddle, bigger than a scooter. Short for "motocyclette". A motorbike.|
+BUS|A big motor vehicle that carries many passengers on a regular line in a town. Short for "autobus".|
+TAXI|A car with a driver that you pay per trip, to go from one place to another.|
+ÉGLISE|A building where Christians meet to pray and worship. Also: all Christians. A church.|
+ROI|A man who rules a kingdom for life, by inheritance. In chess, the main piece you must protect. Also: a card (the king of hearts). A king.|
+REINE|The wife of the king, or a woman who rules a kingdom alone. In chess, the most powerful piece. A queen.|
+FOOTBALL|A sport where two teams of eleven players fight over a round ball kicked with the foot, to score goals. The most popular sport in the world.|
+TENNIS|A racket sport where two players or two pairs hit a ball over a net. Roland-Garros is the big French tournament.|
+BALLON|A large ball filled with air, for playing (football, basketball, volleyball). Also: a hot-air balloon, a round wine glass. A ball, a balloon.|
+CONSOLE|A device you plug into the TV to play video games: PlayStation, Xbox, Switch. Also: a small piece of furniture. A console.|
+PARIS|The capital of France, on the Seine, with the Eiffel Tower, the Louvre and Notre-Dame. Also: the name of a Greek hero.|
+FRANCE|A country in western Europe whose capital is Paris and whose anthem is the Marseillaise.|
+AMOUR|A deep feeling of affection and attachment to someone. Also: a passion for something. Love.|
+CASSEROLE|A round, deep kitchen pot with a handle, for cooking food in water or a sauce. A saucepan.|
+COUSSIN|A small padded bag put on a seat or a bed to lean on or to decorate. A cushion.|
+DOUCHE|A jet of water you take to wash, or the installation that makes it. Figuratively: "douche froide" means a disappointment. A shower.|
+FAUTEUIL|A comfortable seat with a back and arms. Also: a theatre seat, or a post as a deputy. An armchair.|
+FRIGO|A casual short form of "réfrigérateur": a device that keeps food cool. A fridge.|
+PANIER|A flexible container, often of wicker, with a handle, to carry food. In basketball, the net through which you score. A basket.|
+POUBELLE|A container where you throw rubbish. Named after Eugène Poubelle, the Paris prefect who made it compulsory in 1884. A bin.|
+ROBINET|A device that opens or closes the supply of a liquid in a pipe: water, gas. A tap.|
+SERVIETTE|A cloth to wipe your hands, body or mouth at the table. Also: a document bag. A towel, a napkin.|
+TASSE|A small container with a handle, to drink hot liquids like coffee, tea or chocolate. A cup.|
+BOTTE|A high shoe that covers the foot and leg, often of rubber or leather. Also: a bunch of flowers or vegetables. A boot.|
+BOUTON|A small round piece used to fasten a garment. Also: a pimple, a flower bud, or a control on a device. A button.|
+CASQUETTE|A cap with a peak, of soft cloth, to protect from the sun. A cap.|
+CEINTURE|A band of leather or cloth tightened at the waist. In judo, a coloured band that shows the level. A belt.|
+CHAUSSETTE|A garment that covers the foot and lower leg, worn inside shoes. A sock.|
+JUPE|A women's garment that covers the body from the waist down, without separating the legs. A skirt.|
+PULL|A warm knitted garment with sleeves that you pull over your head. Short for "pull-over". A jumper.|
+PYJAMA|A night outfit made of a top and trousers. The word comes from Hindi. Pyjamas.|
+VESTE|A garment with sleeves that opens at the front, worn over a shirt or jumper. Also: a failure (prendre une veste). A jacket.|
+BAGUETTE|A long, thin loaf of bread, an emblem of France. Also: a small stick (a magic wand, a conductor's baton) or chopsticks.|
+BISCUIT|A dry, crunchy cake that keeps well. Also: unglazed porcelain. A biscuit.|
+CROISSANT|A flaky buttery pastry shaped like a crescent moon. Also: the shape of the Moon at its start. A croissant.|
+FARINE|A fine powder made by grinding cereals, mostly wheat, for bread, cakes and pasta. Flour.|
+OMELETTE|A dish of beaten eggs cooked in a pan, plain or filled with cheese, ham or mushrooms. An omelette.|
+SANDWICH|A filling put between two slices of bread or in a baguette. The name comes from the Earl of Sandwich.|
+SARDINE|A small silver sea fish, eaten grilled or tinned in a box of oil. A sardine.|
+SPAGHETTI|Long, thin, round Italian pasta, eaten with tomato or bolognese sauce. It means "little strings".|
+YAOURT|Thick, slightly sour fermented milk, plain or with fruit, eaten with a spoon. Also written "yogourt". Yoghurt.|
+ABRICOT|An orange stone fruit with velvety skin, ripe in summer. An apricot.|
+BOISSON|A liquid you swallow to quench your thirst: water, juice, soda, tea, wine. A drink.|
+BONNET|A wool or cloth cap that covers the head and sometimes the ears, against cold. Also: part of a bra. A woolly hat.|
+CHIPS|Thin slices of potato, fried and salted, to snack on. An English word meaning "shavings". Crisps.|
+CONFITURE|Fruit cooked with sugar, spread on bread or toast. Jam.|
+CRÈME|The fatty part of milk. Also: a dessert, a skin care product, or the best (la crème de la crème). Cream.|
+DÎNER|The evening meal. In Quebec and Belgium, it is the midday meal. Also a verb: to eat this meal. Dinner.|
+HAMBURGER|A sandwich made of a round bun and a minced beef patty, with lettuce, cheese and sauce.|
+MANDARINE|A small citrus fruit close to the orange, with thin skin that is easy to peel, sweet taste. A mandarin.|
+NOUILLE|A pasta in ribbons or strands, very common in Asia. Slang: a soft or slow person. A noodle.|
+OLIVE|A small green or black fruit of the olive tree, from which oil is made. Eaten with drinks.|
+PIZZA|A round flat dough topped with tomato, cheese and other things, baked in the oven. An Italian dish, born in Naples.|
+CREVETTE|A small sea crustacean with long antennae, pink once cooked. Eaten in cocktails or salads. A shrimp.|
+KETCHUP|A red sauce made of tomato and vinegar, put on chips and burgers.|
+SHAMPOOING|A liquid product that washes hair and scalp. The word comes from Hindi. Shampoo.|
+RIDEAUX|Pieces of cloth hung in front of a window to hide or filter the light. The plural of "rideau". Curtains.|
+AMPOULE|A glass globe with a filament that gives light when electricity passes through. Also: a blister on the skin, or a small vial. A bulb.|
+PELLE|A tool with a handle and a blade, to dig and move earth, sand or snow. Also: a digger machine. A shovel.|
+ÉCHELLE|A portable set of rungs for climbing higher. Also: the ratio between a map and reality. A ladder, a scale.|
+VIS|A small metal rod with a spiral thread, driven in by turning it with a screwdriver. A screw.|
+COLLE|A substance used to make two things stick together. Slang: a hard question, or detention at school. Glue.|
+VÊTEMENT|A garment worn to cover and protect the body: trousers, shirt, coat. A piece of clothing.|
+GANT|A garment that covers the hand, with a space for each finger, against cold or for protection. A glove.|
+BILLET|A ticket that gives the right to travel or enter (train ticket, cinema ticket). Also: paper money, or a short message. A ticket, a banknote.|
+AUTOBUS|A big motor vehicle that carries passengers in a town on a regular line. We usually say "bus".|
+FREIN|A device that lets you slow down or stop a vehicle. Figuratively: what holds you back. A brake.|
+FEU ROUGE|A light signal that makes vehicles stop, at a crossing. If it is green you go; if it is amber you slow down. A red light.|
+AUTOROUTE|A fast road with several lanes, no crossings or lights, often with a toll. A motorway.|
+DENTISTE|A doctor who treats teeth: cavities, cleaning, braces. A dentist.|
+GENDARME|A police officer of the gendarmerie, which is part of the army and patrols mostly outside big cities. Also said of a police officer in general.|
+COIFFEUR|A professional who cuts, washes and styles hair. A hairdresser.|
+PÊCHEUR|A person who catches fish, as a job or a hobby, at sea or in a river. A fisherman.|
+PROFESSEUR|A person who teaches a subject to pupils or students. A teacher.|
+ÉTUDIANT|A person who follows higher studies at university or in a school. A student.|
+CAHIER|Sheets bound in a cover, for writing or drawing, mostly at school. A notebook.|
+GOMME|A small rubber object used to erase pencil marks. Also: a sticky material from trees. An eraser, gum.|
+POUPÉE|A toy that represents a small human figure, which you dress and look after. A doll.|
+PUZZLE|A game made of many cut pieces that you put together to rebuild a picture. An English word.|
+ÉCHECS|A board game for two players on a board of 64 squares, with 16 pieces each, including the king to protect from "mate". Chess.|
+MOUETTE|A white and grey sea bird with a shrill cry, which follows fishing boats. Close to the gull. A seagull.|
+PANDA|A big black and white bear from China that eats bamboo. A protected species, the emblem of the WWF.|
+PIGEON|A town bird with grey feathers, which coos and pecks. Also: a person who gets tricked. A pigeon.|
+AGNEAU|The young of the sheep, up to one year old. Its meat is eaten at Easter. A lamb.|
+ÂNE|An animal close to the horse, smaller, with long ears, thought to be stubborn, which brays. Slang: a stupid person. A donkey.|
+POUSSIN|The young of the hen, which comes out of the egg covered in yellow down. Also: a young athlete aged 6 to 9. A chick.|
+PILE|A portable source of electricity that powers a remote control or a lamp. Also: a side of a coin, or a heap. A battery.|
+ADDITION|An operation that joins numbers to find the total. Also: the bill at the restaurant. Addition.|
+TRIANGLE|A flat shape with three sides and three angles. Also: a metal musical instrument you strike. A triangle.|
+ASCENSEUR|A cabin that goes up and down in a building so you can avoid the stairs. A lift (elevator).|
+MONNAIE|Money in the form of coins or notes, used to pay. Also: what you get back after paying. Change.|
+SALAIRE|Money an employee gets in exchange for work, often each month. A salary.|
+CONTRAT|A written agreement between two or more people who promise to respect conditions. A contract.|
+VOTE|Expressing a choice in an election or a decision, with a ballot paper or by raising hands. A vote.|
+LONDRES|The capital of the United Kingdom, on the Thames, with Big Ben, Tower Bridge and Buckingham Palace. London.|
+MADRID|The capital of Spain, in the middle of the country, famous for the Prado museum and its football club, Real.|
+TOKYO|The capital of Japan, one of the biggest cities in the world, between tradition and high technology.|
+CANNES|A town on the Riviera, famous for its film festival, with the Palme d'Or, each May.|
+CUBA|A Caribbean island whose capital is Havana, famous for its old cars, cigars and music.|
+THÉÂTRE|The art of performing a story on stage with actors in front of an audience. Also: the place where plays are shown. Theatre.|
+ACTRICE|A woman who plays a role in a play, a film or a series. The male form is "acteur". An actress.|
+JOURNAL|A daily publication of news, or a notebook where you write your thoughts each day. Also: the TV news. A newspaper, a diary.|
+ENCRE|A coloured liquid used for writing or printing. The cuttlefish and the octopus squirt a black one. Ink.|
+TINTIN|A young Belgian reporter with a blond quiff, hero of Hergé's comics, with his dog Snowy.|
+ASTÉRIX|A small Gaulish warrior with a moustache, hero of Goscinny and Uderzo's comics, who resists the Romans thanks to a magic potion.|
+OBÉLIX|A very strong Gaul, friend of Asterix, a menhir maker and deliverer, who fell into the potion cauldron as a child.|
+TOILE|A strong woven cloth. Also: a picture painted on this cloth, a spider's web, or a network (la Toile, the internet). Canvas.|
+LOUVRE|The largest art museum in the world, in Paris, a former palace of the kings of France, where you can see the Mona Lisa. Its glass pyramid dates from 1989.|
+AUJOURD'HUI|The present day, the one we are in. A compound of "au jour d'hui", where the old word "hui" meant "this day". Today.|
+RENDEZ-VOUS|A meeting agreed in advance between two or more people, at a set time and place. An appointment.|
+MOT DE PASSE|A secret series of characters that gives access to an account or device. It is better if it is long and unique. A password.|
+CAFÉ NOIR|Coffee served with no milk or cream, with or without sugar. Black coffee.|
+SALLE DE BAIN|The room of the house where you wash, with a bath or shower and a basin. A bathroom.|
+WEEK-END|The end of the week: Saturday and Sunday, rest days for many. An English word meaning "end of the week". A weekend.|
+SAC À DOS|A bag worn on both shoulders, for hikes or school. A backpack.|
+TOUR EIFFEL|A 330 m metal tower built in Paris for the 1889 World's Fair by Gustave Eiffel. A symbol of the capital. The Eiffel Tower.|
+TOUT DE SUITE|Immediately, without waiting. "I'm coming right away".|
+VERRE DE VIN|The amount of wine served in a glass, often 12 cl. "Ballon" is a round wine glass. A glass of wine.|

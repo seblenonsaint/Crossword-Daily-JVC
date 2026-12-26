@@ -1,0 +1,220 @@
+CAMÉRA|Appareil qui enregistre des images animées : au cinéma, à la télé, en surveillance, ou sur un téléphone.|
+MICRO|Appareil qui capte la voix ou les sons et les transforme en signal électrique pour les amplifier ou les enregistrer. Abréviation de microphone.|
+CASQUE|Coiffure rigide qui protège la tête (moto, chantier, vélo). Aussi : appareil à écouteurs pour écouter de la musique.|
+TRÉSOR|Ensemble d'objets précieux (or, bijoux) cachés ou accumulés. Dans les histoires de pirates, il est enterré et signalé par une croix sur une carte. Aussi : ce qui a une grande valeur.|
+PIRATE|Bandit qui attaque les navires pour les piller. Aussi : personne qui copie illégalement (pirate informatique).|
+MAGIE|Art de produire des effets surprenants, surnaturels ou apparemment impossibles : sorts, tours de passe-passe. Aussi : charme.|
+ÉPÉE|Arme blanche à longue lame droite et pointue. Celle de d'Artagnan et des mousquetaires est célèbre.|
+BOUCLIER|Arme défensive qu'on tient devant soi pour parer les coups. Au figuré : ce qui protège.|
+ARC|Arme qui lance des flèches grâce à une corde tendue. Aussi : courbe en demi-cercle (arc de triomphe, arc-en-ciel).|
+FLÈCHE|Projectile long et mince, à pointe, lancé avec un arc. Aussi : signe qui indique une direction.|
+ORC|Créature monstrueuse et guerrière des univers de fantasy comme Le Seigneur des anneaux, souvent verte et brutale.|
+ELFE|Être imaginaire des légendes nordiques et de la fantasy, souvent élancé, immortel, vivant dans les forêts, et doué de magie.|
+NAIN|Petit être des légendes, mineur et forgeron. Aussi : personne de très petite taille, ou un astre (nain blanc).|
+VIE|Ensemble des phénomènes qui distinguent un être vivant. Dans un jeu vidéo, chance de continuer après une défaite.|
+TABLEAU|Œuvre peinte sur une toile, qu'on accroche à un mur. Aussi : panneau où l'on écrit en classe, ou liste organisée de données.|
+STATUE|Sculpture qui représente une personne, un animal ou une figure, posée sur un socle.|
+ROMAN|Long récit en prose qui raconte une histoire inventée. Aussi : style architectural du Moyen Âge, aux voûtes en demi-cercle (l'art roman).|
+POÈME|Texte en vers ou en prose poétique, souvent rimé, qui joue avec les sons et les images.|
+CONTE|Court récit d'aventures imaginaires, souvent merveilleux, comme ceux de Perrault ou Andersen.|
+FABLE|Court récit en vers ou en prose, mettant en scène des animaux, qui se termine par une morale. Celles de La Fontaine sont célèbres.|
+OPÉRA|Spectacle de théâtre entièrement chanté avec orchestre. Aussi : lieu où il se joue (l'Opéra Garnier).|
+CONCERT|Spectacle où des musiciens ou chanteurs jouent devant un public. « De concert » : d'un commun accord.|
+GUITARE|Instrument à cordes pincées ou grattées, avec une caisse en forme de huit et un long manche, à six cordes en général.|
+PIANO|Grand instrument à clavier dont les cordes sont frappées par des marteaux. Il y a 88 touches.|
+VIOLON|Instrument à quatre cordes frottées avec un archet, au son aigu et chantant. Chef de file de l'orchestre.|
+FLÛTE|Instrument à vent à embouchure, en forme de tube, dans lequel on souffle. Aussi : pain long et fin, ou verre à champagne.|
+TAMBOUR|Instrument de percussion cylindrique à peau tendue qu'on frappe avec des baguettes. Aussi : cylindre d'un lave-linge.|
+TROMPETTE|Instrument à vent en cuivre, à pistons, au son éclatant, utilisé dans les orchestres et le jazz.|
+ALBUM|Recueil de morceaux de musique d'un artiste. Aussi : livre d'images ou de photographies.|
+COMÉDIE|Pièce de théâtre ou film qui fait rire, avec une fin heureuse. « La comédie humaine » : œuvre de Balzac.|
+DRAME|Pièce de théâtre ou film au sujet grave et triste. Aussi : événement tragique.|
+HÉROS|Personnage principal d'une histoire. Aussi : personne qui fait preuve d'un grand courage. Au féminin : héroïne.|
+BANDIT|Hors-la-loi qui vit de vols et de violences, souvent à l'écart de la société.|
+CRIME|Infraction très grave, comme un meurtre, jugée aux assises. Dans le langage courant, tout acte coupable.|
+PRISON|Lieu où l'on enferme les personnes condamnées par la justice ou en attente de jugement.|
+LOI|Règle obligatoire établie par le pouvoir politique et que tous doivent respecter. En France, elle est votée par le Parlement.|
+FROID|Faible température, contraire de chaud. Aussi : sentiment de distance (accueil froid).|
+MOTEUR|Machine qui transforme une énergie (essence, électricité) en mouvement, pour faire avancer un véhicule. Au figuré : ce qui pousse à agir.|
+GUERRE|Conflit armé entre pays, groupes ou peuples. Aussi : lutte (guerre des prix). Les deux guerres mondiales ont eu lieu en 1914-18 et 1939-45.|
+HAINE|Sentiment d'aversion violente envers quelqu'un, avec le désir de lui nuire. Contraire de l'amour.|
+COLÈRE|Réaction vive d'irritation et d'emportement, devant ce qu'on juge injuste ou agaçant.|
+TRISTESSE|Sentiment de chagrin, d'abattement. Contraire de la joie.|
+COURAGE|Force d'âme qui permet d'affronter la peur, le danger ou la difficulté.|
+BONHEUR|État de satisfaction profonde, de joie durable. Aussi : chance (« porter bonheur »).|
+LIBERTÉ|Pouvoir d'agir et de choisir sans contrainte, dans le respect des autres. « Liberté, égalité, fraternité » est la devise de la France.|
+JUSTICE|Principe qui donne à chacun ce qui lui est dû. Aussi : institution qui juge les litiges (les tribunaux).|
+VÉRITÉ|Ce qui est vrai, conforme à la réalité. Contraire du mensonge.|
+MENSONGE|Affirmation fausse faite pour tromper. Contraire de la vérité.|
+AVENTURE|Expérience inattendue et risquée, pleine de péripéties. Aussi : récit qui raconte de telles expériences.|
+VOYAGE|Déplacement d'un lieu à un autre, souvent loin de chez soi. « Les voyages forment la jeunesse ».|
+VACANCES|Période de congé pour se reposer, loin de l'école ou du travail.|
+REPOS|Arrêt d'activité pour récupérer de la fatigue. Aussi : calme, tranquillité.|
+TRAVAIL|Activité par laquelle on gagne sa vie ou accomplit une tâche. En physique : énergie fournie par une force.|
+DÉFI|Provocation à faire quelque chose de difficile, épreuve qu'on lance à quelqu'un ou à soi-même. Comme le défi du jour.|
+RISQUE|Possibilité qu'un événement dommageable se produise. « Prendre un risque » : s'exposer volontairement à un danger.|
+SURPRISE|Événement inattendu qui étonne, agréable ou non. Aussi : cadeau qu'on cache avant de l'offrir.|
+PATIENCE|Capacité à attendre calmement sans s'énerver. Aussi : jeu de cartes qu'on joue seul.|
+SILENCE|Absence de bruit ou de paroles. « Le silence est d'or ».|
+JAUNE|Couleur du citron, du soleil et des tournesols. Entre l'orangé et le vert.|
+VIOLET|Couleur entre le bleu et le rouge, comme celle de l'aubergine ou de la violette.|
+MARRON|Couleur brune, comme celle de la châtaigne ou du chocolat. Aussi : fruit du marronnier.|
+DORÉ|Qui a la couleur ou l'éclat de l'or. Aussi : recouvert d'une fine couche d'or.|
+ASPIRATEUR|Appareil ménager qui aspire la poussière et les miettes du sol, avec un moteur et un sac ou un bac.|
+BOCAL|Récipient en verre à large ouverture, avec un couvercle, pour conserver des aliments ou des poissons.|
+BOUILLOIRE|Récipient muni d'un bec, qui sert à chauffer de l'eau pour les infusions, le thé ou le café.|
+CAFETIÈRE|Appareil qui prépare le café en faisant passer de l'eau chaude à travers le café moulu. Aussi : récipient pour servir le café.|
+CENDRIER|Petit récipient où l'on dépose les cendres et les mégots de cigarette.|
+CINTRE|Support en forme d'épaules pour suspendre un vêtement dans une armoire. Aussi : courbe d'une voûte.|
+COMMODE|Meuble bas à tiroirs, pour ranger le linge et les vêtements. Aussi : pratique, qui facilite la vie.|
+CONGÉLATEUR|Appareil qui conserve les aliments à très basse température, autour de −18 °C.|
+COUETTE|Grosse couverture épaisse remplie de duvet, de plumes ou de fibres, qui remplace draps et couvertures. Dans un « lit fait à la couette ».|
+CUVETTE|Récipient large et peu profond, pour se laver ou laver du linge. Aussi : trou d'un WC, ou dépression de terrain.|
+ÉPONGE|Matière souple qui absorbe l'eau et sert à nettoyer. L'éponge naturelle est un animal marin. Aussi : tissu bouclé.|
+ÉVIER|Grand bac de cuisine avec un robinet, pour faire la vaisselle.|
+GOBELET|Petit récipient sans anse, en métal, plastique ou carton, pour boire. Aussi : cornet à dés.|
+HAMAC|Lit de toile ou de filet suspendu entre deux points d'attache, qui se balance. Inventé par les peuples d'Amérique du Sud.|
+LAVABO|Cuvette fixe avec robinet, dans une salle de bains, où l'on se lave les mains et le visage.|
+LESSIVE|Produit pour laver le linge. Aussi : action de laver (faire la lessive).|
+MATELAS|Grande pièce rembourrée sur laquelle on dort, posée sur le sommier.|
+NAPPE|Tissu qu'on étend sur une table pour manger. Aussi : grande étendue d'un liquide ou d'un gaz (nappe de pétrole, nappe phréatique).|
+OREILLER|Coussin sur lequel on repose la tête dans le lit.|
+PASSOIRE|Récipient percé de trous, qui retient les aliments solides et laisse passer l'eau, comme pour égoutter des pâtes.|
+PLACARD|Meuble encastré dans un mur, fermé par une porte, pour ranger des affaires. « Mettre au placard » : écarter quelqu'un.|
+PLAFOND|Surface supérieure qui ferme une pièce, au-dessus de la tête. Aussi : limite à ne pas dépasser (plafond de ressources).|
+POIGNÉE|Partie d'un objet qu'on saisit avec la main, pour le tenir ou l'ouvrir. Aussi : quantité qu'on peut tenir dans la main, ou petit nombre.|
+PRISE|Dispositif mural où l'on branche la fiche d'un appareil électrique. Aussi : action de saisir, ou de capturer.|
+RADIATEUR|Appareil de chauffage qui diffuse la chaleur dans une pièce. Aussi : pièce d'une voiture qui refroidit le moteur.|
+RÂTEAU|Outil de jardin à longues dents pour ramasser feuilles et cailloux ou niveler la terre.|
+SOUCOUPE|Petite assiette sur laquelle on pose la tasse. Les « soucoupes volantes » désignent des engins extraterrestres imaginaires.|
+TABOURET|Siège sans dossier ni accoudoirs, souvent à trois ou quatre pieds.|
+THÉIÈRE|Récipient à bec verseur et à couvercle, où l'on fait infuser et sert le thé.|
+TORCHON|Morceau de tissu pour essuyer la vaisselle ou nettoyer. Familier : texte mal écrit, sale.|
+TOURNEVIS|Outil à manche et à tige plate ou en croix pour serrer ou desserrer les vis.|
+TUYAU|Conduit rigide ou souple dans lequel passe un liquide ou un gaz. Familier : bon conseil.|
+VAISSELLE|Ensemble des assiettes, verres, tasses et couverts utilisés pour manger. « Faire la vaisselle » : les laver.|
+VITRINE|Devanture vitrée d'un magasin où l'on expose les produits. Aussi : meuble à portes vitrées.|
+VOLET|Panneau de bois, de plastique ou de métal qu'on ferme devant une fenêtre. Aussi : chacune des parties d'un plan ou d'un ensemble.|
+BÉRET|Coiffure ronde, plate et sans bord, en feutre ou en laine. Typique du Pays basque et symbole traditionnel du Français.|
+BLOUSON|Veste courte et ample, serrée à la taille, souvent en cuir ou en tissu épais.|
+COSTUME|Ensemble veste et pantalon assortis. Aussi : tenue spéciale de déguisement ou de théâtre.|
+CRAVATE|Bande de tissu qu'on noue autour du cou, sous le col de chemise. Elle vient de la Croatie.|
+GILET|Vêtement sans manches qu'on boutonne ou ferme sur le devant, qu'on porte sous une veste. Gilet de sauvetage, gilet jaune.|
+LACET|Cordon fin qui sert à serrer et fermer une chaussure. Aussi : virage serré d'une route de montagne.|
+SANDALE|Chaussure légère, ouverte, tenue par des lanières, portée en été.|
+TABLIER|Vêtement qu'on noue devant soi pour protéger ses vêtements, en cuisine ou au bricolage. Aussi : plancher d'un pont.|
+AUBERGINE|Légume violet foncé et brillant, à chair blanche spongieuse, utilisé dans la ratatouille ou la moussaka. Familier : contractuelle.|
+BRIOCHE|Pâtisserie moelleuse et sucrée à base de pâte levée, d'œufs et de beurre.|
+CHAMPAGNE|Vin blanc pétillant produit en Champagne, dans le nord-est de la France, servi lors des fêtes. Seul le vin de cette région porte ce nom.|
+CHOU|Légume à feuilles serrées en boule (chou blanc, rouge, chou de Bruxelles). Aussi : mot tendre (« mon chou »), ou pâtisserie (chou à la crème).|
+CITROUILLE|Grosse courge orange à chair molle, symbole d'Halloween. Dans le conte, Cendrillon l'utilise comme carrosse.|
+COURGETTE|Légume vert allongé de la famille des courges, qu'on mange cuit : gratin, ratatouille.|
+ÉPINARD|Légume vert à feuilles tendres, cuit en purée ou en salade. Popeye en mange pour devenir fort.|
+FLAN|Entremets cuit fait d'œufs, de lait et de sucre ; ou tarte à la crème. Aussi : disque de métal avant d'être une pièce.|
+FRAMBOISE|Petite baie rouge, fragile, composée de petits grains juteux, qui pousse sur un framboisier.|
+HARICOT|Plante légumineuse dont on mange les graines (haricot blanc, rouge) ou les gousses (haricot vert).|
+KIWI|Fruit à peau brune et velue, à chair verte pleine de petites graines noires, riche en vitamine C. Aussi : oiseau de Nouvelle-Zélande.|
+LASAGNE|Plat italien de pâte en larges feuilles superposées avec de la viande, de la sauce tomate et de la béchamel, gratiné au four.|
+LÉGUME|Plante potagère dont on mange les feuilles, tiges, racines, fleurs ou fruits : carotte, épinard, courgette.|
+LENTILLE|Petite graine plate, brune ou verte, légumineuse riche en protéines. Les lentilles vertes du Puy sont réputées. Aussi : verre optique.|
+MAYONNAISE|Sauce froide à base d'œuf et d'huile montés, relevée de moutarde et de vinaigre. Elle accompagne œufs durs et frites.|
+MOUTARDE|Condiment piquant fait de graines de moutarde broyées, avec du vinaigre. Dijon en est la capitale.|
+NOISETTE|Petit fruit sec rond et brun, à coque dure, du noisetier (coudrier). Aussi : petite quantité (une noisette de beurre).|
+PÂTISSERIE|Gâteaux, tartes et sucreries. Aussi : boutique qui en vend, ou art d'en préparer.|
+POIREAU|Légume à longue tige blanche et feuilles vertes plates, au goût doux d'oignon, utilisé pour les soupes et les quiches.|
+RADIS|Petite racine ronde et rouge, au goût piquant, qu'on mange crue avec du beurre et du sel.|
+RAVIOLI|Petit carré de pâte farcie (viande, fromage, légumes), originaire d'Italie, cuit à l'eau ou au four.|
+THON|Gros poisson de mer rapide, à chair rouge ou rose. Il se mange frais ou en conserve.|
+VANILLE|Parfum doux issu d'une gousse d'orchidée tropicale, utilisé en pâtisserie et dans les glaces.|
+BAGAGE|Valise, sac et autres affaires qu'on emporte en voyage. Aussi : ensemble de connaissances (bagage intellectuel).|
+CACAHUÈTE|Graine d'une plante qui pousse sous terre, vendue grillée et salée, qu'on grignote à l'apéritif. Aussi : beurre de cacahuète.|
+CARAMEL|Sucre chauffé jusqu'à devenir doré et brun, utilisé pour napper des desserts. Aussi : bonbon mou.|
+COMPOTE|Dessert de fruits cuits en purée avec du sucre, comme la compote de pommes.|
+FONDUE|Plat de fromage fondu (fondue savoyarde) dans lequel on trempe du pain. Il existe aussi la fondue bourguignonne (viande trempée dans l'huile).|
+GAUFRE|Pâtisserie cuite dans un moule quadrillé, croustillante, qu'on mange sucrée, souvent avec du sucre glace ou de la chantilly.|
+MACARON|Petit biscuit rond, croquant dehors, moelleux dedans, à base d'amandes, fourré de crème, de ganache ou de confiture.|
+MADELEINE|Petit gâteau moelleux en forme de coquille. Chez Proust, elle fait revenir tout un monde de souvenirs d'enfance.|
+MOZZARELLA|Fromage italien blanc et filant, à pâte molle, fait de lait de bufflonne ou de vache, qui garnit les pizzas.|
+PAELLA|Plat espagnol de riz cuit avec du safran, des fruits de mer, du poulet et des légumes, dans une grande poêle.|
+PÂTÉ|Préparation de viande hachée cuite en terrine ou en croûte. Aussi : tache d'encre, ou bloc de maisons.|
+QUICHE|Tarte salée lorraine garnie de lardons, d'œufs et de crème fraîche, cuite au four.|
+POIVRON|Gros légume creux vert, jaune ou rouge, au goût doux ou légèrement piquant, qu'on mange cru ou cuit.|
+CONCOMBRE|Légume vert allongé, rafraîchissant, composé surtout d'eau, mangé en salade ou en tzatziki.|
+BROCOLI|Légume vert qui ressemble à un petit arbre, de la famille du chou. Riche en vitamines.|
+LENTILLES|Petites graines plates cuisinées en plat salé, notamment avec du petit salé (porc). Riches en fer et en protéines.|
+SEMOULE|Grains de blé dur concassés, utilisés pour faire du couscous ou des desserts.|
+SAUCISSON|Charcuterie de porc, grosse saucisse sèche ou cuite, qu'on mange en rondelles. Aussi : paquet ficelé.|
+RÔTI|Morceau de viande cuit au four ou à la broche. Le rôti du dimanche est une tradition. Aussi : cuit de cette façon.|
+DINDE|Grosse volaille, femelle du dindon, traditionnelle des repas de Noël. Aussi, familièrement : femme peu intelligente.|
+PERSIL|Herbe aromatique à feuilles vertes frisées ou plates, très utilisée en cuisine, qu'on hache sur les plats.|
+THYM|Herbe aromatique au parfum fort, des garrigues, entrant dans les herbes de Provence et le bouquet garni.|
+BOUILLON|Liquide obtenu en faisant cuire de la viande ou des légumes dans de l'eau. Aussi : bulles d'un liquide qui bout.|
+POTAGE|Soupe épaisse de légumes mixés ou non. Léger ou consistant, il se mange chaud.|
+KEBAB|Viande grillée à la broche verticale, coupée en fines tranches et servie dans un pain avec des crudités et une sauce.|
+COUSCOUS|Plat du Maghreb à base de semoule de blé, avec des légumes, de la viande et un bouillon épicé.|
+RACLETTE|Fromage à pâte demi-ferme qu'on fait fondre et gratiner, et plat où on le mange avec des pommes de terre et de la charcuterie. Spécialité des Alpes.|
+LOUCHE|Grande cuillère profonde à long manche, pour servir la soupe ou la sauce. Aussi : qui est suspect ou douteux.|
+CARAFE|Récipient en verre avec un col étroit et sans anse, pour servir de l'eau ou du vin à table.|
+MICRO-ONDES|Four qui chauffe vite les aliments grâce aux ondes électromagnétiques. Idéal pour réchauffer.|
+DENTIFRICE|Pâte ou gel qu'on met sur la brosse à dents pour nettoyer les dents et rafraîchir l'haleine.|
+RASOIR|Instrument à lame qui sert à raser les poils, la barbe. Existe en version manuelle ou électrique.|
+TONDEUSE|Machine qui coupe l'herbe d'une pelouse. Aussi : appareil pour couper les cheveux ou la laine.|
+ARROSOIR|Récipient à bec en pomme percée de trous, pour arroser des plantes.|
+PERCEUSE|Outil électrique qui perce des trous dans le bois, le métal ou le mur, avec une mèche.|
+PANTOUFLE|Chaussure souple et confortable qu'on porte chez soi, à l'intérieur. Au figuré : « pantoufler » : quitter la fonction publique pour le privé.|
+PASSEPORT|Document officiel d'identité qui permet de franchir les frontières et voyager à l'étranger.|
+QUAI|Bord d'un port ou d'un fleuve aménagé pour amarrer les bateaux. Aussi : plateforme où l'on attend le train.|
+TRAMWAY|Train urbain électrique qui roule sur des rails dans les rues d'une ville. On dit aussi « tram ».|
+SCOOTER|Deux-roues à moteur avec un plancher pour poser les pieds et un petit carénage, pratique en ville.|
+TROTTINETTE|Engin de transport sur deux petites roues, avec une planche et un guidon, qu'on pousse du pied. Il en existe des électriques.|
+VOLANT|Roue qu'on tourne pour diriger une voiture. Aussi : petite balle de plumes du badminton, ou bande de tissu froncée.|
+PNEU|Enveloppe de caoutchouc gonflée d'air, montée sur la jante d'une roue. Abréviation de « pneumatique ».|
+CARREFOUR|Endroit où plusieurs routes se croisent. Au figuré : point de rencontre.|
+TROTTOIR|Bande latérale surélevée d'une rue, réservée aux piétons.|
+HANDBALL|Sport d'équipe où l'on marque en lançant la balle à la main dans un but, sur un terrain avec zone de gardien. Se joue à sept.|
+VOLLEY|Abréviation de volley-ball : sport où deux équipes se renvoient un ballon par-dessus un filet, sans qu'il touche le sol.|
+ÉQUITATION|Art et sport de monter à cheval. Elle comprend le saut d'obstacles, le dressage et le concours complet.|
+SURF|Sport de glisse qui consiste à se tenir debout sur une planche pour glisser sur la vague. Aussi : « surfer » sur internet.|
+YOGA|Discipline d'origine indienne qui associe postures, respiration et méditation pour le corps et l'esprit.|
+MARATHON|Course à pied de 42,195 km, en souvenir de la course d'un soldat grec de Marathon à Athènes. Au figuré : épreuve d'endurance.|
+SIFFLET|Petit instrument qui produit un son aigu quand on y souffle. L'arbitre l'utilise pour arrêter le jeu.|
+MAILLOT|Vêtement de sport qui couvre le haut du corps, aux couleurs d'une équipe. Aussi : maillot de bain, maillot jaune du Tour de France.|
+GARDIEN|Joueur qui défend le but et peut utiliser les mains. Aussi : personne qui surveille un lieu ou protège.|
+PÂTISSIER|Artisan qui fabrique et vend des gâteaux et des desserts.|
+INFIRMIÈRE|Professionnelle de santé qui soigne les malades sous les ordres d'un médecin : piqûres, pansements, surveillance. Au masculin : infirmier.|
+PHARMACIEN|Professionnel qui prépare et vend des médicaments en pharmacie, et conseille les patients.|
+ÉLECTRICIEN|Artisan qui installe, entretient et répare les circuits et appareils électriques.|
+MENUISIER|Artisan qui travaille le bois pour fabriquer des portes, fenêtres, meubles ou escaliers.|
+ARCHITECTE|Professionnel qui conçoit les plans des bâtiments et en suit la construction. Aussi : au figuré, auteur d'un projet.|
+COMPAS|Instrument à deux branches articulées, dont une pointe sèche et un crayon, pour tracer des cercles. Aussi : instrument qui indique la direction du nord.|
+TABLEAU NOIR|Grand panneau foncé sur lequel on écrit à la craie, en classe. Aujourd'hui souvent remplacé par un tableau blanc.|
+CRAIE|Bâton de roche blanche tendre dont on se sert pour écrire sur le tableau. C'est aussi une roche calcaire.|
+RÉCRÉATION|Pause dans la cour de l'école, entre deux cours. Aussi : divertissement.|
+DIPLÔME|Document officiel qui atteste qu'on a réussi un examen ou terminé des études : bac, licence.|
+PELUCHE|Jouet souple en tissu à poils, comme un ours en peluche. Aussi : tissu doux et velouté.|
+LEGO|Jeu de petites briques en plastique qu'on emboîte pour construire toutes sortes d'objets. Marque danoise née en 1932.|
+BALANÇOIRE|Siège suspendu par des cordes ou des chaînes, qui va et vient et que l'on balance. Aussi : planche en bascule.|
+DAMES|Jeu de société à deux joueurs avec des pions sur un damier de 100 ou 64 cases. Le premier à prendre tous les pions de l'autre gagne.|
+DOMINO|Pièce rectangulaire divisée en deux parties marquées de points, qui sert à un jeu où l'on aligne les pièces. Aussi : costume de bal masqué.|
+BILLARD|Jeu où l'on frappe des boules avec une queue sur une table recouverte de tissu vert, à six trous (pool) ou sans trous.|
+POKER|Jeu de cartes où l'on mise de l'argent, qui repose sur la chance, la probabilité et le bluff.|
+ANCHOIS|Petit poisson de mer argenté, qu'on mange salé et en conserve. Il garnit les pizzas et se retrouve dans l'anchoïade.|
+AUTRUCHE|Plus grand oiseau du monde (jusqu'à 2,5 m), qui court très vite (70 km/h) mais ne vole pas. Mythe : elle cache sa tête dans le sable.|
+CAFARD|Insecte brun aplati, au corps luisant, qui vit dans les endroits sombres et humides, et envahit les cuisines. Familier : avoir le cafard : être triste.|
+CANARI|Petit oiseau d'ornement au plumage jaune, qu'on élève pour son chant, originaire des îles Canaries.|
+CHENILLE|Larve du papillon, au corps mou en anneaux, qui se transforme ensuite en chrysalide. Aussi : tissu doux, ou véhicule à bandes.|
+CHOUETTE|Oiseau de proie nocturne de petite taille, aux yeux ronds et fixes, sans aigrettes (contrairement au hibou). Familier : très bien.|
+CIGALE|Insecte aux ailes transparentes dont le mâle produit un chant strident l'été. Dans la fable, elle chante tout l'été au lieu de faire des provisions.|
+COCCINELLE|Petit insecte rond, rouge ou jaune avec des points noirs, qui mange les pucerons. On l'appelle aussi « bête à bon Dieu ».|
+CRAPAUD|Amphibien à peau verruqueuse et à pattes courtes, plus terrestre que la grenouille. Dans les contes, il peut devenir prince.|
+CROCODILE|Grand reptile aquatique à mâchoires puissantes et à nombreuses dents, qui vit dans les fleuves des régions chaudes.|
+FLAMANT|Grand oiseau échassier rose, au long cou courbe, qui vit en groupes dans les lagunes. Il est rose à cause de sa nourriture.|
+GORILLE|Plus grand des primates, vivant en forêt africaine, en groupes dirigés par un mâle au dos argenté. Aussi : garde du corps.|
+GUÊPE|Insecte rayé jaune et noir, à aiguillon, qui pique et construit un nid en papier mâché. Taille de guêpe : très fine.|
+HAMSTER|Petit rongeur trapu aux joues extensibles, élevé comme animal de compagnie. Il court dans sa roue la nuit.|
+KANGOUROU|Marsupial d'Australie qui se déplace par bonds sur ses puissantes pattes arrière. La femelle porte son petit dans une poche.|
+KOALA|Petit marsupial d'Australie à fourrure grise, qui vit dans les eucalyptus et dort presque toute la journée.|
+LÉZARD|Petit reptile à quatre pattes et à longue queue, qui se chauffe au soleil. Sa queue repousse si elle est coupée.|
+MARMOTTE|Gros rongeur de montagne qui vit en famille dans un terrier et hiberne l'hiver. Elle siffle pour donner l'alerte.|
+PANTHÈRE|Grand félin au pelage tacheté (léopard) ou noir, très agile. Aussi : personne féroce.|
+PUCE|Insecte minuscule et sauteur qui vit sur les animaux et pique pour se nourrir de leur sang. Aussi : composant électronique (puce électronique).|

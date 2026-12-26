@@ -1,0 +1,190 @@
+CORBEAU|Grand oiseau noir au bec fort, au cri rauque (croassement). Dans la fable de La Fontaine, il se laisse flatter par le renard et perd son fromage.|
+MOINEAU|Petit oiseau brun et gris très commun dans les villes, qui vit près des maisons et se nourrit de graines et de miettes.|
+HÉRISSON|Petit mammifère nocturne au dos couvert de piquants. Menacé, il se met en boule. Il mange des insectes et des limaces.|
+ÉCUREUIL|Petit rongeur à longue queue touffue, qui grimpe aux arbres et fait des provisions de noisettes et de glands pour l'hiver.|
+CHAMEAU|Grand animal du désert, à deux bosses (le dromadaire n'en a qu'une), qui peut rester longtemps sans boire.|
+PINGOUIN|Oiseau marin noir et blanc des régions froides de l'Arctique. Attention : le manchot, lui, vit dans l'Antarctique et ne vole pas non plus.|
+FAUCON|Rapace rapide aux ailes pointues, qu'on dresse pour la chasse (fauconnerie). Le faucon pèlerin est l'animal le plus rapide en piqué.|
+PERROQUET|Oiseau aux couleurs vives et au bec crochu, capable d'imiter la voix humaine.|
+HIRONDELLE|Petit oiseau migrateur à queue en fourche, qui revient au printemps. Elle construit son nid en boue sous les toits. « Une hirondelle ne fait pas le printemps ».|
+ESCARGOT|Mollusque terrestre qui porte une coquille en spirale et avance en rampant sur un pied visqueux. On le mange en Bourgogne avec du beurre persillé.|
+LIÈVRE|Mammifère semblable à un grand lapin, aux longues oreilles et aux pattes arrière puissantes, très rapide. Il perd contre la tortue dans la fable.|
+MOUSTIQUE|Petit insecte volant dont la femelle pique pour se nourrir de sang et peut transmettre des maladies (paludisme, dengue).|
+CRABE|Crustacé à carapace plate et à deux pinces, qui se déplace de côté.|
+PIEUVRE|Mollusque marin à huit bras munis de ventouses, intelligent, capable de changer de couleur et de lancer de l'encre.|
+MÉDUSE|Animal marin transparent en forme d'ombrelle, aux tentacules urticants. Dans la mythologie, monstre aux cheveux de serpents.|
+LICORNE|Animal légendaire en forme de cheval blanc portant une corne torsadée sur le front. Symbole de pureté dans les légendes.|
+VALLÉE|Espace allongé entre deux versants, creusé par un cours d'eau ou un glacier.|
+VOLCAN|Montagne par laquelle sort le magma : lave, cendres et gaz. Il peut être actif, endormi ou éteint.|
+CASCADE|Chute d'eau naturelle, quand un cours d'eau tombe d'un relief. Au figuré : suite rapide d'événements.|
+GLACIER|Grande masse de glace qui s'écoule lentement le long d'une vallée de montagne. Aussi : marchand de glaces.|
+CAVERNE|Grande cavité naturelle dans la roche, ouverte vers l'extérieur. L'homme préhistorique s'y abritait.|
+FALAISE|Paroi rocheuse verticale en bord de mer, comme à Étretat.|
+DUNE|Colline de sable formée par le vent dans un désert ou sur une plage. La dune du Pilat est la plus haute d'Europe.|
+COMÈTE|Astre glacé qui, près du Soleil, développe une longue queue lumineuse. Celle de Halley revient tous les 76 ans.|
+GALAXIE|Immense ensemble d'étoiles, de gaz et de poussières. La nôtre s'appelle la Voie lactée.|
+UNIVERS|L'ensemble de tout ce qui existe : matière, énergie, espace et temps. Né, selon la science, lors du Big Bang il y a environ 13,8 milliards d'années.|
+AURORE|Première lueur du jour, avant le lever du soleil. L'aurore polaire (boréale ou australe) est une lumière colorée dans le ciel des pôles.|
+BROUILLARD|Nuage très bas, composé de fines gouttelettes d'eau, qui réduit la visibilité.|
+TEMPÊTE|Vent très violent, souvent accompagné de pluie, de neige ou de grosses vagues.|
+ÉCLAIR|Lumière vive produite par la décharge électrique de la foudre dans un orage. Aussi : gâteau allongé fourré de crème.|
+TONNERRE|Bruit fort et grondant provoqué par la foudre. On le perçoit après l'éclair, car le son va moins vite que la lumière.|
+FOUDRE|Décharge électrique entre un nuage et le sol. Elle peut tomber sur les arbres ou les bâtiments.|
+GRÊLE|Pluie de grains de glace durs, les grêlons, formés dans les nuages d'orage. Elle abîme les récoltes.|
+BRISE|Vent léger et doux, comme celui qui souffle de la mer vers la terre dans la journée.|
+ARBUSTE|Petite plante à tige ligneuse et ramifiée dès la base, moins haute qu'un arbre : lilas, rosier, noisetier.|
+BUISSON|Touffe d'arbustes serrés, parfois épineux, comme les ronces. Au figuré : « battre les buissons ».|
+PRAIRIE|Étendue de terrain couverte d'herbe, où l'on fait pâturer le bétail ou faucher le foin.|
+CHÊNE|Grand arbre au bois dur, aux feuilles lobées et aux glands. Il vit parfois plus de 500 ans.|
+SAPIN|Conifère à aiguilles, qu'on décore à Noël. Son bois sert à fabriquer des meubles.|
+PALMIER|Arbre des pays chauds au tronc droit, couronné de grandes feuilles en éventail ou en plume. Le dattier est un palmier.|
+BAMBOU|Plante géante de la famille des graminées, à tige creuse et très solide, très rapide à croître. C'est la nourriture du panda.|
+MOUSSE|Petite plante verte douce qui forme un tapis sur les pierres, les troncs et le sol humide. Aussi : écume légère (de savon, de chocolat).|
+CHAMPIGNON|Organisme qui n'est ni une plante ni un animal, comme le cèpe ou la girolle. Attention : certains sont mortels, il ne faut jamais en cueillir sans expert.|
+TULIPE|Fleur de printemps en forme de coupe, qui pousse à partir d'un bulbe. Les Pays-Bas en cultivent des millions.|
+MARGUERITE|Fleur blanche à cœur jaune des prés. On l'effeuille en disant « il m'aime, un peu, beaucoup… ».|
+LILAS|Arbuste dont les grappes de petites fleurs mauves ou blanches, très parfumées, s'ouvrent au printemps.|
+ORCHIDÉE|Plante à fleur très variée, souvent délicate et spectaculaire. La vanille est une orchidée.|
+MUGUET|Petite fleur blanche en clochettes, au parfum délicat, qu'on offre le 1er mai comme porte-bonheur. Toute la plante est toxique.|
+CACTUS|Plante grasse des régions arides, couverte d'épines, qui stocke l'eau dans sa tige.|
+LAVANDE|Plante aromatique aux fleurs violettes, très parfumée. Ses champs colorent la Provence en été.|
+GENOU|Articulation entre la cuisse et la jambe, qui permet de plier la jambe.|
+COUDE|Articulation au milieu du bras, qui permet de le plier.|
+ONGLE|Lame dure et cornée à l'extrémité des doigts. Elle pousse tout au long de la vie.|
+JOUE|Partie charnue et arrondie de chaque côté du visage, sous les yeux. « Tendre l'autre joue » : pardonner.|
+FRONT|Partie du visage entre les sourcils et les cheveux. Aussi : ligne de combat d'une armée.|
+CERVEAU|Organe protégé par le crâne, qui commande le corps et permet de penser, de sentir et de se souvenir.|
+POUMON|Organe de la respiration : chacun des deux poumons fait entrer l'oxygène dans le sang et en sort le dioxyde de carbone.|
+RHUME|Infection virale bénigne du nez et de la gorge, avec éternuements, nez qui coule et toux, qui guérit seule en quelques jours.|
+FIÈVRE|Température du corps supérieure à 38 °C, souvent signe d'une infection : le corps se défend.|
+REMÈDE|Moyen de guérir ou de soulager un mal : médicament, traitement. Au figuré : solution à un problème.|
+POIVRE|Épice piquante tirée des baies du poivrier, qu'on moud sur les plats. Il peut faire éternuer.|
+TARTE|Pâtisserie composée d'une pâte ronde garnie de fruits, de crème ou de légumes. Aussi, familièrement : une gifle.|
+SORBET|Dessert glacé fait de jus de fruits ou de pulpe, d'eau et de sucre, sans lait ni crème.|
+CRÊPE|Fine galette de pâte à base de farine, d'œufs et de lait, cuite à la poêle. On en mange à la Chandeleur, le 2 février.|
+SAUMON|Grand poisson à chair rose qui naît en rivière, vit en mer et remonte pondre là où il est né. Fumé, il garnit les blinis.|
+HUÎTRE|Coquillage qui vit fixé sur les rochers, qu'on mange cru. Certaines fabriquent des perles.|
+MOULE|Petit coquillage noir allongé, qui vit en grappes sur les rochers. Moules-frites : plat typique du Nord et de Belgique. Aussi : récipient pour mouler.|
+ANANAS|Fruit tropical à peau piquante et à chair jaune sucrée, couronné de feuilles raides.|
+NOIX|Fruit du noyer, à coque dure qui se casse en deux. L'amande de la noix se mange fraîche ou sèche. « À la noix » : sans valeur.|
+AMANDE|Graine comestible de l'amandier, riche en huile. On en fait du lait, de la pâte d'amande (massepain) et des pralines.|
+VINAIGRE|Liquide acide obtenu par fermentation du vin (ou d'un autre liquide), qui assaisonne et conserve.|
+BIÈRE|Boisson alcoolisée obtenue par fermentation de céréales (orge) parfumées au houblon.|
+CIDRE|Boisson alcoolisée pétillante, issue de la fermentation du jus de pomme. Spécialité de Bretagne et de Normandie.|
+ARMOIRE|Grand meuble fermé par des portes, pour ranger les vêtements ou le linge.|
+TIROIR|Boîte coulissante insérée dans un meuble, qu'on tire pour ranger des objets.|
+ÉTAGÈRE|Planche fixée au mur ou meuble à plusieurs planches, pour poser des objets ou des livres.|
+BOUGIE|Cylindre de cire avec une mèche, qui éclaire en brûlant. Aussi : pièce d'un moteur à essence qui allume le mélange.|
+MIROIR|Surface polie qui réfléchit les images. Au figuré : ce qui reflète fidèlement quelque chose.|
+TAPIS|Grande pièce de tissu épais qui recouvre le sol. « Mettre sur le tapis » : mettre un sujet en discussion.|
+RIDEAU|Pièce de tissu suspendue devant une fenêtre, pour masquer la vue ou la lumière. Au théâtre, il se lève et se baisse.|
+SERRURE|Mécanisme fixé à une porte ou à un coffre, qu'on ouvre avec une clé.|
+ESCALIER|Suite de marches qui permet de monter ou descendre d'un niveau à un autre.|
+COULOIR|Passage long et étroit qui dessert plusieurs pièces. Aussi : voie réservée à certains véhicules.|
+GRENIER|Pièce sous le toit d'une maison, pour entreposer. Autrefois, endroit où l'on stockait le grain.|
+BALCON|Plateforme en saillie sur la façade d'un immeuble, fermée par une balustrade. Au théâtre, galerie en hauteur.|
+CLOCHE|Instrument en métal en forme de coupe renversée, qui sonne quand on le frappe. Aussi : couvercle bombé qui garde un plat au chaud.|
+HORLOGE|Grand appareil qui indique l'heure, fixe ou posé : à pendule, à cadran. « Horloge biologique » : rythme naturel du corps.|
+MARTEAU|Outil composé d'une tête de métal fixée à un manche, pour frapper, planter des clous. Aussi : un des osselets de l'oreille.|
+SCIE|Outil à lame dentée pour couper le bois, le métal ou la pierre. Aussi : chanson répétée à l'excès.|
+PINCEAU|Instrument à poils fixés à un manche, pour étaler de la peinture ou de la colle.|
+PARAPLUIE|Toile tendue sur une armature pliante, pour se protéger de la pluie. Au figuré : protection.|
+LUNETTES|Paire de verres montés sur une armature, qu'on porte pour corriger sa vue ou protéger ses yeux du soleil.|
+ÉCHARPE|Longue bande de tissu qui se porte autour du cou pour se protéger du froid.|
+BIJOU|Objet de parure précieux : bague, collier, bracelet. Un « bijou » désigne aussi quelque chose de très réussi.|
+BAGUE|Anneau qu'on porte au doigt. La bague de fiançailles se donne en promesse de mariage.|
+COLLIER|Bijou ou lien qu'on met autour du cou, pour un humain ou un animal.|
+PARFUM|Odeur agréable ; ou produit liquide qu'on applique sur la peau pour sentir bon. Aussi : saveur d'une glace.|
+SAVON|Produit qui mousse et nettoie le corps ou le linge, fabriqué à partir de graisses et de soude. Le savon de Marseille est célèbre.|
+PEIGNE|Objet à dents, pour démêler ou coiffer les cheveux. « Passer au peigne fin » : examiner minutieusement.|
+FUSÉE|Engin propulsé par un moteur à réaction, qui s'élève dans l'espace. Aussi : pièce d'artifice qui monte en l'air.|
+VOILIER|Bateau qui avance grâce à ses voiles, c'est-à-dire grâce au vent.|
+AÉROPORT|Lieu aménagé pour le décollage, l'atterrissage et l'accueil des avions et des passagers.|
+TUNNEL|Galerie creusée sous une montagne, un fleuve ou une ville, pour le passage de routes, de trains. Le tunnel sous la Manche relie la France à l'Angleterre.|
+PHARE|Tour élevée au bord de la mer, équipée d'une puissante lumière pour guider les navires. Aussi : projecteur d'une voiture.|
+CHÂTEAU|Grande demeure fortifiée au Moyen Âge, résidence d'un seigneur, ou grand palais plus tard (Versailles). « Château de cartes » : fragile.|
+MUSÉE|Lieu où l'on conserve et expose des œuvres d'art, des objets historiques ou scientifiques, pour le public. Le Louvre en est un.|
+MAÇON|Ouvrier qui construit des murs et des bâtiments avec des briques, des pierres et du mortier.|
+PLOMBIER|Artisan qui installe et répare les tuyaux, les robinets et le chauffage.|
+POMPIER|Professionnel ou bénévole qui éteint les incendies et porte secours aux personnes. Le mot vient de la pompe à eau.|
+AVOCAT|Professionnel du droit qui conseille et défend ses clients devant la justice. Aussi : fruit à chair verte et onctueuse.|
+MAIRE|Élu qui dirige une commune, avec son conseil municipal, pour six ans.|
+SOLDAT|Militaire du rang qui sert dans une armée. Soldat inconnu : monument aux morts non identifiés.|
+PILOTE|Personne qui conduit un avion, un navire ou une voiture de course. En informatique, programme qui commande un périphérique.|
+ARBITRE|Personne chargée de faire respecter les règles pendant un match et de trancher les litiges.|
+MÉDAILLE|Pièce de métal frappée, offerte en récompense (or, argent, bronze), ou en souvenir d'un événement ou d'un saint.|
+GOLF|Sport où l'on frappe une petite balle avec des clubs, afin de la faire entrer dans des trous, le moins de coups possible.|
+BOXE|Sport de combat où deux adversaires se frappent à coups de poing, avec des gants, pendant des reprises.|
+JUDO|Art martial japonais fondé sur des projections et des immobilisations, qui signifie « voie de la souplesse ».|
+JOYSTICK|Manette à levier qu'on incline pour diriger un personnage ou un avion dans un jeu vidéo.|
+ARCADE|Salle de jeux vidéo avec de grosses bornes payantes. Aussi : ouverture en arc d'un mur ou d'un pont.|
+BOSS|Dans un jeu vidéo, ennemi puissant qu'il faut vaincre à la fin d'un niveau. Aussi : patron, en anglais.|
+QUÊTE|Dans un jeu de rôle, mission confiée au joueur par un personnage. Au sens ancien : recherche, comme la quête du Graal.|
+AVATAR|Personnage ou image qui représente un joueur ou un internaute en ligne. Dans l'hindouisme, incarnation d'un dieu.|
+PIXEL|Plus petit élément d'une image numérique : un carré de couleur. Une image est faite de millions de pixels.|
+CLAN|Groupe de joueurs unis dans un jeu en ligne. À l'origine, groupe de familles écossaises ou irlandaises sous un même chef.|
+PSEUDO|Nom d'emprunt qu'on choisit sur internet, à la place de son vrai nom. Abrégé de « pseudonyme ».|
+BUG|Défaut dans un programme qui le fait mal fonctionner. Le mot anglais veut dire « insecte ».|
+LOGICIEL|Ensemble de programmes qui permet à un ordinateur de faire une tâche précise : traitement de texte, jeu, navigateur.|
+ATOME|Plus petite particule d'un élément chimique : un noyau (protons, neutrons) autour duquel tournent des électrons.|
+CELLULE|Plus petite unité vivante : tout être vivant est fait de cellules. Aussi : petite pièce d'une prison, d'un monastère ou d'une ruche.|
+VIRUS|Agent infectieux minuscule, qui ne peut se multiplier qu'à l'intérieur d'une cellule vivante. En informatique : programme malveillant.|
+MICROBE|Être vivant minuscule, visible seulement au microscope, comme une bactérie. Certains causent des maladies, beaucoup sont utiles.|
+CHIMIE|Science qui étudie la composition de la matière et ses transformations, les réactions entre substances.|
+PHYSIQUE|Science qui étudie la matière, l'énergie, le mouvement, la lumière, les forces. Aussi : apparence du corps.|
+BIOLOGIE|Science du vivant : étude des êtres vivants, de leur fonctionnement et de leur évolution.|
+GÉOMÉTRIE|Branche des mathématiques qui étudie les figures (points, droites, cercles, solides), leurs formes, leurs mesures.|
+OXYGÈNE|Gaz de l'air indispensable à la respiration et à la combustion. Il représente environ 21 % de l'atmosphère.|
+CARBONE|Élément chimique de symbole C, présent dans tous les êtres vivants. Le diamant et le graphite en sont des formes pures.|
+GAZ|État de la matière sans forme ni volume propres, qui occupe tout l'espace disponible, comme l'air. Aussi : combustible domestique.|
+LIQUIDE|État de la matière qui coule et prend la forme du récipient, comme l'eau. Aussi : argent en espèces.|
+SOLIDE|État de la matière qui garde sa forme, comme la pierre ou le bois. Au figuré : robuste.|
+LUMIÈRE|Rayonnement qui rend les choses visibles. Elle va à environ 300 000 km par seconde, ce qui fait d'elle la chose la plus rapide connue.|
+CHALEUR|Énergie qui fait monter la température, ou sensation de chaud. Au figuré : ardeur, enthousiasme.|
+DINOSAURE|Grand reptile du passé qui a dominé la Terre pendant plus de 150 millions d'années et a disparu il y a 66 millions d'années. Les oiseaux en descendent.|
+SQUELETTE|Ensemble des os qui forment la charpente du corps et protègent les organes. Un adulte humain en a 206.|
+PHARAON|Souverain de l'Égypte ancienne, considéré comme un dieu vivant. Toutankhamon et Ramsès II en sont.|
+PYRAMIDE|Monument à base carrée et à faces triangulaires, qui servait de tombeau aux pharaons. La plus grande est celle de Khéops, à Gizeh. Aussi : solide géométrique.|
+BATAILLE|Combat de grande ampleur entre deux armées. Aussi : lutte acharnée, comme la bataille d'oreillers.|
+RÉVOLUTION|Changement brusque et profond, souvent par la force. La Révolution française commence en 1789. Aussi : tour complet d'un astre autour d'un autre.|
+NAPOLÉON|Napoléon Ier (1769-1821), général corse devenu empereur des Français en 1804. Vaincu à Waterloo en 1815, il meurt en exil à Sainte-Hélène.|
+ZEUS|Roi des dieux de la mythologie grecque, maître du ciel et de la foudre, qui vit sur le mont Olympe. Chez les Romains, il s'appelle Jupiter.|
+TITAN|Dans la mythologie grecque, géant d'une génération divine antérieure à celle de Zeus. Aussi : plus gros satellite de Saturne.|
+VIKING|Navigateur et guerrier scandinave qui, du VIIIe au XIe siècle, a pillé puis colonisé une partie de l'Europe, avec ses drakkars.|
+LÉGENDE|Récit populaire, mêlant faits réels et imaginaire, transmis de génération en génération. Aussi : texte qui explique les signes d'une carte.|
+MYTHE|Récit fabuleux des temps anciens qui met en scène dieux et héros, et explique le monde. Au figuré : croyance fausse mais répandue.|
+FANTÔME|Esprit d'un mort qui, selon les croyances, revient hanter les vivants, souvent représenté sous un drap blanc.|
+VAMPIRE|Mort-vivant des légendes qui se nourrit du sang des vivants. Dracula, de Bram Stoker, en est le plus célèbre. Aussi : chauve-souris sanguivore.|
+FÉE|Être féminin imaginaire doté de pouvoirs magiques, dans les contes, comme la marraine de Cendrillon.|
+GÉANT|Être de taille démesurée, dans les contes et les légendes. Au figuré : très grande entreprise, ou personne exceptionnelle.|
+LYON|Grande ville du Rhône, entre le Rhône et la Saône. Célèbre pour sa gastronomie, la fête des Lumières, et ses traboules, passages couverts entre deux rues.|
+MARSEILLE|Plus ancienne ville de France, grand port de la Méditerranée, fondée par les Phocéens vers 600 av. J.-C. On l'appelle la « cité phocéenne ».|
+NICE|Ville de la Côte d'Azur, célèbre pour sa promenade des Anglais, son carnaval et sa salade niçoise.|
+LILLE|Capitale des Flandres françaises et du Nord, grande ville du nord de la France, connue pour sa braderie.|
+TOULOUSE|Ville du sud-ouest de la France, surnommée « la ville rose » à cause de ses briques. Capitale de l'aéronautique (Airbus).|
+BORDEAUX|Grand port fluvial de la Gironde, sur la Garonne. Appelée « le port de la Lune » à cause de la forme du fleuve, elle est la capitale des vins.|
+NANTES|Ville de la Loire-Atlantique, ancienne capitale des ducs de Bretagne. Jules Verne y est né.|
+RENNES|Capitale de la Bretagne, en Ille-et-Vilaine.|
+ESPAGNE|Pays du sud-ouest de l'Europe, sur la péninsule Ibérique. Capitale : Madrid.|
+ITALIE|Pays d'Europe du Sud en forme de botte, avec Rome pour capitale, berceau de l'Empire romain et de la Renaissance.|
+ALLEMAGNE|Grand pays d'Europe centrale, dont la capitale est Berlin. Divisé en deux de 1949 à 1990.|
+BELGIQUE|Pays d'Europe du Nord-Ouest, voisin de la France. Capitale : Bruxelles, aussi siège de l'Union européenne.|
+SUISSE|Pays de l'Europe centrale, neutre, couvert par les Alpes. Capitale fédérale : Berne.|
+JAPON|Archipel d'Asie de l'Est, au large de la Chine. Capitale : Tokyo. On l'appelle « pays du Soleil-Levant ».|
+CHINE|Pays le plus peuplé d'Asie avec 1,4 milliard d'habitants, doté de la Grande Muraille. Capitale : Pékin.|
+INDE|Pays d'Asie du Sud, très peuplé, avec le Taj Mahal et le Gange. Capitale : New Delhi.|
+BRÉSIL|Plus grand pays d'Amérique du Sud, le seul où l'on parle portugais. Carnaval de Rio ; capitale : Brasilia.|
+CANADA|Deuxième plus grand pays du monde, en Amérique du Nord. Sa feuille d'érable est son emblème. Capitale : Ottawa.|
+ÉGYPTE|Pays du nord-est de l'Afrique, traversé par le Nil, avec ses pyramides. Capitale : Le Caire.|
+AFRIQUE|Deuxième plus grand continent, avec 54 pays. On y trouve le Sahara, le Nil et la savane. C'est le berceau de l'humanité.|
+EUROPE|Continent à l'ouest de l'Asie, qu'on appelle parfois le « vieux continent ». Aussi : l'Union européenne.|
+ASIE|Plus vaste et plus peuplé des continents, de la Turquie au Japon.|
+AMÉRIQUE|Continent à l'ouest de l'Atlantique, nommé d'après Amerigo Vespucci, explorateur italien. Il comprend le Nord, le Centre et le Sud.|
+ALPES|Plus grande chaîne de montagnes d'Europe de l'Ouest, avec le Mont-Blanc (4 805 m), qui touche la France, l'Italie, la Suisse, l'Autriche…|
+SEINE|Fleuve du nord de la France, qui traverse Paris et se jette dans la Manche près du Havre.|
+CORSE|Île française de la Méditerranée, surnommée « l'île de Beauté », patrie de Napoléon. Capitale : Ajaccio.|
+BRETAGNE|Région de l'ouest de la France, célèbre pour ses côtes, ses menhirs, ses crêpes et sa culture celtique.|
+SUÈDE|Pays de Scandinavie, au nord de l'Europe, dont la capitale est Stockholm.|
+GRÈCE|Pays du sud-est de l'Europe, berceau de la démocratie et des Jeux olympiques. Capitale : Athènes.|
+PORTUGAL|Pays du sud-ouest de l'Europe, à l'ouest de l'Espagne. Capitale : Lisbonne.|
+IRLANDE|Île à l'ouest de la Grande-Bretagne, et pays dont la capitale est Dublin. Surnommée « l'île d'Émeraude ».|

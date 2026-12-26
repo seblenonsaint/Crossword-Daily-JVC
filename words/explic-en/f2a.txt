@@ -1,0 +1,230 @@
+RIVE|The edge of a river or lake, the land that touches the water. Right bank and left bank are named looking downstream. A bank.|
+VAGUE|A rolling movement of the water surface, pushed by wind. Figuratively: a large arrival (a heatwave). A wave.|
+ORAGE|A violent disturbance of the atmosphere, with lightning, thunder, heavy rain and sometimes hail. A storm.|
+NUAGE|A mass of tiny water drops or ice crystals floating in the sky. It gives rain. A cloud.|
+FORÊT|A large area covered with trees. It is an ecosystem home to many animals and plants. A forest.|
+TIGE|The part of a plant that holds the leaves and flowers and carries sap. Also: a thin rod. A stem.|
+RACINE|The part of a plant that goes into the soil to take up water and minerals. Also: an origin, or part of a word. A root.|
+FEUILLE|The green part of a plant that catches light to make its food (photosynthesis). Also: a sheet of paper. A leaf.|
+FRUIT|The part of a plant that holds the seeds, often sweet and edible: apple, orange, cherry.|
+PÊCHE|A fruit with fuzzy skin and a big stone. Also: the activity of catching fish (spelled with "ê"). A peach.|
+PRUNE|A small round or oval stone fruit, purple, yellow or red, that grows on the plum tree. Dried, it is a prune. A plum.|
+RAISIN|The fruit of the vine, which grows in bunches. It is eaten fresh or dried, and made into juice and wine. A grape.|
+CERISE|A small red stone fruit with a long stalk, from the cherry tree, ripe in summer. A cherry.|
+MELON|A big round fruit with sweet, fragrant flesh, from the squash family. Also: a round hat.|
+FENÊTRE|An opening in a wall, closed with glass, that lets in light and air. Also: an area of a computer screen. A window.|
+SALON|A room where you receive guests and relax. Also: an exhibition (book fair), or a hairdresser's. A living room.|
+CUISINE|The room where meals are made. Also: the art of cooking. A kitchen.|
+PAGE|Each side of a leaf of a book or notebook. Also: a screen of a website.|
+CRAYON|A tool for writing or drawing, made of a lead (graphite or colour) in wood. A pencil.|
+PAPIER|A material in sheets made from wood fibres, on which you write, print or wrap. Paper.|
+LETTRE|A sign of the alphabet (A, B, C...). Also: a written message sent by post. A letter.|
+MOT|A set of letters or sounds that forms a unit of meaning in a language, like this word. A word.|
+PHRASE|A series of organised words that expresses a complete idea. It starts with a capital letter and ends with a full stop. A sentence.|
+TEXTE|A set of written sentences that form a whole: an article, a poem, a novel. A text.|
+CLASSE|A group of students who study together; the room where they study. Also: a category or level (social class, first class). A class.|
+ÉLÈVE|A person who is taught at school. A pupil.|
+PROF|A casual short form of "professeur": a person who teaches.|
+COURS|A lesson given by a teacher. Also: the flow of a river (cours d'eau), the price of a share on the stock market. A class.|
+EXAMEN|A test used to measure knowledge. Also: a careful check, like a medical examination. An exam.|
+NOTE|A number grade for school work. Also: a musical sound, or a short text written to remember. A mark, a note.|
+MATHS|Short for "mathématiques": the science of numbers, shapes and logical reasoning. Maths.|
+NOMBRE|A quantity you count or measure: 1, 2, 3... Also: a grammar category (singular or plural). A number.|
+CHIFFRE|A sign used to write numbers: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Also: an amount. A digit.|
+CARRÉ|A shape with four equal sides and four right angles. In maths, the square of a number is that number times itself. A square.|
+CERCLE|A closed curved line whose points are all at the same distance from the centre. Also: a group of people. A circle.|
+ANGLE|The opening between two lines that meet, measured in degrees. Also: the corner of a street or a piece of furniture. An angle.|
+LIGNE|A continuous stroke, straight or curved. Also: a row of people or words, or a transport line. A line.|
+POINT|A tiny mark with no size, in geometry. Also: the punctuation sign at the end of a sentence, or a score in a game. A point, a full stop.|
+FORME|The outer look of an object or shape. Also: good physical condition ("être en forme"). A shape.|
+TEMPS|The duration that passes, which we measure in seconds, minutes, hours. Also: the weather, and the tense of a verb (present, past). Time.|
+HEURE|A period of 60 minutes, one twenty-fourth of a day. Also: a precise moment of the day. An hour.|
+MINUTE|A period of 60 seconds, one sixtieth of an hour. A minute.|
+SEMAINE|A period of seven days, from Monday to Sunday. France usually counts five working days. A week.|
+MOIS|A period of one twelfth of a year: January, February... It lasts 28 to 31 days. A month.|
+ANNÉE|A period of 365 days (366 in leap years), the time the Earth takes to go around the Sun. Split into 12 months. A year.|
+PRINTEMPS|The season after winter, from March to June: buds open and days get longer. Spring.|
+AUTOMNE|The season between summer and winter, from September to December: leaves fall. Time of the grape harvest. Autumn.|
+VILLAGE|A small rural settlement, smaller than a town, with a few hundred or thousand people.|
+PLACE|An open public space in a town, surrounded by buildings. Also: a spot, a seat or a rank in a table. A square.|
+PONT|A structure that crosses a river, a road or a railway to let people pass. Also: a day off between two public holidays. A bridge.|
+AMIE|A female person you share friendship with. The male form is "ami". A friend.|
+PARENT|A father or mother. In the plural, "les parents": the father and mother. Also: a family member.|
+JOUEUR|A person who takes part in a game or a sport. Also: a person who likes to gamble. A player.|
+SCORE|The total of points obtained in a game or match. An English word that became common.|
+RÈGLE|An instruction you must follow in a game or in society. Also: a straight marked tool for drawing lines, or a period (in the plural). A rule, a ruler.|
+ÉNIGME|A question to solve, hard to guess. The Sphinx of Greek legend asked travellers some. A riddle.|
+INDICE|A sign that helps you find something, as in an investigation or crosswords. Also: a figure used as a reference (price index). A clue.|
+RÉPONSE|What you say or do when you are asked. Also: the solution of a problem. An answer.|
+SECRET|Information you keep hidden and do not reveal. Also: hidden, kept apart.|
+IDÉE|A thought, a picture in the mind, a plan you imagined. "Avoir une idée" means to find a solution. An idea.|
+SAVOIR|All the knowledge gained. Also a verb: to know a fact, to be able to do something.|
+CALME|No agitation or noise. Also: cool-headedness, self-control. Calm.|
+PAIX|No war or conflict; peace of mind. The Nobel Peace Prize rewards peacemakers. Peace.|
+FORCE|The ability to act, push or resist, physical or moral. In physics, what can change the movement of a body. Strength.|
+VITESSE|The distance covered per unit of time: for example 50 kilometres an hour. Also: quickness. Speed.|
+ÉNERGIE|The ability to do work or give heat, or a person's drive. It exists in several forms: heat, light, movement, electricity. Energy.|
+MUSIQUE|The art of combining sounds (melody, rhythm, harmony). Also: a piece of music. Music.|
+CHANT|A melody made with the voice. Also: a way of singing, or a bird's call. Singing, song.|
+DANSE|A series of body movements in rhythm, often to music. Waltz, tango and hip-hop are dances. Dance.|
+IMAGE|A representation of an object by drawing, photo, cinema or mirror. Also: the idea you have of someone. A picture.|
+PHOTO|Short for photographie: a picture taken with a device that captures light.|
+FILM|A cinema work: a story in moving pictures with sound. Also: a thin layer (cling film). A film.|
+SCÈNE|The part of a theatre where actors perform. Also: an episode of a play or film, or an argument (faire une scène). A stage, a scene.|
+ÉCRAN|A surface on which pictures appear: TV, computer, phone. Also: something that protects (sunscreen). A screen.|
+RADIO|A way of broadcasting sound by waves, or the device that receives them. Also: short for radiography (a picture of bones).|
+VOIX|Sounds made by the throat to speak or sing. Also: an opinion expressed by a vote. A voice.|
+SON|A vibration of the air heard by the ear. Also: a possessive word (his, her), or part of the wheat grain (bran). Sound.|
+BRUIT|An unpleasant or loud sound that bothers. Also: a rumour going round. Noise.|
+SANG|The red liquid that flows in the vessels and carries oxygen and nutrients all over the body. Blood.|
+FER|A very common grey metal, symbol Fe, that rusts in damp. Mixed with carbon, it gives steel. Iron.|
+BOIS|The hard material from the trunk and branches of trees. Also: a small forest. Wood.|
+PIERRE|A hard mineral material: rock, pebble. Also: a building material. Stone.|
+VERRE|A clear, fragile material made by heating sand. Also: a container for drinking. Glass.|
+RENARD|A small wild canine with red fur and a bushy tail, known for being sly. He is the hero of the Roman de Renart. A fox.|
+CHÈVRE|A farm animal that gives milk used to make cheese. The male is the billy goat, its young the kid. A goat.|
+COCHON|A farm animal raised for its meat (ham, sausage). A synonym of pig. It has a corkscrew tail.|
+OIE|A large farmyard bird with a long neck and white or grey feathers. Its foie gras is liked. A goose.|
+RAT|A big rodent with a long bare tail, living in sewers, attics and ports. Pet rats are kept as companions.|
+ZÈBRE|An African animal of the horse family, with black and white stripes. Each zebra has its own stripes.|
+DAUPHIN|A clever, playful sea mammal that whistles and communicates with ultrasound. Also: the king of France's eldest son. A dolphin.|
+BALEINE|The biggest animal in the world, a sea mammal that breathes through blowholes. The blue whale is up to 30 m long. A whale.|
+REQUIN|A big sea fish with a cartilage skeleton and sharp teeth. Few are dangerous to humans. A shark.|
+FOURMI|A small social insect that lives in colonies in an anthill and works without rest, like in the fable. An ant.|
+PAPILLON|An insect with big coloured wings, born from a caterpillar after passing through the chrysalis. Also: a swimming stroke, a bow tie, or a night club. A butterfly.|
+ARAIGNÉE|A small animal with eight legs that spins silk webs to catch insects. It is not an insect. A spider.|
+GRENOUILLE|A small amphibian with smooth skin and strong back legs that croaks and jumps. Its young is the tadpole. A frog.|
+AIGLE|A large bird of prey with wide wings and sharp sight, a symbol of strength and power. An eagle.|
+HIBOU|A night bird of prey with big round eyes and tufts on its head (the "ears"). It flies silently. An owl.|
+CERF|A large forest mammal whose male has antlers that fall and grow back each year. The female is the doe. A deer.|
+MOUCHE|A small flying insect that buzzes and feeds on sweet or rotting matter. Also: a small beard under the lip. A fly.|
+MONTAGNE|A large natural rise in the ground, higher than a hill. A mountain.|
+COLLINE|A small rounded rise in the ground, lower than a mountain. A hill.|
+DÉSERT|A dry region with few people, where it rarely rains. There are hot ones (Sahara) and cold ones (Antarctica). A desert.|
+OCÉAN|A huge area of salt water covering more than 70% of the Earth. The five oceans: Atlantic, Pacific, Indian, Arctic, Southern.|
+ÎLE|Land surrounded by water on all sides, in the sea, a lake or a river. An island.|
+FLEUVE|A large watercourse that flows into the sea or ocean, unlike a river (rivière) that flows into another watercourse. A river.|
+RUISSEAU|A small shallow watercourse that feeds rivers. A stream.|
+GLACE|Water in solid form, which forms at 0 °C. Also: ice cream, or a mirror. Ice.|
+SABLE|A material made of tiny grains of rock or shell. Found on beaches and in deserts. Sand.|
+TERRE|Our planet, the third from the Sun. Also: ground, the material where plants grow. Earth.|
+PLANÈTE|A body that goes around a star, without giving its own light. The Sun has eight planets, including Earth. A planet.|
+ÉTOILE|A body that shines with its own light, like the Sun. Also: a five-pointed figure, or a celebrity. A star.|
+HERBE|A low green plant that covers the ground in meadows and lawns. Also: a scented or medicinal plant. Grass.|
+CHAMP|Land that is farmed or meant for farming. Also: a field of activity (research field). A field.|
+JARDIN|A piece of land where you grow flowers, vegetables or trees, for pleasure or food. A garden.|
+DOIGT|Each of the five moving parts at the end of the hand: thumb, index, middle, ring, little. Also toes for the foot. A finger.|
+CHEVEU|A hair that grows on a human head. We have about 100,000.|
+PEAU|The covering of the body. It is the biggest organ: it protects, feels touch and controls temperature. Skin.|
+OS|A hard, solid part of the skeleton, made mostly of calcium. An adult human body has 206. A bone.|
+MUSCLE|An organ made of fibres that contract to produce movement. There are about 600 muscles in the human body.|
+FOIE|A big organ under the ribs, on the right, which filters blood and makes bile. Foie gras is from a goose or duck. The liver.|
+MÉDECIN|A health professional who treats the sick and prescribes treatments after long studies. A doctor.|
+HÔPITAL|A place where the sick and injured are treated, with doctors, nurses and beds. A hospital.|
+SOMMEIL|A natural state of rest where you are unconscious and the body recovers. We sleep on average eight hours a night. Sleep.|
+RÊVE|A series of pictures and feelings you live during sleep. Also: a wish, an aim. A dream.|
+SANTÉ|The state of a body and mind that work well. We say "à votre santé" when we toast. Health.|
+FATIGUE|A state of tiredness of body or mind after effort or lack of sleep.|
+BEURRE|A yellow fat taken from milk cream by churning. You spread it or melt it in cooking. Butter.|
+THÉ|A hot drink made by soaking leaves of the tea plant, from Asia. There is green, black and white tea.|
+CHOCOLAT|A food made from ground, sweetened cocoa beans, as a bar or a drink. Chocolate.|
+SALADE|A green plant with tender leaves eaten raw. Also: a cold dish of dressed vegetables. A salad.|
+TOMATE|A red fruit used as a vegetable, rich in water. The base of ketchup and sauces. It comes from America. A tomato.|
+CAROTTE|A crunchy orange root, rich in vitamin A, eaten raw or cooked. Rabbits love it. A carrot.|
+OIGNON|A bulb with layered skins and a strong taste. It makes you cry when you cut it, because of an irritating gas. An onion.|
+AIL|A bulb made of cloves, with a strong taste and smell, which flavours dishes. In stories, it keeps vampires away. Garlic.|
+RIZ|A cereal grown in Asia in paddy fields, whose cooked grains are eaten. The base of the diet of half of humanity. Rice.|
+PÂTES|A food made of flour and water, shaped into tubes, shells or ribbons: spaghetti, tagliatelle, macaroni. Pasta.|
+JAMBON|A salted, dried or cooked pork leg. White ham is cooked, the raw kind is dried. Ham.|
+SAUCISSE|A casing filled with seasoned minced meat, which is cooked. Examples: the Strasbourg sausage, the Toulouse sausage.|
+STEAK|A slice of beef, grilled or pan-fried. An English word; "steak haché" is minced meat shaped as a patty.|
+POULET|A farmyard bird raised for its meat and eggs. Also, in slang, a police officer. A chicken.|
+MIEL|A sweet substance made by bees from flower nectar. Honey.|
+VIN|An alcoholic drink made by fermenting grape juice. France is known for its wines (Bordeaux, Burgundy, Champagne). Wine.|
+JUS|A liquid taken from a fruit or vegetable by pressing. Also: the sauce of cooked meat. Juice.|
+RECETTE|A list of ingredients and steps to make a dish. Also: money received. A recipe.|
+FOUR|A closed kitchen device that heats to cook food. Also: the failure of a show (faire un four). An oven.|
+POÊLE|A flat pan with a long handle for frying or grilling (la poêle, feminine). Also: a heating stove (le poêle, masculine).|
+COUTEAU|A cutting tool made of a blade and a handle, to cut food or carve. A knife.|
+FOURCHETTE|A piece of cutlery with prongs (usually four) to stick food and bring it to the mouth. A fork.|
+CUILLÈRE|A hollow piece of cutlery with a long handle, for eating liquids, soups and desserts. A spoon.|
+ASSIETTE|A flat or deep dish where you put food to eat it. A plate.|
+BOUTEILLE|A container with a narrow neck (glass or plastic) that holds drinks. A bottle.|
+CANAPÉ|A long, comfortable seat for several people. Also: a small topped toast served as a nibble. A sofa.|
+GARAGE|A place where you keep a car. Also: a car repair shop.|
+CAVE|A room under a house, in the basement, where you keep bottles or supplies. A cellar.|
+MONTRE|A small clock worn on the wrist. Also: the verb "montrer" conjugated (il montre). A watch.|
+SEAU|A cylindrical container with a handle, to carry water or materials. Children have one at the beach. A bucket.|
+CORDE|A thick, flexible bundle of braided threads, used to tie or climb. Also: the string of a musical instrument. A rope.|
+CLOU|A small pointed metal rod driven with a hammer to fix something. "Le clou du spectacle" is the highlight. A nail.|
+PEINTURE|The art of representing pictures with colour on a surface. Also: the coloured material spread on a wall. Paint.|
+CHAUSSURE|A piece of clothing worn on the feet: trainer, boot, loafer, sandal. A shoe.|
+MANTEAU|A long, warm garment worn over others to protect from cold. A coat.|
+PANTALON|A garment covering the lower body, from the hips to the ankles, with two legs. Trousers.|
+CHEMISE|An upper-body garment with sleeves and a collar, buttoned at the front. A shirt.|
+BROSSE|A tool with bristles to clean, comb or paint: toothbrush, hairbrush. A brush.|
+TÉLÉPHONE|A device that lets you talk at a distance, and today surf the internet. Invented in the 19th century by Graham Bell. A telephone.|
+CLAVIER|A set of keys on a computer, piano or synthesiser, that you press to write or play. A keyboard.|
+ORDINATEUR|An electronic machine that processes information according to programs. It is used to write, calculate, play and browse. A computer.|
+MÉTRO|An underground train in big cities. Short for "chemin de fer métropolitain". The Paris metro dates from 1900.|
+PORT|A place on the coast or a river where boats shelter. Also: the act of carrying something (wearing a helmet), or the cost of sending. A port.|
+GARE|A stopping place for trains where travellers get on and off. A station.|
+CINÉMA|The art of filming stories in moving pictures. Also: a hall where you see films on a big screen. Cinema.|
+MARCHÉ|A public place where traders sell their goods, often outdoors. Also: all economic trade. A market.|
+MAGASIN|A place where products are sold to customers. A synonym of shop.|
+BANQUE|An institution that keeps customers' money, gives loans and manages accounts. Also: a reserve (blood bank). A bank.|
+ARGENT|Money, what is used to pay. Also: a precious white metal, symbol Ag. Silver.|
+PRIX|The sum to pay to buy something. Also: a reward (Nobel Prize). A price.|
+CADEAU|An object you give someone to please them, at Christmas, for a birthday... A gift.|
+FÊTE|A day of celebration, religious or civil, like Christmas or 14 July. Also: a party among friends.|
+NOËL|A Christian feast on 25 December, which marks the birth of Jesus. Gifts are given and the tree is decorated. Christmas.|
+AIR|A mix of gases (nitrogen, oxygen...) that we breathe. Also: a tune, or an appearance ("avoir l'air content").|
+OR|A shiny yellow precious metal, very resistant to rust, symbol Au. Used for jewellery and bars. Also: a word meaning "now" or "yet". Gold.|
+DOS|The back part of the human body, between the neck and the waist. Also: the back of a document, the rear of an object. The back.|
+ROUE|A disc that turns around an axle to move a vehicle. Invented over 5,000 years ago. A wheel.|
+BOULANGER|A craftsman who makes and sells bread, baguettes and pastries. A baker.|
+BOUCHER|A shopkeeper who prepares and sells meat. A butcher.|
+PEINTRE|An artist who makes pictures with paint. Also: a worker who paints the walls of buildings. A painter.|
+POLICIER|An officer in charge of enforcing the law, ensuring safety and arresting criminals. A police officer.|
+JUGE|A magistrate who delivers justice, settles a dispute or tries an accused person. Also: a referee in a contest. A judge.|
+PRINCE|A king's son or member of a royal family. Also: the ruler of a small state, like Monaco.|
+CHEVALIER|A medieval nobleman, a soldier on horseback who followed a code of honour: chivalry. Also: a member of an order (knight of the Legion of Honour). A knight.|
+MARIN|A person who works on a boat. Also: about the sea (sea breeze). A sailor.|
+PAYSAN|A person who lives in the countryside and farms the land or raises animals. A synonym of farmer. A peasant.|
+CUISINIER|A person whose job is to prepare meals, in a restaurant or canteen. A cook.|
+SERVEUR|A person who serves customers in a restaurant or café. Also: a central computer that provides services over the network. A waiter, a server.|
+CHANTEUR|A person who sings, as a job or for pleasure. A singer.|
+ACTEUR|A person who plays a role in the theatre, cinema or on television. Figuratively: someone who takes part in something. An actor.|
+POÈTE|A person who writes poems. Hugo, Verlaine and Baudelaire are some. A poet.|
+AUTEUR|A person who wrote a book, a play or a song. Also: the one who is behind something. An author.|
+FACTEUR|A person who delivers mail and parcels. Also: an element that contributes to a result, or a number you multiply. A postman, a factor.|
+CHAUFFEUR|A person who drives a vehicle, like a bus or taxi. Also: a person employed to drive a car. A driver.|
+INGÉNIEUR|A specialist trained to design and lead technical projects: bridges, machines, software. An engineer.|
+ARTISTE|A person who makes works of art: painter, musician, sculptor, actor... An artist.|
+SAVANT|A person with wide scientific knowledge. Also: learned and well read. A scholar.|
+RUGBY|A team sport with an oval ball, played by hand and foot, with tries, conversions and scrums. Born in England in 1823, at Rugby.|
+BASKET|A team sport where you throw a ball into a basket hung at 3.05 m. Also: a sports shoe. Basketball.|
+NATATION|The sport or activity of swimming in water. The strokes are: crawl, breaststroke, backstroke, butterfly. Swimming.|
+COURSE|A speed contest between competitors. Also: a trip, or food shopping (faire les courses). A race.|
+SAUT|The act of rising into the air with a run-up, pushing off the ground. Found in athletics (long jump, high jump). A jump.|
+FILET|A network of meshes of string or thread, used to catch (fishing), to separate (tennis, volleyball) or to hold (shopping net). Also: a cut of meat or fish. A net, a fillet.|
+STADE|A large field surrounded by stands, where sports competitions take place. Also: a stage (stage of an illness). A stadium.|
+ÉQUIPE|A group of people who work or play together: a football team, a rescue team. A team.|
+CHAMPION|The winner of a sports competition. Also: an outstanding person in a field. A champion.|
+VICTOIRE|Winning a fight, a competition or a war. Opposite: defeat. Victory.|
+DÉFAITE|Losing a battle, a match or an election. Opposite: victory. Defeat.|
+BUT|An aim you target. In sport, a point scored by sending the ball into the goal. Also: the goal itself. A goal.|
+RAQUETTE|A tool made of a frame with stretched strings and a handle to hit the ball in tennis or badminton. Also: a shoe for walking on snow. A racket.|
+SKI|A long, narrow board fixed to the feet to glide on snow. Also: the sport of gliding on snow.|
+MANETTE|A small box with buttons that you hold to control a video game or a console. Also: a hand-operated lever. A controller.|
+NIVEAU|A height or floor. In a video game, a stage to pass. Also: a tool that measures if something is level, or a degree of skill. A level.|
+FORUM|A discussion space on the internet, where anyone can post messages. In ancient Rome, the central public square.|
+TOPIC|A subject of discussion on a forum, with the participants' messages. An English word meaning "subject".|
+MESSAGE|Information, written or spoken, passed to someone. Also: the main idea of a work.|
+CODE|A set of rules or symbols: highway code, secret code. In computing, a series of instructions that make a program.|
+INTERNET|A worldwide network of computers linked together, which allows people to exchange information. The web is a part of it.|
+SITE|A set of web pages linked together, found at an address. Also: a geographical place, like a historic site.|
+LIEN|A clickable element on a web page that leads to another page. Also: a relationship between two people or things. A link.|
+CLIC|The act of pressing a mouse button. Also: a short, light sound. A click.|
+ROBOT|A machine programmed to do tasks automatically. The word comes from Czech "robota" (forced labour).|
+DRONE|A small aircraft with no pilot on board, controlled from a distance. Also: the male bee, which does not work.|

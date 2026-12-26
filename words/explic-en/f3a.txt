@@ -1,0 +1,190 @@
+CORBEAU|A big black bird with a strong beak and a harsh cry (a caw). In La Fontaine's fable, he lets the fox flatter him and loses his cheese.|
+MOINEAU|A small brown and grey bird, very common in towns, living near houses and eating seeds and crumbs. A sparrow.|
+HÉRISSON|A small night animal with a back covered in spines. When in danger, it rolls into a ball. It eats insects and slugs. A hedgehog.|
+ÉCUREUIL|A small rodent with a long bushy tail that climbs trees and stores nuts and acorns for winter. A squirrel.|
+CHAMEAU|A large desert animal with two humps (the dromedary has only one), which can go a long time without drinking. A camel.|
+PINGOUIN|A black and white sea bird of the cold Arctic regions. Careful: the penguin (manchot) lives in Antarctica and cannot fly either.|
+FAUCON|A fast bird of prey with pointed wings, trained for hunting (falconry). The peregrine falcon is the fastest animal in a dive.|
+PERROQUET|A bird with bright colours and a hooked beak, able to copy the human voice. A parrot.|
+HIRONDELLE|A small migrating bird with a forked tail, which comes back in spring. It builds its mud nest under roofs. "One swallow does not make a summer."|
+ESCARGOT|A land mollusc with a spiral shell that moves by crawling on a slimy foot. It is eaten in Burgundy with parsley butter. A snail.|
+LIÈVRE|A mammal like a big rabbit, with long ears and strong back legs, very fast. In the fable he loses to the tortoise. A hare.|
+MOUSTIQUE|A small flying insect. The female bites to feed on blood and can spread diseases (malaria, dengue). A mosquito.|
+CRABE|A crustacean with a flat shell and two claws, which moves sideways. A crab.|
+PIEUVRE|A sea mollusc with eight arms with suckers, clever, able to change colour and squirt ink. An octopus.|
+MÉDUSE|A clear sea animal shaped like an umbrella, with stinging tentacles. In myth, a monster with snakes for hair. A jellyfish.|
+LICORNE|A legendary animal like a white horse with a twisted horn on its forehead. A symbol of purity in legends. A unicorn.|
+VALLÉE|A long area between two slopes, cut by a river or a glacier. A valley.|
+VOLCAN|A mountain through which magma comes out: lava, ash and gas. It can be active, asleep or extinct.|
+CASCADE|A natural waterfall, when a stream drops from a height. Figuratively: a quick series of events.|
+GLACIER|A big mass of ice that slowly flows down a mountain valley. Also: an ice-cream seller.|
+CAVERNE|A large natural hollow in rock, open to the outside. Prehistoric people took shelter in it. A cave.|
+FALAISE|A vertical rock wall at the seaside, like at Étretat. A cliff.|
+DUNE|A hill of sand formed by wind in a desert or on a beach. The Dune du Pilat is the highest in Europe.|
+COMÈTE|An icy body that grows a long glowing tail near the Sun. Halley's comet comes back every 76 years.|
+GALAXIE|A huge group of stars, gas and dust. Ours is called the Milky Way.|
+UNIVERS|Everything that exists: matter, energy, space and time. According to science, it began with the Big Bang about 13.8 billion years ago.|
+AURORE|The first light of day, before sunrise. A polar aurora (northern or southern) is coloured light in the sky near the poles.|
+BROUILLARD|A very low cloud made of fine water droplets, which reduces visibility. Fog.|
+TEMPÊTE|A very violent wind, often with rain, snow or big waves. A storm.|
+ÉCLAIR|A bright light made by the electric discharge of lightning in a storm. Also: a long cake filled with cream.|
+TONNERRE|A loud, rumbling noise made by lightning. We hear it after the flash, because sound is slower than light. Thunder.|
+FOUDRE|An electric discharge between a cloud and the ground. It can hit trees or buildings. Lightning.|
+GRÊLE|Rain of hard ice grains, hailstones, formed in storm clouds. It damages crops. Hail.|
+BRISE|A light, soft wind, like the one that blows from the sea to the land during the day. A breeze.|
+ARBUSTE|A small plant with a woody stem branching from the base, shorter than a tree: lilac, rose, hazel. A shrub.|
+BUISSON|A clump of close shrubs, sometimes thorny, like brambles. A bush.|
+PRAIRIE|A stretch of land covered with grass, where cattle graze or hay is cut. A meadow.|
+CHÊNE|A large tree with hard wood, lobed leaves and acorns. It sometimes lives more than 500 years. An oak.|
+SAPIN|A conifer with needles, decorated at Christmas. Its wood is used to make furniture. A fir.|
+PALMIER|A tree of hot countries with a straight trunk, topped with big fan-shaped or feathery leaves. The date palm is one.|
+BAMBOU|A giant plant of the grass family, with a hollow, very strong stem, which grows very fast. It is the panda's food.|
+MOUSSE|A small soft green plant that forms a carpet on stones, trunks and wet ground. Moss. Also: a light foam (of soap, of chocolate).|
+CHAMPIGNON|A living thing that is neither a plant nor an animal, like the porcini or the chanterelle. Careful: some are deadly, never pick them without an expert.|
+TULIPE|A spring flower shaped like a cup, which grows from a bulb. The Netherlands grows millions.|
+MARGUERITE|A white flower with a yellow heart, found in meadows. You pull its petals saying "he loves me, he loves me not".|
+LILAS|A shrub whose clusters of small mauve or white flowers, very fragrant, open in spring. A lilac.|
+ORCHIDÉE|A flowering plant of great variety, often delicate and striking. Vanilla is an orchid.|
+MUGUET|A small white flower with little bells and a delicate scent, given on 1 May as a lucky charm. The whole plant is poisonous. Lily of the valley.|
+CACTUS|A fleshy plant of dry regions, covered with spines, which stores water in its stem.|
+LAVANDE|A scented plant with purple flowers. Its fields colour Provence in summer. Lavender.|
+GENOU|The joint between the thigh and the leg, which lets you bend your leg. The knee.|
+COUDE|The joint in the middle of the arm, which lets you bend it. The elbow.|
+ONGLE|A hard, horny plate at the end of the fingers. It grows throughout life. A nail.|
+JOUE|The fleshy, rounded part on each side of the face, under the eyes. "Tendre l'autre joue" means to forgive. A cheek.|
+FRONT|The part of the face between the eyebrows and the hair. Also: the fighting line of an army. The forehead.|
+CERVEAU|An organ protected by the skull, which controls the body and lets us think, feel and remember. The brain.|
+POUMON|The organ of breathing: each of the two lungs brings oxygen into the blood and takes out carbon dioxide.|
+RHUME|A mild virus infection of the nose and throat, with sneezing, a runny nose and cough, which heals alone in a few days. A cold.|
+FIÈVRE|Body temperature above 38 °C, often a sign of infection: the body is fighting. Fever.|
+REMÈDE|A way to cure or relieve an illness: a medicine, a treatment. Figuratively: a solution to a problem.|
+POIVRE|A hot spice from the berries of the pepper plant, ground over dishes. It can make you sneeze. Pepper.|
+TARTE|A pastry made of a round dough case filled with fruit, cream or vegetables. Also, in slang: a slap.|
+SORBET|A frozen dessert made of fruit juice or pulp, water and sugar, with no milk or cream.|
+CRÊPE|A thin pancake of batter made of flour, eggs and milk, cooked in a pan. Eaten on Candlemas, 2 February.|
+SAUMON|A big fish with pink flesh that is born in a river, lives at sea and swims back to lay eggs where it was born. Smoked, it tops blinis. Salmon.|
+HUÎTRE|A shellfish that lives fixed to rocks, eaten raw. Some make pearls. An oyster.|
+MOULE|A small, long black shellfish that lives in clusters on rocks. Moules-frites is a typical dish of the North and Belgium. Also: a container for moulding. A mussel.|
+ANANAS|A tropical fruit with spiky skin and sweet yellow flesh, topped with stiff leaves. A pineapple.|
+NOIX|The fruit of the walnut tree, with a hard shell that splits in two. The nut can be eaten fresh or dry. "À la noix" means worthless. A walnut.|
+AMANDE|The edible seed of the almond tree, rich in oil. It is used to make milk, almond paste (marzipan) and pralines.|
+VINAIGRE|A sour liquid made by fermenting wine (or another liquid), used to season and preserve. Vinegar.|
+BIÈRE|An alcoholic drink made by fermenting grain (barley) flavoured with hops. Beer.|
+CIDRE|A sparkling alcoholic drink made by fermenting apple juice. A speciality of Brittany and Normandy. Cider.|
+ARMOIRE|A large piece of furniture with doors, for storing clothes or linen. A wardrobe.|
+TIROIR|A sliding box fitted in a piece of furniture, which you pull out to store things. A drawer.|
+ÉTAGÈRE|A board fixed to the wall or a piece of furniture with several boards, to put objects or books on. A shelf.|
+BOUGIE|A cylinder of wax with a wick, which gives light as it burns. Also: a part of a petrol engine that lights the mix. A candle.|
+MIROIR|A polished surface that reflects images. Figuratively: something that shows something truly. A mirror.|
+TAPIS|A large piece of thick cloth covering the floor. "Mettre sur le tapis" means to bring up a topic. A rug.|
+RIDEAU|A piece of cloth hung in front of a window, to hide the view or the light. In the theatre, it goes up and down. A curtain.|
+SERRURE|A mechanism fixed to a door or a chest, opened with a key. A lock.|
+ESCALIER|A series of steps to go up or down from one level to another. Stairs.|
+COULOIR|A long, narrow passage that serves several rooms. Also: a lane for certain vehicles. A corridor.|
+GRENIER|A room under the roof of a house, for storage. In the past, a place where grain was stored. An attic.|
+BALCON|A platform sticking out of the front of a building, closed by a railing. In a theatre, a high gallery. A balcony.|
+CLOCHE|A metal instrument shaped like an upside-down cup, which rings when struck. Also: a domed lid that keeps a dish warm. A bell.|
+HORLOGE|A large device that shows the time, fixed or placed: with a pendulum, with a dial. "Biological clock" is the natural rhythm of the body.|
+MARTEAU|A tool made of a metal head on a handle, to hit things and drive nails. Also: one of the small bones in the ear. A hammer.|
+SCIE|A tool with a toothed blade to cut wood, metal or stone. Also: a song repeated too much. A saw.|
+PINCEAU|A tool with hairs fixed to a handle, to spread paint or glue. A paintbrush.|
+PARAPLUIE|Cloth stretched on a folding frame to protect you from rain. Figuratively: protection. An umbrella.|
+LUNETTES|A pair of lenses in a frame, worn to correct your sight or protect your eyes from the sun. Glasses.|
+ÉCHARPE|A long strip of cloth worn around the neck to protect you from the cold. A scarf.|
+BIJOU|A precious ornament: a ring, a necklace, a bracelet. A "bijou" also means something very well done. A jewel.|
+BAGUE|A ring worn on the finger. The engagement ring is given as a promise of marriage.|
+COLLIER|A jewel or a band put around the neck, for a human or an animal. A necklace or a collar.|
+PARFUM|A pleasant smell; or a liquid put on the skin to smell nice. Also: the flavour of an ice cream. Perfume.|
+SAVON|A product that lathers and cleans the body or clothes, made from fats and soda. Marseille soap is famous. Soap.|
+PEIGNE|A toothed object to untangle or style hair. "Passer au peigne fin" means to examine very carefully. A comb.|
+FUSÉE|A vehicle pushed by a jet engine that rises into space. Also: a firework that shoots up. A rocket.|
+VOILIER|A boat that moves thanks to its sails, that is, thanks to the wind. A sailing boat.|
+AÉROPORT|A place built for planes to take off and land, and to receive passengers. An airport.|
+TUNNEL|A passage dug under a mountain, a river or a city for roads and trains. The Channel Tunnel links France and England.|
+PHARE|A tall tower by the sea, with a strong light to guide ships. Also: a car's headlight. A lighthouse.|
+CHÂTEAU|A large fortified home in the Middle Ages, a lord's residence, or later a large palace (Versailles). "Château de cartes" means fragile. A castle.|
+MUSÉE|A place that keeps and shows works of art, historical or scientific objects to the public. The Louvre is one. A museum.|
+MAÇON|A worker who builds walls and buildings with bricks, stones and mortar. A mason.|
+PLOMBIER|A craftsman who fits and repairs pipes, taps and heating. A plumber.|
+POMPIER|A professional or volunteer who puts out fires and rescues people. The word comes from the water pump. A firefighter.|
+AVOCAT|A legal professional who advises and defends clients in court. Also: a fruit with green, creamy flesh. A lawyer, or an avocado.|
+MAIRE|An elected official who runs a commune, with the town council, for six years. A mayor.|
+SOLDAT|A military man in the ranks who serves in an army. The Unknown Soldier: a monument to unidentified dead. A soldier.|
+PILOTE|A person who drives a plane, a ship or a racing car. In computing, a program that controls a device. A pilot or a driver.|
+ARBITRE|A person in charge of enforcing the rules in a match and settling disputes. A referee.|
+MÉDAILLE|A stamped piece of metal given as a prize (gold, silver, bronze), or in memory of an event or a saint. A medal.|
+GOLF|A sport where you hit a small ball with clubs to put it into holes in as few strokes as possible.|
+BOXE|A combat sport where two opponents hit each other with their fists, in gloves, over rounds. Boxing.|
+JUDO|A Japanese martial art based on throws and holds, meaning "the gentle way".|
+JOYSTICK|A lever controller you tilt to steer a character or a plane in a video game.|
+ARCADE|A video game room with big coin-operated machines. Also: an arch-shaped opening in a wall or a bridge.|
+BOSS|In a video game, a powerful enemy you must beat at the end of a level. Also: the chief.|
+QUÊTE|In a role-playing game, a mission given to the player by a character. In the old sense: a search, like the quest for the Grail.|
+AVATAR|A character or picture that stands for a player or user online. In Hinduism, the incarnation of a god.|
+PIXEL|The smallest element of a digital image: a square of colour. A picture is made of millions of pixels.|
+CLAN|A group of players united in an online game. Originally, a group of Scottish or Irish families under one chief.|
+PSEUDO|A made-up name you choose online instead of your real name. Short for "pseudonym".|
+BUG|A flaw in a program that makes it work badly. The English word means "insect".|
+LOGICIEL|A set of programs that lets a computer do a specific task: word processing, a game, a browser. Software.|
+ATOME|The smallest particle of a chemical element: a nucleus (protons, neutrons) with electrons moving around it.|
+CELLULE|The smallest living unit: every living thing is made of cells. Also: a small room in a prison, a monastery or a hive.|
+VIRUS|A tiny infectious agent that can only multiply inside a living cell. In computing: a harmful program.|
+MICROBE|A tiny living thing, visible only under a microscope, like a bacterium. Some cause diseases, many are useful.|
+CHIMIE|The science that studies what matter is made of and how it changes, the reactions between substances. Chemistry.|
+PHYSIQUE|The science that studies matter, energy, movement, light and forces. Also: the look of a body. Physics.|
+BIOLOGIE|The science of living things: the study of living beings, how they work and how they evolve. Biology.|
+GÉOMÉTRIE|A branch of mathematics that studies shapes (points, lines, circles, solids), their forms and measures. Geometry.|
+OXYGÈNE|A gas in the air needed for breathing and burning. It makes up about 21% of the atmosphere. Oxygen.|
+CARBONE|A chemical element, symbol C, found in all living things. Diamond and graphite are pure forms of it. Carbon.|
+GAZ|A state of matter with no shape or volume of its own, which fills all the space available, like air. Also: a fuel used at home. Gas.|
+LIQUIDE|A state of matter that flows and takes the shape of its container, like water. Also: cash money. Liquid.|
+SOLIDE|A state of matter that keeps its shape, like stone or wood. Figuratively: strong. Solid.|
+LUMIÈRE|Radiation that makes things visible. It travels at about 300,000 km per second, the fastest thing known. Light.|
+CHALEUR|Energy that raises temperature, or the feeling of hot. Figuratively: warmth, enthusiasm. Heat.|
+DINOSAURE|A large reptile of the past that ruled the Earth for over 150 million years and died out 66 million years ago. Birds come from them. A dinosaur.|
+SQUELETTE|All the bones that form the frame of the body and protect the organs. An adult human has 206. A skeleton.|
+PHARAON|A ruler of ancient Egypt, seen as a living god. Tutankhamun and Ramses II were pharaohs.|
+PYRAMIDE|A monument with a square base and triangular sides, used as a tomb for pharaohs. The biggest is Khufu's, at Giza. Also: a geometric solid. A pyramid.|
+BATAILLE|A large-scale fight between two armies. Also: a fierce struggle, like a pillow fight. A battle.|
+RÉVOLUTION|A sudden and deep change, often by force. The French Revolution began in 1789. Also: a full turn of one body around another.|
+NAPOLÉON|Napoleon I (1769-1821), a Corsican general who became emperor of the French in 1804. Beaten at Waterloo in 1815, he died in exile on Saint Helena.|
+ZEUS|The king of the gods in Greek myth, master of the sky and lightning, who lives on Mount Olympus. The Romans call him Jupiter.|
+TITAN|In Greek myth, a giant of a divine generation before Zeus. Also: the biggest moon of Saturn.|
+VIKING|A Scandinavian sailor and warrior who, from the 8th to the 11th century, raided and then settled part of Europe, with his longships.|
+LÉGENDE|A popular story mixing real facts and imagination, passed down through generations. Also: the text that explains the signs on a map.|
+MYTHE|A fabulous story from ancient times with gods and heroes, which explains the world. Figuratively: a false but widespread belief. A myth.|
+FANTÔME|The spirit of a dead person who, according to beliefs, comes back to haunt the living, often shown under a white sheet. A ghost.|
+VAMPIRE|A living dead from legends that feeds on the blood of the living. Bram Stoker's Dracula is the most famous. Also: a blood-sucking bat.|
+FÉE|An imaginary female being with magic powers, in tales, like Cinderella's godmother. A fairy.|
+GÉANT|A being of huge size, in tales and legends. Figuratively: a very big company, or an exceptional person. A giant.|
+LYON|A big city in the Rhône, between the Rhône and the Saône. Famous for its food, the Festival of Lights and its traboules, covered passages between two streets.|
+MARSEILLE|The oldest city in France, a big Mediterranean port, founded by Greeks from Phocaea around 600 BC. It is called "the Phocaean city".|
+NICE|A city on the Riviera, famous for its Promenade des Anglais, its carnival and its salade niçoise.|
+LILLE|The capital of French Flanders and of the North, a big city in northern France, known for its Braderie flea market.|
+TOULOUSE|A city in south-west France, nicknamed "the pink city" because of its bricks. The capital of aerospace (Airbus).|
+BORDEAUX|A big river port in the Gironde, on the Garonne. Called "the Port of the Moon" because of the river's shape, it is the capital of wine.|
+NANTES|A city in Loire-Atlantique, old capital of the dukes of Brittany. Jules Verne was born there.|
+RENNES|The capital of Brittany, in Ille-et-Vilaine.|
+ESPAGNE|A country in south-west Europe, on the Iberian Peninsula. Capital: Madrid. Spain.|
+ITALIE|A country in southern Europe shaped like a boot, with Rome as its capital, birthplace of the Roman Empire and the Renaissance. Italy.|
+ALLEMAGNE|A large country in central Europe, whose capital is Berlin. Split in two from 1949 to 1990. Germany.|
+BELGIQUE|A country in north-west Europe, next to France. Capital: Brussels, also the seat of the European Union. Belgium.|
+SUISSE|A country in central Europe, neutral, covered by the Alps. Federal capital: Bern. Switzerland.|
+JAPON|An archipelago in East Asia, off the coast of China. Capital: Tokyo. It is called the "Land of the Rising Sun". Japan.|
+CHINE|The most populated country in Asia with 1.4 billion people, home of the Great Wall. Capital: Beijing. China.|
+INDE|A very populated country of South Asia, with the Taj Mahal and the Ganges. Capital: New Delhi. India.|
+BRÉSIL|The largest country in South America, the only one where Portuguese is spoken. Rio Carnival; capital: Brasília. Brazil.|
+CANADA|The second largest country in the world, in North America. Its maple leaf is its emblem. Capital: Ottawa.|
+ÉGYPTE|A country in north-east Africa, crossed by the Nile, with its pyramids. Capital: Cairo. Egypt.|
+AFRIQUE|The second largest continent, with 54 countries. It has the Sahara, the Nile and the savanna. It is the cradle of humankind. Africa.|
+EUROPE|A continent west of Asia, sometimes called the "old continent". Also: the European Union.|
+ASIE|The largest and most populated of the continents, from Turkey to Japan. Asia.|
+AMÉRIQUE|A continent west of the Atlantic, named after Amerigo Vespucci, an Italian explorer. It includes North, Central and South. America.|
+ALPES|The largest mountain range in western Europe, with Mont Blanc (4,805 m), touching France, Italy, Switzerland, Austria... The Alps.|
+SEINE|A river in northern France that flows through Paris and into the English Channel near Le Havre.|
+CORSE|A French island in the Mediterranean, nicknamed "the Island of Beauty", Napoleon's birthplace. Capital: Ajaccio. Corsica.|
+BRETAGNE|A region in western France, famous for its coasts, menhirs, crêpes and Celtic culture. Brittany.|
+SUÈDE|A Scandinavian country in northern Europe, whose capital is Stockholm. Sweden.|
+GRÈCE|A country in south-east Europe, birthplace of democracy and the Olympic Games. Capital: Athens. Greece.|
+PORTUGAL|A country in south-west Europe, west of Spain. Capital: Lisbon.|
+IRLANDE|An island west of Great Britain, and a country whose capital is Dublin. Nicknamed "the Emerald Isle". Ireland.|

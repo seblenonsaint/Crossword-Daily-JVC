@@ -1,0 +1,230 @@
+RIVE|Bord d'une rivière, d'un fleuve ou d'un lac, la terre qui touche l'eau. Rive droite et rive gauche s'entendent dans le sens du courant.|
+VAGUE|Mouvement ondulant de la surface de l'eau, poussé par le vent. Au figuré : arrivée massive (vague de chaleur).|
+ORAGE|Perturbation violente de l'atmosphère, avec éclairs, tonnerre, pluie forte et parfois grêle.|
+NUAGE|Masse de minuscules gouttelettes d'eau ou de cristaux de glace en suspension dans le ciel. Il donne la pluie.|
+FORÊT|Grande étendue couverte d'arbres. C'est un écosystème qui abrite beaucoup d'animaux et de plantes.|
+TIGE|Partie de la plante qui porte les feuilles et les fleurs et conduit la sève. Aussi : petite barre mince.|
+RACINE|Partie d'une plante qui s'enfonce dans le sol pour y puiser l'eau et les sels minéraux. Aussi : origine, ou partie d'un mot.|
+FEUILLE|Partie verte d'une plante, qui capte la lumière pour fabriquer sa nourriture (photosynthèse). Aussi : feuille de papier.|
+FRUIT|Partie de la plante qui contient les graines, souvent sucrée et comestible : pomme, orange, cerise.|
+PÊCHE|Fruit à peau duveteuse et à gros noyau. Aussi : activité qui consiste à attraper des poissons (avec un « ê »).|
+PRUNE|Petit fruit rond ou ovale à noyau, violet, jaune ou rouge, qui pousse sur le prunier. Séchée, c'est un pruneau.|
+RAISIN|Fruit de la vigne, qui pousse en grappes. On le mange frais ou sec, et on en fait du jus et du vin.|
+CERISE|Petit fruit rouge à noyau et à longue queue, du cerisier, qui mûrit en été.|
+MELON|Gros fruit rond à chair sucrée et parfumée, de la famille des courges. Aussi : chapeau rond.|
+FENÊTRE|Ouverture dans un mur, fermée par un vitrage, qui laisse passer la lumière et l'air. Aussi : zone d'un écran d'ordinateur.|
+SALON|Pièce où l'on reçoit les invités et où l'on se détend. Aussi : exposition (salon du livre) ou lieu de coiffure.|
+CUISINE|Pièce où l'on prépare les repas. Aussi : art de faire à manger.|
+PAGE|Chaque côté d'une feuille de livre ou de cahier. Aussi : écran d'un site web.|
+CRAYON|Instrument pour écrire ou dessiner, fait d'une mine (graphite ou couleur) entourée de bois.|
+PAPIER|Matière en feuilles fabriquée à partir de fibres de bois, sur laquelle on écrit, imprime ou emballe.|
+LETTRE|Signe de l'alphabet (A, B, C…). Aussi : message écrit qu'on envoie par la poste.|
+MOT|Ensemble de lettres ou de sons qui forme une unité de sens dans une langue, comme ce mot-ci.|
+PHRASE|Suite de mots organisés qui exprime une idée complète. Elle commence par une majuscule et finit par un point.|
+TEXTE|Ensemble de phrases écrites qui forment un tout : un article, un poème, un roman.|
+CLASSE|Groupe d'élèves qui étudient ensemble ; salle où ils étudient. Aussi : catégorie ou niveau (classe sociale, première classe).|
+ÉLÈVE|Personne qui reçoit un enseignement à l'école.|
+PROF|Abréviation familière de « professeur » : personne qui enseigne.|
+COURS|Leçon donnée par un enseignant. Aussi : déplacement d'un fleuve (cours d'eau), prix d'une action en bourse.|
+EXAMEN|Épreuve qui sert à mesurer des connaissances. Aussi : inspection attentive, comme un examen médical.|
+NOTE|Évaluation chiffrée d'un travail scolaire. Aussi : son de musique, ou petit texte écrit pour se souvenir.|
+MATHS|Abréviation de « mathématiques » : science des nombres, des figures et des raisonnements logiques.|
+NOMBRE|Quantité que l'on compte ou mesure : 1, 2, 3… Aussi : catégorie grammaticale (singulier ou pluriel).|
+CHIFFRE|Signe qui sert à écrire les nombres : 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Aussi : montant.|
+CARRÉ|Figure à quatre côtés égaux et quatre angles droits. En mathématiques, le carré d'un nombre est ce nombre multiplié par lui-même.|
+CERCLE|Ligne courbe fermée dont tous les points sont à égale distance du centre. Aussi : groupe de personnes.|
+ANGLE|Ouverture entre deux droites qui se coupent, mesurée en degrés. Aussi : coin d'une rue ou d'un meuble.|
+LIGNE|Trait continu, droit ou courbe. Aussi : rangée de personnes ou de mots, ou ligne de transport.|
+POINT|Marque minuscule sans dimension, en géométrie. Aussi : signe de ponctuation à la fin d'une phrase, ou score au jeu.|
+FORME|Aspect extérieur d'un objet ou d'une figure. Aussi : bonne condition physique (« être en forme »).|
+TEMPS|Durée qui passe et que l'on mesure en secondes, minutes, heures. Aussi : la météo, et le temps d'un verbe (présent, passé).|
+HEURE|Durée de 60 minutes, vingt-quatrième partie d'un jour. Aussi : moment précis de la journée.|
+MINUTE|Durée de 60 secondes, soixantième partie d'une heure.|
+SEMAINE|Période de sept jours, du lundi au dimanche. La France compte généralement cinq jours ouvrés.|
+MOIS|Période d'un douzième d'année : janvier, février… Il dure 28 à 31 jours.|
+ANNÉE|Période de 365 jours (366 les années bissextiles), temps que met la Terre pour tourner autour du Soleil. Divisée en 12 mois.|
+PRINTEMPS|Saison de l'année qui suit l'hiver, de mars à juin : les bourgeons éclosent et les jours rallongent.|
+AUTOMNE|Saison entre l'été et l'hiver, de septembre à décembre : les feuilles tombent. Époque des vendanges.|
+VILLAGE|Petite agglomération rurale, plus petite qu'une ville, avec quelques centaines ou milliers d'habitants.|
+PLACE|Espace public découvert dans une ville, entouré de bâtiments. Aussi : emplacement, siège ou rang dans un classement.|
+PONT|Ouvrage qui enjambe un cours d'eau, une route ou une voie ferrée pour permettre le passage. Aussi : jour de congé entre deux fériés.|
+AMIE|Personne de sexe féminin avec laquelle on a de l'amitié. L'équivalent au masculin est « ami ».|
+PARENT|Père ou mère. Au pluriel, « les parents » : le père et la mère. Aussi : membre de la famille.|
+JOUEUR|Personne qui participe à un jeu ou à un sport. Aussi : personne qui aime jouer de l'argent.|
+SCORE|Total de points obtenus dans un jeu ou un match. Mot anglais devenu courant.|
+RÈGLE|Consigne qu'il faut respecter dans un jeu ou en société. Aussi : instrument droit gradué pour tracer des lignes, ou menstruation (au pluriel).|
+ÉNIGME|Question à résoudre, difficile à deviner. Le Sphinx de la légende grecque en posait aux voyageurs.|
+INDICE|Signe qui aide à découvrir quelque chose, comme dans une enquête ou des mots croisés. Aussi : chiffre servant de repère (indice des prix).|
+RÉPONSE|Ce qu'on dit ou fait quand on est questionné. Aussi : solution d'un problème.|
+SECRET|Information qu'on garde cachée et qu'on ne révèle pas. Aussi : qui est caché, tenu à l'écart.|
+IDÉE|Pensée, représentation dans l'esprit, projet ou plan imaginé. « Avoir une idée » : trouver une solution.|
+SAVOIR|Ensemble de connaissances acquises. Aussi : verbe : connaître un fait, être capable de faire quelque chose.|
+CALME|Absence d'agitation ou de bruit. Aussi : sang-froid, maîtrise de soi.|
+PAIX|Absence de guerre, de conflits ; tranquillité de l'âme. Le prix Nobel de la paix récompense des acteurs de paix.|
+FORCE|Capacité à agir, à pousser ou à résister, physique ou morale. En physique, ce qui peut modifier le mouvement d'un corps.|
+VITESSE|Distance parcourue par unité de temps : par exemple 50 kilomètres à l'heure. Aussi : rapidité.|
+ÉNERGIE|Capacité à produire un travail ou de la chaleur, ou entrain d'une personne. Elle existe sous plusieurs formes : chaleur, lumière, mouvement, électricité.|
+MUSIQUE|Art de combiner les sons (mélodie, rythme, harmonie). Aussi : œuvre musicale.|
+CHANT|Mélodie produite avec la voix. Aussi : manière de chanter, ou cri d'un oiseau.|
+DANSE|Suite de mouvements du corps en rythme, souvent sur de la musique. Valse, tango, hip-hop sont des danses.|
+IMAGE|Représentation d'un objet par le dessin, la photo, le cinéma ou le miroir. Aussi : idée qu'on se fait de quelqu'un.|
+PHOTO|Abréviation de photographie : image obtenue avec un appareil qui capte la lumière.|
+FILM|Œuvre de cinéma : histoire en images animées avec du son. Aussi : mince pellicule (film plastique).|
+SCÈNE|Partie du théâtre où jouent les acteurs. Aussi : épisode d'une pièce ou d'un film, ou dispute (faire une scène).|
+ÉCRAN|Surface sur laquelle apparaissent les images : télé, ordinateur, téléphone. Aussi : ce qui protège (écran solaire).|
+RADIO|Moyen de diffusion de sons par ondes, ou appareil qui les capte. Aussi : abréviation de radiographie (image des os).|
+VOIX|Sons produits par la gorge pour parler ou chanter. Aussi : opinion exprimée par un vote.|
+SON|Vibration de l'air perçue par l'oreille. Aussi : déterminant possessif, ou partie du grain de blé (le son).|
+BRUIT|Son désagréable ou fort, gênant. Aussi : rumeur qui circule.|
+SANG|Liquide rouge qui circule dans les vaisseaux et transporte l'oxygène et les nutriments dans tout le corps.|
+FER|Métal gris très courant, de symbole Fe, qui rouille à l'humidité. Allié au carbone, il donne l'acier.|
+BOIS|Matière dure tirée du tronc et des branches des arbres. Aussi : petite forêt.|
+PIERRE|Matière minérale dure : roche, caillou. Aussi : matériau de construction.|
+VERRE|Matière transparente et fragile obtenue en chauffant du sable. Aussi : récipient pour boire.|
+RENARD|Petit canidé sauvage à fourrure rousse et à queue touffue, réputé rusé. Il est le héros du Roman de Renart.|
+CHÈVRE|Animal de ferme qui fournit un lait dont on fait du fromage. Son mâle est le bouc, son petit le chevreau.|
+COCHON|Animal de ferme élevé pour sa viande (jambon, saucisson). Synonyme de porc. Il a une queue en tire-bouchon.|
+OIE|Grand oiseau de basse-cour au long cou, à plumes blanches ou grises. Son foie gras est apprécié.|
+RAT|Gros rongeur à longue queue nue, qui vit dans les égouts, les greniers et les ports. Les rats d'élevage sont des animaux de compagnie.|
+ZÈBRE|Animal d'Afrique de la famille du cheval, au pelage rayé noir et blanc. Chaque zèbre a ses propres rayures.|
+DAUPHIN|Mammifère marin intelligent et joueur, qui émet des sifflements et communique par ultrasons. Aussi : fils aîné du roi de France.|
+BALEINE|Plus grand animal du monde, mammifère marin qui respire par des évents. La baleine bleue mesure jusqu'à 30 m.|
+REQUIN|Grand poisson marin à squelette de cartilage, aux dents tranchantes. Peu sont dangereux pour l'homme.|
+FOURMI|Petit insecte social qui vit en colonies dans une fourmilière et travaille sans relâche, comme dans la fable.|
+PAPILLON|Insecte aux grandes ailes colorées, qui naît d'une chenille après être passé par la chrysalide. Aussi : nage sportive, nœud, ou boîte de nuit.|
+ARAIGNÉE|Petit animal à huit pattes qui fabrique des toiles de soie pour attraper des insectes. Ce n'est pas un insecte.|
+GRENOUILLE|Petit amphibien à peau lisse, aux pattes arrière puissantes, qui coasse et sait sauter. Son petit est le têtard.|
+AIGLE|Grand oiseau de proie aux ailes larges, à la vue perçante, symbole de force et de puissance.|
+HIBOU|Oiseau de proie nocturne, avec de grands yeux ronds et des aigrettes sur la tête (les « oreilles »). Il vole sans bruit.|
+CERF|Grand mammifère des forêts dont le mâle porte des bois qui tombent et repoussent chaque année. La femelle est la biche.|
+MOUCHE|Petit insecte volant qui bourdonne et se nourrit de matières sucrées ou en décomposition. Aussi : petite barbe sous la lèvre.|
+MONTAGNE|Grande élévation naturelle du terrain, plus haute qu'une colline.|
+COLLINE|Petite élévation arrondie du terrain, moins haute qu'une montagne.|
+DÉSERT|Région aride et peu peuplée, où il pleut très rarement. Il en existe de chauds (Sahara) et de froids (Antarctique).|
+OCÉAN|Immense étendue d'eau salée qui recouvre plus de 70 % de la Terre. Les cinq océans : Atlantique, Pacifique, Indien, Arctique, Austral.|
+ÎLE|Terre entourée d'eau de tous les côtés, en mer, en lac ou en fleuve.|
+FLEUVE|Grand cours d'eau qui se jette dans la mer ou l'océan, contrairement à une rivière qui se jette dans un autre cours d'eau.|
+RUISSEAU|Petit cours d'eau peu profond, qui alimente les rivières.|
+GLACE|Eau à l'état solide, qui se forme à 0 °C. Aussi : crème glacée, ou miroir.|
+SABLE|Matière faite de petits grains de roche ou de coquillage. On en trouve sur les plages et dans les déserts.|
+TERRE|Notre planète, la troisième à partir du Soleil. Aussi : sol, matière où poussent les plantes.|
+PLANÈTE|Astre qui tourne autour d'une étoile, sans produire de lumière propre. Le Soleil a huit planètes, dont la Terre.|
+ÉTOILE|Astre qui brille de sa propre lumière, comme le Soleil. Aussi : figure à cinq branches, ou célébrité.|
+HERBE|Plante basse et verte qui couvre le sol des prés et des pelouses. Aussi : plante aromatique ou médicinale.|
+CHAMP|Terre cultivée ou destinée à l'agriculture. Aussi : domaine d'activité (champ de recherche).|
+JARDIN|Terrain où l'on cultive des fleurs, des légumes ou des arbres, pour le plaisir ou pour manger.|
+DOIGT|Chacune des cinq parties mobiles qui terminent la main : pouce, index, majeur, annulaire, auriculaire. Aussi, les orteils pour le pied.|
+CHEVEU|Poil qui pousse sur la tête de l'être humain. On en a environ 100 000.|
+PEAU|Enveloppe qui recouvre le corps. C'est le plus grand organe : elle protège, sent le toucher et régule la température.|
+OS|Pièce dure et solide du squelette, faite surtout de calcium. Le corps humain adulte en compte 206.|
+MUSCLE|Organe fait de fibres qui se contractent pour produire du mouvement. Il y a environ 600 muscles dans le corps humain.|
+FOIE|Gros organe sous les côtes, à droite, qui filtre le sang et fabrique la bile. Le foie gras est celui d'une oie ou d'un canard.|
+MÉDECIN|Professionnel de santé qui soigne les malades et prescrit des traitements après de longues études.|
+HÔPITAL|Établissement où l'on soigne les malades et les blessés, avec des médecins, infirmiers et lits.|
+SOMMEIL|État de repos naturel où l'on est inconscient et où le corps récupère. On dort en moyenne huit heures par nuit.|
+RÊVE|Suite d'images et d'impressions qu'on vit pendant le sommeil. Aussi : désir, aspiration.|
+SANTÉ|État d'un corps et d'un esprit qui fonctionnent bien. On dit « à votre santé » en trinquant.|
+FATIGUE|État de lassitude du corps ou de l'esprit après un effort ou un manque de sommeil.|
+BEURRE|Matière grasse jaune tirée de la crème du lait en la barattant. On le tartine ou le fait fondre en cuisine.|
+THÉ|Boisson chaude obtenue en infusant des feuilles du théier, plante d'Asie. Il existe du thé vert, noir, blanc.|
+CHOCOLAT|Aliment fait à partir des fèves de cacao broyées et sucrées, en tablette ou à boire.|
+SALADE|Plante verte à feuilles tendres qu'on mange crue. Aussi : plat froid de légumes assaisonnés.|
+TOMATE|Fruit rouge utilisé comme légume, riche en eau. Base du ketchup et des sauces. Originaire d'Amérique.|
+CAROTTE|Racine orangée croquante, riche en vitamine A, qu'on mange crue ou cuite. Les lapins l'adorent.|
+OIGNON|Bulbe à tuniques superposées, au goût fort. Il fait pleurer quand on le coupe, à cause d'un gaz irritant.|
+AIL|Bulbe composé de gousses, au goût et à l'odeur forts, qui parfume les plats. Dans les histoires, il éloigne les vampires.|
+RIZ|Céréale cultivée en Asie dans les rizières, dont on mange les grains cuits. Base de l'alimentation de la moitié de l'humanité.|
+PÂTES|Aliment fait de farine et d'eau, façonné en tubes, coquilles ou rubans : spaghettis, tagliatelles, macaronis.|
+JAMBON|Cuisse de porc salée, séchée ou cuite. Le jambon blanc est cuit, le cru est séché.|
+SAUCISSE|Boyau rempli de viande hachée assaisonnée, qu'on fait cuire. Exemple : la saucisse de Strasbourg, de Toulouse.|
+STEAK|Tranche de viande de bœuf, grillée ou poêlée. Mot anglais ; steak haché : viande hachée en galette.|
+POULET|Oiseau de basse-cour élevé pour sa chair et ses œufs. Aussi, familièrement, policier.|
+MIEL|Substance sucrée fabriquée par les abeilles à partir du nectar des fleurs.|
+VIN|Boisson alcoolisée obtenue par fermentation du jus de raisin. La France est connue pour ses vins (Bordeaux, Bourgogne, Champagne).|
+JUS|Liquide extrait d'un fruit ou d'un légume en le pressant. Aussi : sauce de la viande cuite.|
+RECETTE|Liste des ingrédients et étapes pour préparer un plat. Aussi : somme d'argent encaissée.|
+FOUR|Appareil de cuisine fermé, qui chauffe pour cuire les aliments. Aussi : échec d'un spectacle (faire un four).|
+POÊLE|Ustensile plat à long manche pour faire frire ou griller (la poêle, féminin). Aussi : appareil de chauffage (le poêle, masculin).|
+COUTEAU|Instrument tranchant composé d'une lame et d'un manche, pour couper la nourriture ou découper.|
+FOURCHETTE|Couvert à dents (en général quatre) pour piquer les aliments et les porter à la bouche.|
+CUILLÈRE|Couvert creux au manche allongé, pour manger les liquides, les soupes et les desserts.|
+ASSIETTE|Récipient plat ou creux où l'on met la nourriture pour la manger.|
+BOUTEILLE|Récipient à col étroit (verre ou plastique), qui contient des boissons.|
+CANAPÉ|Siège long et confortable pour plusieurs personnes. Aussi : petit toast garni, servi à l'apéritif.|
+GARAGE|Local où l'on abrite une voiture. Aussi : atelier de réparation automobile.|
+CAVE|Pièce située sous une maison, au sous-sol, où l'on garde des bouteilles ou des réserves.|
+MONTRE|Petite horloge qu'on porte au poignet. Aussi : verbe « montrer » conjugué (il montre).|
+SEAU|Récipient cylindrique à anse, pour transporter de l'eau ou des matériaux. Les enfants en ont un à la plage.|
+CORDE|Assemblage de fils tressés, épais et souple, qui sert à attacher ou à grimper. Aussi : fibre d'un instrument de musique.|
+CLOU|Petite tige de métal pointue qu'on enfonce avec un marteau pour fixer quelque chose. « Le clou du spectacle » : le moment fort.|
+PEINTURE|Art de représenter des images avec de la couleur sur une surface. Aussi : matière colorée qu'on étale sur un mur.|
+CHAUSSURE|Article d'habillement qu'on porte aux pieds : basket, botte, mocassin, sandale.|
+MANTEAU|Vêtement chaud et long qu'on met par-dessus les autres pour se protéger du froid.|
+PANTALON|Vêtement qui couvre le bas du corps, des hanches aux chevilles, avec deux jambes.|
+CHEMISE|Vêtement du haut du corps, avec des manches et un col, qui se boutonne sur le devant.|
+BROSSE|Outil à poils pour nettoyer, coiffer ou peindre : brosse à dents, brosse à cheveux.|
+TÉLÉPHONE|Appareil qui permet de parler à distance, et aujourd'hui de naviguer sur internet. Inventé au XIXe siècle par Graham Bell.|
+CLAVIER|Ensemble de touches d'un ordinateur, d'un piano ou d'un synthétiseur, qu'on frappe pour écrire ou jouer.|
+ORDINATEUR|Machine électronique qui traite des informations selon des programmes. Il sert à écrire, calculer, jouer, naviguer.|
+MÉTRO|Train souterrain qui circule dans les grandes villes. Abréviation de « chemin de fer métropolitain ». Le métro parisien date de 1900.|
+PORT|Endroit de la côte ou d'un fleuve où s'abritent les bateaux. Aussi : fait de porter quelque chose (port du casque), ou prix d'envoi.|
+GARE|Lieu d'arrêt des trains où montent et descendent les voyageurs.|
+CINÉMA|Art de filmer des histoires en images animées. Aussi : salle où l'on voit des films, sur grand écran.|
+MARCHÉ|Lieu public où des commerçants vendent leurs produits, souvent en plein air. Aussi : ensemble des échanges économiques.|
+MAGASIN|Lieu où l'on vend des produits aux clients. Synonyme de boutique.|
+BANQUE|Établissement qui garde l'argent des clients, accorde des prêts et gère les comptes. Aussi : réserve (banque du sang).|
+ARGENT|Monnaie, ce qui sert à payer. Aussi : métal blanc précieux, de symbole Ag.|
+PRIX|Somme à payer pour acheter quelque chose. Aussi : récompense (prix Nobel).|
+CADEAU|Objet qu'on offre à quelqu'un pour lui faire plaisir, à Noël, pour un anniversaire…|
+FÊTE|Jour de réjouissance ou de célébration, religieuse ou civile, comme Noël ou le 14 juillet. Aussi : réception entre amis.|
+NOËL|Fête chrétienne célébrée le 25 décembre, qui commémore la naissance de Jésus. On y offre des cadeaux et on décore le sapin.|
+AIR|Mélange de gaz (azote, oxygène…) qu'on respire. Aussi : mélodie, ou apparence (avoir l'air content).|
+OR|Métal jaune précieux et brillant, très résistant à la rouille, de symbole Au. On en fait des bijoux et des lingots. Aussi : conjonction (« or… »).|
+DOS|Partie arrière du corps humain, entre la nuque et les reins. Aussi : verso d'un document, partie arrière d'un objet.|
+ROUE|Disque qui tourne autour d'un axe, pour faire avancer un véhicule. Inventée il y a plus de 5 000 ans.|
+BOULANGER|Artisan qui fabrique et vend du pain, des baguettes et des viennoiseries.|
+BOUCHER|Commerçant qui prépare et vend de la viande.|
+PEINTRE|Artiste qui crée des tableaux avec de la peinture. Aussi : ouvrier qui peint les murs des bâtiments.|
+POLICIER|Agent chargé de faire respecter la loi, d'assurer la sécurité et d'arrêter les criminels.|
+JUGE|Magistrat qui rend la justice, tranche un litige ou juge un accusé. Aussi : arbitre dans un concours.|
+PRINCE|Fils d'un roi ou membre d'une famille royale. Aussi : souverain d'un petit État, comme Monaco.|
+CHEVALIER|Noble du Moyen Âge, soldat à cheval qui suivait un code d'honneur : la chevalerie. Aussi : membre d'un ordre (chevalier de la Légion d'honneur).|
+MARIN|Personne qui travaille sur un bateau. Aussi : relatif à la mer (brise marine).|
+PAYSAN|Personne qui vit à la campagne et cultive la terre ou élève des animaux. Synonyme : agriculteur.|
+CUISINIER|Personne dont le métier est de préparer les repas, dans un restaurant ou une cantine.|
+SERVEUR|Personne qui sert les clients au restaurant ou au café. Aussi : ordinateur central qui fournit des services par le réseau.|
+CHANTEUR|Personne qui chante, par profession ou par plaisir.|
+ACTEUR|Personne qui joue un rôle au théâtre, au cinéma ou à la télévision. Au figuré : personne qui prend part à quelque chose.|
+POÈTE|Personne qui écrit des poèmes. Hugo, Verlaine et Baudelaire en sont.|
+AUTEUR|Personne qui a écrit un livre, une pièce ou une chanson. Aussi : celui qui est à l'origine de quelque chose.|
+FACTEUR|Personne qui distribue le courrier et les colis. Aussi : élément qui contribue à un résultat, ou nombre qu'on multiplie.|
+CHAUFFEUR|Personne qui conduit un véhicule, comme un bus ou un taxi. Aussi : personne employée pour conduire une voiture.|
+INGÉNIEUR|Spécialiste formé pour concevoir et diriger des projets techniques : ponts, machines, logiciels.|
+ARTISTE|Personne qui crée des œuvres d'art : peintre, musicien, sculpteur, comédien…|
+SAVANT|Personne qui a des connaissances scientifiques étendues. Aussi : qui est instruit et érudit.|
+RUGBY|Sport d'équipe à ballon ovale, qui se joue à la main et au pied, avec des essais, des transformations et des mêlées. Né en Angleterre, en 1823, à Rugby.|
+BASKET|Sport d'équipe où l'on lance un ballon dans un panier suspendu à 3,05 m. Aussi : chaussure de sport.|
+NATATION|Sport ou activité de nager dans l'eau. Les nages sont : crawl, brasse, dos crawlé, papillon.|
+COURSE|Épreuve de vitesse entre concurrents. Aussi : trajet, ou achats alimentaires (faire les courses).|
+SAUT|Action de s'élever dans les airs avec un élan, en prenant appui sur le sol. Existe en athlétisme (en longueur, en hauteur).|
+FILET|Réseau de mailles, de ficelle ou de fil, qui sert à attraper (pêche), à séparer (tennis, volley) ou à retenir (filet à provisions). Aussi : morceau de viande ou de poisson.|
+STADE|Grand terrain entouré de tribunes, où ont lieu des compétitions sportives. Aussi : étape (stade d'une maladie).|
+ÉQUIPE|Groupe de personnes qui travaillent ou jouent ensemble : une équipe de football, une équipe de secours.|
+CHAMPION|Vainqueur d'une compétition sportive. Aussi : personne exceptionnelle dans un domaine.|
+VICTOIRE|Fait de gagner un combat, une compétition ou une guerre. Contraire : défaite.|
+DÉFAITE|Fait de perdre une bataille, un match ou une élection. Contraire : victoire.|
+BUT|Objectif visé. Au sport, point marqué en envoyant le ballon dans les cages. Aussi : les cages elles-mêmes.|
+RAQUETTE|Instrument fait d'un cadre à cordes tendues et d'un manche pour frapper la balle au tennis, au badminton. Aussi : chaussure pour marcher sur la neige.|
+SKI|Planche longue et étroite qu'on fixe aux pieds pour glisser sur la neige. Aussi : sport qui consiste à glisser sur la neige.|
+MANETTE|Petit boîtier à boutons qu'on tient pour contrôler un jeu vidéo ou une console. Aussi : levier à actionner à la main.|
+NIVEAU|Hauteur ou étage. Dans un jeu vidéo, étape à franchir. Aussi : instrument qui mesure l'horizontalité, ou degré de compétence.|
+FORUM|Espace de discussion sur internet, où chacun peut poster des messages. Dans la Rome antique, place publique centrale.|
+TOPIC|Sujet de discussion sur un forum, avec les messages des participants. Mot anglais qui veut dire « sujet ».|
+MESSAGE|Information écrite ou orale transmise à quelqu'un. Aussi : idée principale d'une œuvre.|
+CODE|Ensemble de règles ou de symboles : code de la route, code secret. En informatique, suite d'instructions qui forment un programme.|
+INTERNET|Réseau mondial d'ordinateurs connectés entre eux, qui permet d'échanger des informations. Le web en est une partie.|
+SITE|Ensemble de pages web liées entre elles, accessibles à une adresse. Aussi : lieu géographique, comme un site historique.|
+LIEN|Élément cliquable d'une page web qui mène vers une autre page. Aussi : relation entre deux personnes ou choses.|
+CLIC|Action d'appuyer sur un bouton de la souris. Aussi : bruit sec et léger.|
+ROBOT|Machine programmée pour effectuer des tâches automatiquement. Le mot vient du tchèque « robota » (travail forcé).|
+DRONE|Petit aéronef sans pilote à bord, commandé à distance. Aussi : mâle de l'abeille, qui ne travaille pas.|

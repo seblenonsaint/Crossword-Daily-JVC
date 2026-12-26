@@ -1,0 +1,210 @@
+RUSSIE|Plus grand pays du monde, à cheval sur l'Europe et l'Asie. Capitale : Moscou.|
+MAROC|Pays d'Afrique du Nord, à l'ouest de l'Algérie, connu pour Marrakech et Casablanca. Capitale : Rabat.|
+ALGÉRIE|Pays d'Afrique du Nord, le plus grand d'Afrique par la superficie. Sa capitale est Alger, dont la Casbah est le vieux quartier.|
+AUSTRALIE|Pays-continent de l'hémisphère sud, célèbre pour ses kangourous, ses koalas et l'opéra de Sydney. Capitale : Canberra.|
+DÉMOCRATIE|Régime politique où le pouvoir appartient au peuple, qui choisit ses dirigeants par le vote. Le mot vient du grec « demos » (peuple) et « kratos » (pouvoir).|
+NOOB|Dans le jargon du jeu en ligne, débutant maladroit. Peut être une moquerie ou un simple constat. Vient de l'anglais « newbie ».|
+LAG|Retard entre une action du joueur et sa réponse dans un jeu en ligne, causé par une connexion lente. Le mot anglais veut dire « décalage ».|
+BALAYETTE|Petit balai à manche court qu'on utilise avec une pelle pour ramasser la poussière. Aussi : prise de judo qui fait tomber l'adversaire.|
+BASSINE|Grande cuvette ronde, peu profonde, pour laver ou faire cuire (confiture).|
+BIBELOT|Petit objet décoratif qu'on pose sur un meuble, sans grande valeur.|
+CHANDELIER|Support à plusieurs branches pour des bougies. Aussi : fabricant de chandelles.|
+CHARNIÈRE|Pièce de métal à deux parties articulées, qui permet à une porte ou un couvercle de pivoter. Au figuré : moment de transition.|
+DÉTERGENT|Produit qui détache la saleté, comme la lessive ou le liquide vaisselle.|
+LITERIE|Tout ce qui compose un lit : sommier, matelas, draps, couettes, oreillers.|
+LOCATAIRE|Personne qui loue un logement et paie un loyer au propriétaire.|
+MOQUETTE|Revêtement de sol en tissu épais fixé sur toute la surface d'une pièce.|
+PLAID|Grande couverture de laine à carreaux, d'origine écossaise, pour se couvrir sur un canapé ou en voyage.|
+PLANCHER|Sol d'une pièce fait de planches de bois. Aussi : le niveau minimal d'un chiffre.|
+RONDELLE|Petit disque mince de métal, de légume ou de saucisson, ou rondelle de hockey. Aussi : pièce plate placée sous un écrou.|
+VÉRANDA|Pièce vitrée adossée à une maison, pour profiter de la lumière.|
+VERROU|Fermeture formée d'une tige métallique qui coulisse dans une gâche pour bloquer une porte.|
+VESTIAIRE|Lieu où l'on dépose son manteau ou ses affaires (théâtre, piscine, stade).|
+ANORAK|Veste chaude et imperméable à capuche, à l'origine vêtement inuit.|
+BRETELLE|Bande élastique qui passe sur les épaules pour tenir un pantalon. Aussi : portion de route qui relie deux voies.|
+IMPERMÉABLE|Qui ne laisse pas passer l'eau. Désigne un manteau contre la pluie.|
+MOUFLE|Gant épais dont les quatre doigts sont réunis dans un seul compartiment, le pouce étant séparé.|
+PEIGNOIR|Vêtement long et absorbant qu'on enfile en sortant du bain ou de la douche.|
+SURVÊTEMENT|Tenue de sport (veste et pantalon) confortable, en tissu souple.|
+CÉLERI|Légume dont on mange les côtes (célerie en branches) ou la racine (céleri-rave), au goût anisé.|
+GINGEMBRE|Racine épaisse, au goût piquant et citronné, utilisée en cuisine, en infusion et dans les pains d'épices.|
+MARMELADE|Confiture d'agrumes, comme l'orange, avec des morceaux de fruits ou d'écorce. Ou compote de fruits très cuite.|
+PASTÈQUE|Gros fruit d'été à écorce verte et à chair rouge juteuse remplie de pépins noirs. On dit aussi melon d'eau.|
+POTIRON|Grosse courge orange d'automne, dont on fait des soupes et des veloutés. La citrouille de Halloween en est proche.|
+ROMARIN|Plante aromatique du Midi, à feuilles étroites et parfumées, qui assaisonne viandes et légumes grillés.|
+TRUFFE|Champignon qui pousse sous terre, très recherché et très cher, au parfum puissant. Aussi : confiserie au chocolat.|
+VINAIGRETTE|Sauce froide d'huile, de vinaigre, de sel et de moutarde, pour assaisonner les crudités et les salades.|
+ARTICHAUT|Légume dont on mange la base des feuilles écailleuses et le cœur tendre, qui est la fleur non éclose d'un chardon.|
+ASPERGE|Légume en forme de longue tige à pointe, blanc, vert ou violet, qui se mange au printemps.|
+BANQUET|Grand repas de fête ou de cérémonie réunissant de nombreux convives.|
+BOUCLE|Anneau pour fermer une ceinture ou des chaussures. Aussi : spirale de cheveux, ou courbe fermée sur elle-même.|
+BROCHETTE|Petite tige sur laquelle on enfile des morceaux de viande ou de légumes pour les griller.|
+CHANTILLY|Crème fouettée et sucrée, qui garnit gâteaux et fraises. Ville de l'Oise, célèbre pour son château.|
+CHORIZO|Saucisson espagnol épicé au paprika, rouge orangé.|
+CORNICHON|Petit concombre conservé dans du vinaigre, qu'on mange avec la charcuterie ou la raclette.|
+CRUDITÉ|Légume cru qu'on mange en entrée, comme la carotte râpée ou le concombre. Aussi : caractère brut ou grossier d'un propos.|
+ÉCHALOTE|Petit bulbe à saveur douce, plus fine que l'oignon, souvent utilisé dans les sauces et les vinaigrettes.|
+ESPRESSO|Café italien court et corsé, préparé en faisant passer de l'eau chaude sous pression à travers du café moulu.|
+GRATIN|Plat recouvert d'une croûte dorée au four, de fromage ou de chapelure. « Le gratin » : l'élite.|
+GRILLADE|Viande ou poisson cuit sur la braise ou sur un gril.|
+GUIMAUVE|Confiserie molle, blanche ou rose, à base de sucre et de blanc d'œuf. À l'origine, plante dont la racine servait à la fabriquer.|
+MIRABELLE|Petite prune jaune et sucrée de Lorraine, qui donne de la confiture et une eau-de-vie.|
+MUESLI|Mélange de flocons de céréales, de fruits secs et de graines, qu'on mange au petit déjeuner avec du lait ou du yaourt. D'origine suisse.|
+PANCAKE|Crêpe épaisse d'origine américaine, qu'on mange au petit déjeuner avec du sirop d'érable.|
+POMMADE|Préparation grasse et épaisse qu'on applique sur la peau pour la soigner. « Passer de la pommade » : flatter.|
+PRALINE|Amande ou noisette enrobée de sucre caramélisé. À Lyon, une praline est rose. Belgique : bonbon au chocolat.|
+BETTERAVE|Racine rouge ou jaune à saveur sucrée. Elle se mange en salade et sert aussi à fabriquer du sucre.|
+NAVET|Racine blanche à collet violet, qu'on met dans le pot-au-feu. Au figuré : mauvais film ou œuvre.|
+CHARCUTERIE|Ensemble des produits à base de viande de porc : jambon, saucisson, pâté, rillettes. Aussi : magasin qui les vend.|
+CÔTELETTE|Morceau de viande (porc, agneau, veau) coupé avec un os de la côte.|
+ESCALOPE|Fine tranche de viande (veau, poulet, dinde) qu'on cuit à la poêle, souvent panée.|
+GIGOT|Cuisse d'agneau ou de mouton, rôtie au four, plat traditionnel de Pâques.|
+MORUE|Poisson de l'Atlantique Nord, qu'on mange frais ou salé et séché. La brandade est faite de morue.|
+HOMARD|Grand crustacé marin à grosses pinces, bleu foncé vivant, qui devient rouge à la cuisson.|
+BEIGNET|Morceau de pâte, souvent garni (fruits, légumes), plongé dans la friture. Le beignet de carnaval est sucré.|
+NOUGAT|Confiserie de miel, d'amandes ou de pistaches, de blanc d'œuf et de sucre. Spécialité de Montélimar.|
+BASILIC|Herbe aromatique au parfum puissant, ingrédient du pistou et de la sauce pesto, très utilisée dans la cuisine italienne et provençale.|
+LAURIER|Arbuste dont les feuilles parfument les plats et entrent dans le bouquet garni. Les Romains en couronnaient les vainqueurs.|
+CANNELLE|Épice brune venue de l'écorce d'un arbre, vendue en bâtons ou en poudre. Elle parfume les pâtisseries et le vin chaud.|
+CHOUCROUTE|Chou blanc émincé et fermenté dans de l'eau salée, qu'on sert chaud avec de la charcuterie. Spécialité alsacienne.|
+CASSOULET|Plat mijoté de haricots blancs, de saucisse de Toulouse, de confit de canard et de porc. Spécialité du Sud-Ouest.|
+CRÈME BRÛLÉE|Dessert à base de crème aux œufs recouverte d'une fine croûte de sucre caramélisée au chalumeau ou au gril.|
+MARMITE|Grand récipient de cuisson à deux anses, avec un couvercle, où l'on prépare soupes et ragoûts.|
+COCOTTE|Récipient en fonte avec couvercle, pour les plats mijotés. Aussi : jeu d'enfant en papier plié.|
+SPATULE|Ustensile plat et souple pour retourner les aliments, étaler ou racler.|
+SERPILLIÈRE|Morceau de tissu épais qu'on passe sur le sol pour le laver.|
+POTAGER|Jardin où l'on cultive des légumes, des herbes aromatiques et parfois des petits fruits pour la cuisine.|
+BROUETTE|Petit chariot à une roue et deux bras, qu'on pousse pour transporter de la terre ou des matériaux.|
+COLLANT|Vêtement fin et élastique qui couvre les jambes jusqu'à la taille. Au figuré : qui colle, importun.|
+FOULARD|Carré de tissu léger, souvent en soie, qu'on noue autour du cou ou sur la tête.|
+PÉAGE|Poste où l'on paie pour emprunter une autoroute, un pont ou un tunnel.|
+KARATÉ|Art martial japonais fondé sur des coups de poing, de pied et de coude. Signifie « main vide ».|
+SPRINT|Course très rapide sur une courte distance. Aussi : accélération en fin d'épreuve, ou période d'effort intense au travail.|
+TROPHÉE|Objet remis au vainqueur d'une compétition (coupe, médaille). À l'origine, butin pris sur l'ennemi.|
+ENTRAÎNEUR|Personne chargée de préparer des sportifs à la compétition et de diriger l'équipe.|
+ATTAQUANT|Joueur d'une équipe de football, de rugby ou de hockey, dont le rôle est de marquer des buts.|
+DÉFENSEUR|Joueur qui protège son but des attaques adverses. Aussi : celui qui prend la défense de quelqu'un.|
+SERRURIER|Artisan qui fabrique, pose et répare les serrures et les clés.|
+VIGNERON|Personne qui cultive la vigne et fait du vin.|
+CARTABLE|Sac rigide ou souple que portent les écoliers pour leurs livres et cahiers.|
+TOBOGGAN|Pente glissante sur laquelle on se laisse glisser, dans une aire de jeux. À l'origine, luge canadienne.|
+FLÉCHETTES|Jeu où l'on lance de petites flèches sur une cible ronde divisée en secteurs numérotés.|
+TAROT|Jeu de cartes de 78 cartes, dont les « atouts » numérotés de 1 à 21 et l'Excuse. Aussi utilisé pour la divination.|
+BELOTE|Jeu de cartes très populaire en France, qui se joue à deux contre deux avec 32 cartes. La « belote-rebelote » récompense le roi et la dame d'atout.|
+ALLIGATOR|Reptile proche du crocodile, au museau large et arrondi, qui vit dans les eaux douces d'Amérique et de Chine.|
+ANTILOPE|Mammifère herbivore élancé, aux cornes en lyre ou droites, qui vit surtout en Afrique et se déplace en troupeaux.|
+BABOUIN|Grand singe d'Afrique au museau allongé comme un chien, qui vit en troupes au sol.|
+BÉLIER|Mâle de la brebis, aux grandes cornes spiralées. Aussi : machine de guerre pour enfoncer les portes, et signe du zodiaque.|
+BISON|Grand bovidé sauvage aux épaules bossues et à la tête massive, qui vivait en troupeaux dans les prairies américaines.|
+BUFFLE|Bovin massif d'Asie ou d'Afrique, aux cornes recourbées, qu'on utilise parfois pour les travaux des champs. La mozzarella est faite avec son lait.|
+CALAMAR|Mollusque marin allongé, à dix bras munis de ventouses, qu'on mange en rondelles frites ou farci. On dit aussi calmar.|
+CASTOR|Rongeur aquatique à queue plate qui construit des barrages en abattant des arbres avec ses dents. Aussi : une étoile des Gémeaux.|
+CHAMOIS|Antilope de montagne agile, aux petites cornes recourbées, qui vit dans les Alpes et les Pyrénées. Aussi : peau souple pour essuyer.|
+CHIMPANZÉ|Grand singe africain très proche de l'homme (98 % de gènes en commun), qui sait se servir d'outils.|
+CIGOGNE|Grand oiseau échassier au bec rouge, qui niche sur les toits et les clochers d'Alsace. Dans les histoires, elle apporte les bébés.|
+COLIBRI|Minuscule oiseau d'Amérique qui bat des ailes si vite qu'il peut faire du sur-place pour butiner.|
+CRIQUET|Insecte sauteur voisin de la sauterelle, qui peut former des nuées dévastatrices pour les cultures.|
+DROMADAIRE|Camélidé à une seule bosse, très résistant à la chaleur, qui vit dans les déserts d'Afrique et d'Asie.|
+ÉLAN|Grand cervidé du nord de l'Europe, de l'Asie et de l'Amérique, à larges bois aplatis. Aussi : mouvement pour sauter, ou élan du cœur.|
+FAISAN|Oiseau de chasse au long plumage coloré, surtout chez le mâle, qui vit dans les bois et les plaines.|
+FRELON|Grosse guêpe aux couleurs jaune et brun, dont la piqûre est douloureuse. Le frelon asiatique est un envahisseur.|
+GAZELLE|Petite antilope gracieuse et rapide, aux grands yeux, qui vit dans les savanes et les déserts.|
+GUÉPARD|Félin tacheté très élancé, l'animal terrestre le plus rapide du monde (plus de 100 km/h sur de courtes distances).|
+HARENG|Poisson de mer argenté qui vit en bancs. On le mange frais, fumé (saur) ou mariné.|
+HÉRON|Grand oiseau échassier à long cou et long bec, qui pêche, immobile, au bord de l'eau.|
+HIPPOCAMPE|Petit poisson dont la tête évoque celle d'un cheval et dont la queue s'enroule. C'est le mâle qui porte les œufs.|
+HYÈNE|Mammifère carnivore charognard d'Afrique, dont le cri ressemble à un rire.|
+IGUANE|Grand lézard d'Amérique, souvent vert, à crête dorsale en dents de scie.|
+JAGUAR|Grand félin tacheté d'Amérique du Sud, plus trapu que le léopard et excellent nageur.|
+LÉOPARD|Grand félin tacheté d'Afrique et d'Asie, qui grimpe aux arbres et y traîne ses proies. La panthère noire en est une variante.|
+LIBELLULE|Insecte aux quatre grandes ailes transparentes, qui vole près de l'eau et chasse les moustiques.|
+LOUTRE|Mammifère aquatique à fourrure dense, excellent nageur, qui se nourrit de poissons. Autrefois chassée.|
+LYNX|Félin sauvage au pelage tacheté et aux oreilles terminées par des pinceaux de poils, discret et rare en Europe.|
+MAQUEREAU|Poisson de mer bleu rayé, à chair grasse, qu'on mange grillé ou en conserve.|
+MULOT|Petit rongeur des champs et des bois, plus gros qu'une souris, qui se nourrit de graines.|
+OTARIE|Mammifère marin à oreilles externes, proche du phoque, qui sait faire des tours dans un cirque, comme jongler avec un ballon.|
+PÉLICAN|Grand oiseau d'eau au bec muni d'une poche extensible où il garde ses poissons.|
+PINSON|Petit oiseau chanteur très commun, au plumage coloré. « Gai comme un pinson ».|
+POULPE|Mollusque marin à huit bras, du type de la pieuvre. Il se mange grillé ou en salade.|
+PUNAISE|Insecte à carapace plate qui répand une odeur nauséabonde. Aussi : petite pointe métallique à large tête pour fixer une affiche.|
+PYTHON|Grand serpent non venimeux qui étouffe ses proies. Aussi : langage de programmation très répandu.|
+SÉSAME|Plante dont les petites graines servent à l'alimentation et donnent une huile. « Ouvre-toi, Sésame » : formule des Mille et Une Nuits.|
+SOLE|Poisson plat apprécié pour sa chair fine, qu'on mange meunière (poêlée avec du beurre).|
+SOURICEAU|Petit de la souris.|
+TÉTARD|Larve de la grenouille ou du crapaud, qui vit dans l'eau et respire par des branchies. Il se transforme peu à peu en adulte.|
+TOUCAN|Oiseau tropical d'Amérique, reconnaissable à son énorme bec coloré.|
+VAUTOUR|Grand oiseau rapace charognard, qui plane haut et se nourrit d'animaux morts. Il a la tête dégarnie.|
+VIPÈRE|Serpent venimeux d'Europe, à tête triangulaire et à pupille verticale. Sa morsure est dangereuse mais rarement mortelle.|
+ACACIA|Arbre ou arbuste épineux de la savane africaine, à feuillage léger. Aussi : robinier, dont les fleurs sont comestibles en beignets.|
+BOULEAU|Arbre à écorce blanche qui se décolle en lamelles, aux feuilles légères et frémissantes.|
+CÈDRE|Grand conifère majestueux, au bois parfumé et très résistant. Le cèdre du Liban est le symbole du pays.|
+DAHLIA|Fleur de jardin aux pétales nombreux, de couleurs vives, qui s'épanouit en été et en automne.|
+ÉRABLE|Arbre dont la feuille à lobes ornent le drapeau canadien. Sa sève sert à fabriquer le sirop d'érable.|
+EUCALYPTUS|Grand arbre australien aux feuilles parfumées, dont les koalas sont friands. Son huile soulage le nez bouché.|
+FOUGÈRE|Plante sans fleurs, aux grandes feuilles découpées (frondes), qui pousse dans les sous-bois humides.|
+HIBISCUS|Fleur tropicale à grands pétales colorés. Certaines variétés donnent une infusion rouge, la bissap.|
+HORTENSIA|Arbuste aux grosses boules de fleurs bleues, roses ou blanches, selon l'acidité du sol.|
+IRIS|Fleur aux trois pétales dressés et trois retombants, souvent bleu-violet. Aussi : partie colorée de l'œil, et messagère des dieux.|
+JASMIN|Arbuste aux petites fleurs blanches très odorantes, utilisé en parfumerie et pour aromatiser le thé.|
+LIERRE|Plante grimpante toujours verte, qui s'accroche aux murs et aux arbres.|
+LOTUS|Fleur aquatique sacrée en Inde et en Égypte, qui s'élève au-dessus de l'eau. Symbole de pureté.|
+MIMOSA|Arbuste aux petites boules jaunes duveteuses, qui fleurit en hiver dans le Midi. Aussi : cocktail au champagne et jus d'orange.|
+MYRTILLE|Petite baie bleu foncé des sous-bois de montagne, savoureuse en tarte et en confiture.|
+NARCISSE|Fleur jaune ou blanche du printemps, en forme de trompette. Dans la mythologie, jeune homme amoureux de son reflet.|
+PENSÉE|Petite fleur de jardin aux pétales veloutés bicolores. Aussi : ce qu'on pense, une idée.|
+PEUPLIER|Grand arbre élancé et rapide, qu'on plante souvent en lignes au bord des routes et des rivières.|
+PISSENLIT|Plante à fleur jaune, qui devient une boule de duvet blanc dont les graines s'envolent au vent. Ses feuilles se mangent en salade.|
+PLATANE|Grand arbre d'ombrage aux larges feuilles lobées et à l'écorce qui s'écaille en plaques. Il borde les routes du Midi.|
+ROSEAU|Plante de marais à tige haute, creuse et souple, qui plie sous le vent sans se rompre, comme dans la fable de La Fontaine.|
+SAULE|Arbre qui pousse au bord de l'eau, aux branches souples. Le saule pleureur a ses rameaux retombants.|
+SOUCI|Fleur orangée du jardin. Aussi : inquiétude, ennui, préoccupation.|
+TILLEUL|Grand arbre dont les fleurs séchées servent à faire une infusion calmante.|
+TRÈFLE|Petite plante à trois folioles. Le trèfle à quatre feuilles porte bonheur.|
+VIOLETTE|Petite fleur sauvage parfumée de couleur mauve, qui annonce le printemps. Aussi : couleur.|
+AVALANCHE|Masse de neige qui se détache brusquement et dévale une pente de montagne. Au figuré : grande quantité.|
+BANQUISE|Couche de glace formée par la congélation de l'eau de mer dans les régions polaires.|
+CANYON|Vallée profonde aux parois abruptes, creusée par un cours d'eau dans un plateau. Le Grand Canyon est aux États-Unis.|
+CRATÈRE|Cavité en forme de bol au sommet d'un volcan, ou creusée dans le sol par un impact de météorite.|
+DÉLUGE|Pluie torrentielle. Dans la Bible, inondation qui recouvre la Terre, d'où Noé et son arche.|
+FALAISES|Parois de craie ou de roche qui bordent la mer. Celles d'Étretat, en Normandie, sont célèbres.|
+GORGE|Vallée étroite et profonde, aux parois très rapprochées. Aussi : partie du cou, ou la gorge d'une personne.|
+MARAIS|Terrain recouvert d'eau stagnante peu profonde, envahi de roseaux. Aussi : quartier de Paris.|
+MIRAGE|Illusion d'optique des déserts, où l'on croit voir de l'eau au loin. Au figuré : illusion trompeuse.|
+PLATEAU|Étendue de terrain plat, située en hauteur, bordée de versants. Aussi : support plat pour porter des plats, ou décor d'un tournage.|
+RAFALE|Brusque coup de vent de courte durée. Aussi : décharge d'armes, ou avion de chasse français.|
+RIVAGE|Bande de terre qui borde la mer, un lac ou un fleuve.|
+ROSÉE|Fines gouttelettes d'eau qui se déposent sur l'herbe et les feuilles au petit matin.|
+SÉISME|Tremblement de terre : secousse brutale du sol, provoquée par le mouvement des plaques tectoniques.|
+TORNADE|Tourbillon d'air violent en forme d'entonnoir, qui part d'un nuage d'orage et détruit tout sur son passage.|
+TORRENT|Cours d'eau de montagne rapide et bruyant, qui coule sur une forte pente. Au figuré : flot violent.|
+TSUNAMI|Gigantesque vague provoquée par un séisme ou une éruption sous la mer, qui peut dévaster les côtes. Mot japonais, « vague de port ».|
+ARCHIPEL|Groupe d'îles proches les unes des autres, comme la Polynésie ou les Açores.|
+ATMOSPHÈRE|Couche de gaz qui entoure la Terre et nous protège. Aussi : ambiance d'un lieu.|
+CLIMAT|Ensemble des conditions météo (température, pluie, vent) d'une région sur de longues périodes. Ne pas confondre avec la météo du jour.|
+ÉQUATEUR|Cercle imaginaire à égale distance des deux pôles, qui sépare l'hémisphère nord de l'hémisphère sud. Aussi : pays d'Amérique du Sud.|
+FAUNE|Ensemble des espèces animales d'une région. Dans la mythologie romaine, dieu des forêts.|
+FLORE|Ensemble des espèces de plantes d'une région. Aussi : déesse romaine des fleurs.|
+BOURDON|Gros insecte velu, proche de l'abeille. Aussi : grosse cloche au son grave, ou erreur de typographie (mot oublié).|
+PUCERON|Minuscule insecte vert ou noir qui suce la sève des plantes et envahit les rosiers.|
+TERMITE|Insecte social qui vit en colonies, dans des termitières, et ronge le bois.|
+PHOQUE|Mammifère marin à fourrure courte et à nageoires, qui vit dans les eaux froides et se nourrit de poissons.|
+MORSE|Grand mammifère marin des mers arctiques, à longues défenses et à moustaches. Le code Morse, lui, vient d'un inventeur.|
+RAIE|Poisson plat aux grandes nageoires en forme d'ailes, qui vit sur le fond. Aussi : trait, ligne, ou séparation des cheveux.|
+LAMA|Mammifère des Andes proche du chameau, utilisé comme animal de bât, qui crache. Aussi : moine tibétain.|
+PUMA|Grand félin d'Amérique au pelage uni, aussi appelé couguar. Marque de sport.|
+POULAIN|Jeune cheval de moins de trois ans. Au figuré : jeune protégé qu'on soutient.|
+VERGLAS|Fine couche de glace qui se forme sur le sol quand la pluie gèle au contact, rendant les routes dangereuses.|
+CYCLONE|Tempête tropicale formée de vents violents tournant autour d'un centre calme, l'œil. On dit aussi ouragan ou typhon.|
+MISTRAL|Vent violent, froid et sec, qui souffle dans la vallée du Rhône et en Provence, du nord vers le sud.|
+NEPTUNE|Huitième planète du système solaire, très lointaine, bleue. Dieu romain de la mer.|
+MENHIR|Longue pierre dressée verticalement, érigée à l'époque préhistorique, souvent en Bretagne, comme à Carnac.|
+CHARLEMAGNE|Roi des Francs, devenu empereur d'Occident, couronné à Rome en l'an 800. Il a fondé des écoles et réformé l'administration.|
+LOUIS XIV|Roi de France de 1643 à 1715, surnommé le Roi-Soleil. Il fit construire Versailles et régna 72 ans, le plus long règne d'Europe.|
+ACIDE|Substance au goût aigre, qui peut ronger les métaux. Le citron et le vinaigre sont acides.|
+ADN|Molécule en forme de double hélice qui contient les instructions génétiques de chaque être vivant. Sigle de « acide désoxyribonucléique ».|
+ANTENNE|Dispositif qui capte ou émet des ondes radio ou TV. Aussi : organe sensoriel des insectes et crustacés sur la tête.|
+AZOTE|Gaz qui forme environ 78 % de l'air, de symbole N. Il est utilisé dans les engrais.|
+BACTÉRIE|Être vivant microscopique d'une seule cellule, sans noyau. Certaines causent des maladies, beaucoup sont utiles, comme celles du yaourt.|
+BASE|Substance qui neutralise les acides, comme la soude ou le bicarbonate. Aussi : fondement, ou camp militaire.|
+CALCIUM|Minéral essentiel aux os et aux dents, abondant dans le lait et les produits laitiers.|
+CALORIE|Unité d'énergie fournie par les aliments. Un excès de calories non dépensées est stocké sous forme de graisse.|

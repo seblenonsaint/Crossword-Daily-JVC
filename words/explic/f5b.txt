@@ -1,0 +1,155 @@
+ARTHROSE|Usure du cartilage d'une articulation, qui provoque douleurs et raideur. Elle touche surtout les personnes âgées, aux genoux, hanches et mains.|
+CORNÉE|Membrane transparente bombée, à l'avant de l'œil, qui laisse passer la lumière et la concentre. C'est la « vitre » de l'œil.|
+ÉPIDERME|Couche superficielle de la peau, celle qu'on voit et qui se renouvelle sans cesse.|
+GLYCÉMIE|Taux de sucre (glucose) dans le sang. Elle est mesurée notamment chez les personnes diabétiques.|
+HÉPATITE|Inflammation du foie, causée par un virus (A, B, C), l'alcool ou des médicaments.|
+HUMÉRUS|Os du bras, entre l'épaule et le coude.|
+INFARCTUS|Mort d'une partie d'un organe, faute d'arrivée de sang. L'infarctus du myocarde touche le cœur.|
+LARYNX|Organe situé dans la gorge, entre le pharynx et la trachée, qui contient les cordes vocales et produit la voix.|
+LIGAMENT|Bande de tissu solide qui relie deux os et maintient une articulation. Une entorse en étire ou en déchire un.|
+OMOPLATE|Grand os plat et triangulaire dans le haut du dos, à l'arrière de l'épaule.|
+PANCRÉAS|Glande située derrière l'estomac, qui fabrique les sucs digestifs et l'insuline.|
+PLAQUETTE|Cellule du sang qui permet de boucher une blessure en formant un caillot. Aussi : petite plaque, comme une plaquette de beurre.|
+PRONOSTIC|Prévision du médecin sur l'évolution et l'issue d'une maladie. Au figuré : prédiction.|
+STÉTHOSCOPE|Instrument en forme de Y que le médecin place sur la poitrine pour écouter le cœur et les poumons.|
+SUTURE|Couture qui referme une plaie. Aussi, ligne d'union entre deux os du crâne.|
+TRACHÉE|Conduit qui amène l'air de la gorge aux poumons, renforcé par des anneaux de cartilage.|
+ARBITRAGE|Règlement d'un conflit par un tiers choisi par les deux parties. En sport, rôle de l'arbitre. En bourse : opération qui profite d'un écart de prix.|
+CRÉANCE|Somme d'argent qu'on a le droit de réclamer à quelqu'un. Celui qui doit s'appelle le débiteur, celui à qui l'on doit, le créancier.|
+DIVIDENDE|Part des bénéfices d'une société versée à ses actionnaires. En mathématiques : nombre qu'on divise.|
+HYPOTHÈQUE|Garantie qu'une banque prend sur un bien immobilier en cas de prêt. Si l'emprunteur ne rembourse pas, la banque peut le faire vendre.|
+PLUS-VALUE|Gain obtenu en revendant un bien plus cher qu'on l'a acheté.|
+RÉCESSION|Recul de l'activité économique, marqué par une baisse de la production pendant au moins deux trimestres.|
+SUBVENTION|Aide financière versée par l'État ou une collectivité à une association ou une entreprise.|
+BARREAU|Ensemble des avocats d'une ville, ou la profession d'avocat. Aussi : barre d'une grille.|
+CASSATION|Plus haute juridiction en France : la Cour de cassation ne rejuge pas les faits, mais vérifie que la loi a été bien appliquée.|
+DIFFAMATION|Propos ou écrit qui attaque l'honneur de quelqu'un en lui reprochant publiquement un fait précis. C'est un délit.|
+ÉDIT|Décision ou règle publiée par un roi ou un empereur, à l'époque ancienne. L'édit de Nantes (1598) accorda la liberté de culte aux protestants.|
+HUISSIER|Officier de justice qui remet les convocations, constate des faits et fait exécuter les décisions de justice.|
+JURIDICTION|Pouvoir de rendre la justice, ou tribunal qui l'exerce. Elle délimite aussi le territoire d'un tribunal.|
+LÉGISLATEUR|Celui ou ceux qui font les lois : en France, le Parlement (Assemblée nationale et Sénat).|
+PLAIDOIRIE|Discours prononcé par un avocat devant le tribunal pour défendre son client.|
+ADAGIO|Indication musicale pour jouer lentement, avec calme. Désigne aussi un morceau lent.|
+ARPÈGE|Accord joué note par note, en montant ou en descendant, au lieu d'être joué d'un seul coup.|
+CANTATE|Œuvre musicale composée pour une ou plusieurs voix avec un orchestre, souvent religieuse. Bach en a écrit plus de deux cents.|
+DIAPASON|Petite fourche d'acier qui vibre en produisant toujours le même son, le la, pour accorder les instruments. « Être au diapason » : être en harmonie avec les autres.|
+FUGUE|Composition musicale où plusieurs voix reprennent tour à tour le même thème. Bach en est le maître. Autre sens : départ brusque de chez soi.|
+LUTH|Ancien instrument à cordes pincées, à caisse arrondie en forme de demi-poire et à manche coudé. Ancêtre de la guitare.|
+MÉTRONOME|Appareil qui bat une pulsation régulière et réglable, pour jouer un morceau au bon tempo.|
+NOCTURNE|Pièce de musique rêveuse, évoquant la nuit, notamment pour piano. Chopin en a composé beaucoup. Aussi : qui a lieu la nuit.|
+POLKA|Danse vive à deux temps, née en Bohême (actuelle République tchèque) au XIXe siècle.|
+REQUIEM|Messe pour les morts, ou œuvre musicale qui l'accompagne. Celui de Mozart est célèbre. Le mot vient du latin « repos ».|
+TAMBOURIN|Instrument de percussion à main : un cadre rond avec une peau tendue et de petites cymbales. Aussi, tambour long provençal.|
+UKULÉLÉ|Petite guitare à quatre cordes, originaire d'Hawaï.|
+DÉTERMINANT|Mot placé devant un nom pour le préciser : article (le, un), possessif (mon), démonstratif (ce)… En mathématiques : nombre associé à une matrice.|
+ÉTYMOLOGIE|Origine d'un mot et évolution de son sens au fil du temps.|L'étymologie de « salaire » vient du latin « sal », le sel.
+ONOMATOPÉE|Mot qui imite un bruit ou un cri, comme « boum », « miaou » ou « glouglou ».|
+PARTICIPE|Forme du verbe qui peut s'employer comme adjectif ou aider à former un temps composé. Participe présent : « chantant ». Participe passé : « chanté ».|
+ABORDAGE|Attaque d'un navire en s'accrochant à son bord, ou collision de deux bateaux. « À l'abordage ! » est le cri des pirates.|
+CARÈNE|Partie immergée de la coque d'un bateau. « Caréner » un bateau, c'est la nettoyer et l'entretenir.|
+FLOTTILLE|Groupe de petits bateaux qui naviguent ensemble.|
+MOUSSAILLON|Jeune marin, apprenti sur un navire. On l'emploie en appelant affectueusement un enfant.|
+RADE|Grande baie ou bassin ouvert sur la mer, où les navires peuvent mouiller à l'abri. La rade de Brest est célèbre. « Laisser en rade » : abandonner.|
+SILLAGE|Trace laissée à la surface de l'eau par un bateau qui avance. Au figuré : trace derrière quelqu'un.|
+TANGAGE|Mouvement d'un bateau qui se balance d'avant en arrière, de la proue à la poupe. À ne pas confondre avec le roulis, qui bascule d'un côté à l'autre.|
+COSINUS|En trigonométrie, rapport entre le côté adjacent à un angle et l'hypoténuse, dans un triangle rectangle.|
+HYPOTÉNUSE|Plus grand côté d'un triangle rectangle, situé en face de l'angle droit. Le théorème de Pythagore la relie aux deux autres côtés.|
+PARABOLE|Courbe en forme d'arche, comme la trajectoire d'un ballon lancé. Aussi : petit récit imagé qui enseigne une leçon, comme celles de l'Évangile.|
+SINUS|En trigonométrie, rapport entre le côté opposé à un angle et l'hypoténuse. Aussi : cavités de l'os, autour du nez.|
+BLOCUS|Encerclement d'un pays ou d'une ville pour la couper de tout approvisionnement. Napoléon décréta le « blocus continental » contre l'Angleterre.|
+BOURGEOISIE|Classe sociale des habitants des villes qui vivent du commerce, de l'industrie ou de professions libérales. Elle a pris de l'importance après la Révolution française.|
+CAPITALISME|Système économique fondé sur la propriété privée des entreprises et la recherche du profit, où les prix se fixent par le marché.|
+CHANCELIER|Haut dignitaire, ministre. En Allemagne et en Autriche, c'est le chef du gouvernement.|
+CITOYENNETÉ|Statut d'une personne qui a des droits (voter, être protégée) et des devoirs (respecter la loi, payer l'impôt) dans son pays.|
+DESPOTE|Souverain qui gouverne de manière absolue et arbitraire, sans respecter de loi. Au figuré : personne autoritaire.|
+ÉMIR|Titre de chef, prince ou gouverneur dans le monde arabe. Le Qatar est dirigé par un émir.|
+FIEF|Terre qu'un seigneur donnait à son vassal, au Moyen Âge, en échange de sa fidélité. Au figuré : domaine réservé.|
+GUILDE|Association de marchands ou d'artisans au Moyen Âge, qui défendait ses intérêts et ses règles de métier. Aussi : équipe de joueurs dans un jeu en ligne.|
+HÉRÉSIE|Doctrine qui s'écarte de la doctrine officielle d'une religion. Au figuré : opinion qui heurte les idées reçues.|
+INQUISITION|Tribunal de l'Église catholique qui, au Moyen Âge puis à l'époque moderne, traquait les hérétiques. Il recourait à la torture.|
+JACOBIN|Membre d'un club politique de la Révolution française, partisan d'un État centralisé et fort. Aujourd'hui : partisan de la centralisation.|
+MUTINERIE|Révolte collective de soldats ou de marins contre leurs chefs.|
+PATRICIEN|Dans la Rome antique, citoyen issu des familles les plus anciennes et privilégiées, par opposition aux plébéiens.|
+PONTIFE|Prêtre de haut rang. Le « souverain pontife » est le pape. Dans la Rome antique, prêtre du collège religieux.|
+RÉGENT|Personne qui gouverne un État à la place d'un roi trop jeune ou empêché.|
+RELIQUE|Objet ou reste conservé et vénéré parce qu'il appartient à un saint ou au Christ. Au figuré : souvenir précieux.|
+TRIBUT|Somme versée par un peuple vaincu ou soumis à un vainqueur. Au figuré : prix à payer.|
+TROUBADOUR|Poète-musicien du sud de la France au Moyen Âge, qui chantait l'amour courtois en langue d'oc.|
+VASSAL|Homme libre lié à un seigneur par un serment de fidélité, en échange d'une terre (fief) et de sa protection.|
+ANNEXION|Fait d'ajouter un territoire à un pays, souvent par la force.|L'Alsace fut annexée par l'Allemagne en 1871.
+APARTHEID|Système de ségrégation raciale en Afrique du Sud, de 1948 à 1991. Nelson Mandela fut emprisonné pour l'avoir combattu. Le mot signifie « séparation » en afrikaans.|
+DREYFUS|Alfred Dreyfus, officier français juif, accusé à tort de trahison en 1894. L'« affaire Dreyfus » divisa la France avant que son innocence soit reconnue en 1906.|
+ROBESPIERRE|Maximilien de Robespierre (1758-1794), avocat et chef jacobin de la Révolution française. Il dirigea la Terreur avant d'être guillotiné.|
+BYZANCE|Ancienne ville grecque, devenue Constantinople puis Istanbul. Elle a donné son nom à l'Empire byzantin, héritier de l'Empire romain d'Orient.|
+ACCRA|Capitale du Ghana, sur le golfe de Guinée.|
+ADDIS-ABEBA|Capitale de l'Éthiopie, située en altitude. Siège de l'Union africaine.|
+AMMAN|Capitale de la Jordanie.|
+CARACAS|Capitale du Venezuela, entourée de montagnes.|
+CARDIFF|Capitale du pays de Galles, port sur la mer d'Irlande.|
+GLASGOW|Plus grande ville d'Écosse, ancien grand port industriel sur la Clyde.|
+JAKARTA|Capitale de l'Indonésie, sur l'île de Java, l'une des plus grandes villes du monde.|
+KABOUL|Capitale de l'Afghanistan, dans une vallée de montagnes.|
+LAGOS|Plus grande ville du Nigeria, sur la côte atlantique, et l'une des plus peuplées d'Afrique.|
+NAIROBI|Capitale du Kenya, à la porte de parcs nationaux comme celui de Nairobi.|
+QUITO|Capitale de l'Équateur, à plus de 2 800 m d'altitude dans les Andes, près de l'équateur.|
+REYKJAVIK|Capitale de l'Islande, la capitale la plus septentrionale du monde.|
+RIGA|Capitale de la Lettonie, port de la mer Baltique, célèbre pour ses bâtiments Art nouveau.|
+SOFIA|Capitale de la Bulgarie, au pied du mont Vitosha.|
+ZAGREB|Capitale de la Croatie.|
+TROYES|Ville de l'Aube, ancienne capitale de la Champagne, connue pour ses maisons à pans de bois et ses bonneteries.|
+CHARENTE|Fleuve de l'ouest de la France qui se jette dans l'Atlantique. Il donne son nom à deux départements et à la région du cognac.|
+OISE|Rivière du nord de la France, affluent de la Seine.|
+YONNE|Rivière de Bourgogne, affluent de la Seine, qui traverse Auxerre.|
+ALLIER|Rivière du Massif central, affluent de la Loire. Aussi un département du centre de la France.|
+ZAMBÈZE|Grand fleuve d'Afrique australe, célèbre pour les chutes Victoria entre la Zambie et le Zimbabwe.|
+HUDSON|Fleuve de l'État de New York, qui se jette dans l'Atlantique à New York.|
+MÉKONG|Grand fleuve d'Asie du Sud-Est, qui traverse la Chine, le Laos, la Thaïlande, le Cambodge et le Vietnam.|
+INDUS|Grand fleuve d'Asie qui traverse le Pakistan. Il a donné son nom à l'Inde.|
+EUPHRATE|Fleuve de Mésopotamie, avec le Tigre : il a nourri les premières grandes civilisations.|
+JOURDAIN|Petit fleuve du Proche-Orient, qui se jette dans la mer Morte. Selon la tradition, Jésus y fut baptisé.|
+OURAL|Chaîne de montagnes de Russie, qui marque la frontière entre l'Europe et l'Asie. Aussi un fleuve.|
+CAUCASE|Chaîne de montagnes entre la mer Noire et la mer Caspienne, qui sépare traditionnellement l'Europe et l'Asie.|
+GOBI|Grand désert d'Asie, entre la Mongolie et la Chine, aux hivers très froids.|
+KALAHARI|Grand désert semi-aride d'Afrique australe, qui couvre une partie du Botswana et de la Namibie.|
+BORNÉO|Troisième plus grande île du monde, partagée entre l'Indonésie, la Malaisie et Brunei. Elle abrite une forêt tropicale et des orangs-outans.|
+SUMATRA|Grande île d'Indonésie, à l'ouest de Java, couverte de forêts tropicales et de volcans.|
+CEYLAN|Ancien nom du Sri Lanka, l'île au sud de l'Inde. Il a donné son nom à un thé célèbre.|
+TERRE-NEUVE|Grande île de l'est du Canada, longtemps célèbre pour la pêche à la morue. Ses chiens de grande taille portent le même nom.|
+OUGANDA|Pays d'Afrique de l'Est, traversé par l'équateur et bordé par le lac Victoria. Sa capitale est Kampala.|
+ANGOLA|Pays d'Afrique australe, sur l'Atlantique, ancienne colonie portugaise. Sa capitale est Luanda.|
+NAMIBIE|Pays d'Afrique australe, sur l'Atlantique, très peu peuplé, célèbre pour ses déserts. Sa capitale est Windhoek.|
+ZIMBABWE|Pays d'Afrique australe, avec les chutes Victoria, partagé avec la Zambie. Sa capitale est Harare.|
+MOZAMBIQUE|Pays d'Afrique orientale, au bord de l'océan Indien. Sa capitale est Maputo.|
+URUGUAY|Petit pays d'Amérique du Sud, entre le Brésil et l'Argentine. Sa capitale est Montevideo.|
+PARAGUAY|Pays d'Amérique du Sud sans accès à la mer. Sa capitale est Asunción.|
+ÉNÉIDE|Poème épique de Virgile qui raconte les aventures d'Énée, héros troyen, après la chute de Troie, jusqu'à la fondation de Rome.|
+PASTICHE|Œuvre qui imite le style d'un auteur ou d'un artiste, sans moquerie, par jeu ou par hommage.|
+PAMPHLET|Court texte violent, qui attaque ou critique avec véhémence une personne ou une institution.|
+ANTHOLOGIE|Recueil de textes choisis, de poèmes ou de morceaux de musique.|
+ALMANACH|Calendrier annuel qui contient aussi des informations pratiques : saints du jour, fêtes, conseils, prévisions météo.|
+POSTFACE|Texte placé à la fin d'un livre, pour en donner un éclairage. L'inverse de la préface.|
+DIDEROT|Denis Diderot (1713-1784), écrivain et philosophe des Lumières. Il dirigea l'Encyclopédie avec d'Alembert.|
+RABELAIS|François Rabelais (vers 1494-1553), écrivain de la Renaissance, auteur de Pantagruel et de Gargantua, histoires de géants pleines d'humour.|
+MONTAIGNE|Michel de Montaigne (1533-1592), écrivain français de la Renaissance, auteur des Essais, où il se décrit lui-même avec sincérité.|
+VERLAINE|Paul Verlaine (1844-1896), poète français, auteur des Poèmes saturniens et de textes musicaux comme « Chanson d'automne ». Compagnon de Rimbaud.|
+APOLLINAIRE|Guillaume Apollinaire (1880-1918), poète français, auteur d'Alcools et de Calligrammes, ami des peintres cubistes.|
+LAMARTINE|Alphonse de Lamartine (1790-1869), poète romantique français, auteur des Méditations poétiques (« Le Lac »), et homme politique.|
+MUSSET|Alfred de Musset (1810-1857), poète et dramaturge romantique français, auteur de On ne badine pas avec l'amour et de Lorenzaccio.|
+COLETTE|Colette (1873-1954), romancière française, auteure de Gigi, Chéri et de la série des Claudine.|
+GIDE|André Gide (1869-1951), écrivain français, auteur de L'Immoraliste et des Faux-monnayeurs. Prix Nobel de littérature en 1947.|
+CERVANTÈS|Miguel de Cervantès (1547-1616), écrivain espagnol, auteur de Don Quichotte.|
+OVIDE|Poète latin (43 av. J.-C.-17 ap. J.-C.), auteur des Métamorphoses, où il raconte les transformations des dieux et des hommes.|
+VIRGILE|Poète latin du Ier siècle av. J.-C., auteur de l'Énéide, le grand poème national romain.|
+HORACE|Poète latin du Ier siècle av. J.-C., auteur des Odes et de l'Art poétique. Aussi un héros d'une pièce de Corneille.|
+HEMINGWAY|Ernest Hemingway (1899-1961), écrivain américain, auteur du Vieil Homme et la Mer. Prix Nobel en 1954.|
+MAFALDA|Petite fille argentine héroïne d'une bande dessinée de Quino, qui s'intéresse à la politique et déteste la soupe.|
+VANITÉ|Sorte de nature morte du XVIIe siècle qui évoque la mort et le temps qui passe : crâne, bougie, sablier. Aussi : orgueil.|
+ESTAMPE|Image imprimée à partir d'une planche gravée, comme une gravure sur bois ou sur cuivre. Les estampes japonaises sont célèbres.|
+CÉZANNE|Paul Cézanne (1839-1906), peintre français de Provence, précurseur du cubisme, célèbre pour ses natures mortes et la montagne Sainte-Victoire.|
+KLIMT|Gustav Klimt (1862-1918), peintre autrichien du symbolisme et de l'Art nouveau, connu pour Le Baiser et ses ors.|
+MUNCH|Edvard Munch (1863-1944), peintre norvégien, auteur du Cri.|
+GOYA|Francisco de Goya (1746-1828), peintre espagnol, auteur des Désastres de la guerre et du Tres de Mayo.|
+RUBENS|Pierre Paul Rubens (1577-1640), peintre flamand du baroque, connu pour ses scènes mythologiques et ses femmes aux formes généreuses.|
+RAPHAËL|Raphaël (1483-1520), peintre et architecte italien de la Renaissance, auteur de L'École d'Athènes.|
+CAMILLE|Camille Claudel (1864-1943), sculptrice française, élève et compagne de Rodin, puis artiste à part entière.|
+PRADO|Grand musée d'art de Madrid, qui expose notamment Velázquez et Goya.|

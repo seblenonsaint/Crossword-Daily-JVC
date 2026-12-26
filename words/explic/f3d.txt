@@ -1,0 +1,160 @@
+NANCY|Ville de Lorraine, célèbre pour la place Stanislas, ses grilles dorées, et l'école d'art de Nancy (Art nouveau).|
+NÎMES|Ville du Gard, célèbre pour ses Arènes romaines très bien conservées et la Maison carrée. Près du pont du Gard. Le mot « denim » vient de « de Nîmes ».|
+ORLÉANS|Ville sur la Loire, délivrée des Anglais par Jeanne d'Arc en 1429, ce qui lui vaut son surnom de « Pucelle d'Orléans ».|
+REIMS|Ville de Champagne, où les rois de France étaient sacrés, dans la cathédrale Notre-Dame. Capitale du champagne.|
+TOULON|Grand port militaire du Var, sur la Méditerranée, base de la flotte française.|
+TOURS|Ville d'Indre-et-Loire, sur la Loire, qui a vu naître Balzac et où vécut Rabelais. Spécialité : les rillettes.|
+GARONNE|Fleuve du sud-ouest de la France, qui naît dans les Pyrénées, traverse Toulouse et Bordeaux, et forme l'estuaire de la Gironde.|
+DORDOGNE|Rivière et département du Périgord, célèbres pour les châteaux, la préhistoire (Lascaux) et le foie gras.|
+SOMME|Fleuve de Picardie. Aussi : département, grande bataille de 1916. Au sens courant, résultat d'une addition, ou quantité d'argent. « En somme » : bref.|
+MARNE|Affluent de la Seine, qui traverse la Champagne. La bataille de la Marne a arrêté l'armée allemande en 1914.|
+UKRAINE|Grand pays d'Europe de l'Est, à l'ouest de la Russie, dont la capitale est Kiev.|
+CONGO|Deuxième plus grand fleuve d'Afrique, qui traverse la forêt équatoriale. Donne son nom à deux pays : République du Congo et République démocratique du Congo.|
+GANGE|Fleuve sacré de l'Inde, qui naît dans l'Himalaya et se jette dans le golfe du Bengale. Les hindous s'y baignent pour se purifier.|
+VOSGES|Massif montagneux de l'est de la France, aux sommets arrondis, couverts de forêts de sapins. Département de Lorraine.|
+JURA|Massif de montagnes entre la France et la Suisse. Aussi : département et période géologique (le Jurassique) où vivaient les dinosaures.|
+HIMALAYA|Plus haute chaîne de montagnes du monde, en Asie, avec l'Everest (8 849 m). Son nom signifie « demeure des neiges ».|
+ETNA|Plus grand volcan actif d'Europe (environ 3 300 m), en Sicile, très surveillé.|
+VÉSUVE|Volcan d'Italie, près de Naples. Son éruption de 79 a enseveli Pompéi et Herculanum sous les cendres.|
+SIBÉRIE|Vaste région du nord-est de la Russie, très froide, aux immenses forêts. Les prisonniers y étaient exilés.|
+LAPONIE|Région du nord de l'Europe, au-delà du cercle polaire, répartie entre la Norvège, la Suède, la Finlande et la Russie. Selon la tradition, c'est là qu'habite le Père Noël.|
+TOSCANE|Région du centre de l'Italie, avec Florence et Pise. Réputée pour ses paysages de collines, ses cyprès et ses vignobles (chianti).|
+SICILE|Plus grande île de la Méditerranée, au sud de l'Italie, avec le volcan Etna. Sa capitale est Palerme.|
+CRÈTE|Plus grande île grecque, où régnait Minos et où se trouvait le Labyrinthe. Aussi : arête d'un relief, ou touffe de plumes (crête de coq).|
+MALTE|Petit pays insulaire de la Méditerranée, au sud de la Sicile. Sa capitale est La Valette. Les chevaliers de Malte y résidaient.|
+IBIZA|Île des Baléares, en Espagne, célèbre pour ses plages et ses soirées en discothèque.|
+GROENLAND|Plus grande île du monde, couverte de glace, au nord-est du Canada. Territoire autonome danois. Capitale : Nuuk.|
+MARTINIQUE|Île des Antilles françaises, volcanique (montagne Pelée), département français d'outre-mer. Sa capitale est Fort-de-France.|
+GUADELOUPE|Archipel des Antilles françaises en forme de papillon, département d'outre-mer. Sa préfecture est Basse-Terre.|
+RÉUNION|Île française de l'océan Indien, à l'est de Madagascar, avec un volcan actif, le Piton de la Fournaise. Département d'outre-mer. Aussi : fait de rassembler.|
+TAHITI|Plus grande île de la Polynésie française, dans le Pacifique Sud. Sa capitale est Papeete. Gauguin y a vécu.|
+HAWAÏ|Archipel américain du Pacifique, au milieu de l'océan, avec des volcans, des plages de surf et la capitale Honolulu.|
+BALI|Île d'Indonésie, surnommée « l'île des Dieux », réputée pour ses plages, ses temples et ses rizières.|
+FINLANDE|Pays du nord de l'Europe, aux milliers de lacs et de forêts, où l'on prétend que vit le Père Noël. Capitale : Helsinki.|
+ROUMANIE|Pays d'Europe de l'Est, aux Carpates et à la Transylvanie du comte Dracula. Capitale : Bucarest.|
+VIETNAM|Pays d'Asie du Sud-Est, très allongé, bordé par la mer de Chine. Capitale : Hanoï. Il a connu une longue guerre entre 1955 et 1975.|
+CAMBODGE|Pays d'Asie du Sud-Est où se trouvent les temples d'Angkor. Capitale : Phnom Penh.|
+NÉPAL|Pays de l'Himalaya, entre l'Inde et la Chine, qui abrite huit des dix plus hauts sommets du monde, dont l'Everest. Capitale : Katmandou.|
+MALI|Pays d'Afrique de l'Ouest, sans accès à la mer, avec la ville historique de Tombouctou et le fleuve Niger. Capitale : Bamako.|
+NIGERIA|Pays le plus peuplé d'Afrique, à l'ouest du continent, sur le golfe de Guinée. Capitale : Abuja.|
+KENYA|Pays d'Afrique de l'Est, traversé par l'équateur, célèbre pour ses safaris. Capitale : Nairobi.|
+CHILI|Pays d'Amérique du Sud, très long et étroit, entre les Andes et l'océan Pacifique. Capitale : Santiago. À ne pas confondre avec chili, plat épicé.|
+PÉROU|Pays d'Amérique du Sud des anciens Incas, avec la cité du Machu Picchu. Capitale : Lima.|
+COLOMBIE|Pays d'Amérique du Sud, au nord, célèbre pour son café et ses émeraudes. Capitale : Bogota.|
+COULISSES|Espace caché du public, derrière la scène d'un théâtre. Au figuré : ce qui se passe en secret, hors de vue. « Dans les coulisses du pouvoir ».|
+RÉPLIQUE|Ce qu'un personnage dit en réponse à un autre au théâtre. Aussi : reproduction exacte d'une œuvre, ou réponse vive.|
+MONOLOGUE|Discours qu'un personnage prononce seul, ou à voix haute, sans interlocuteur. Dans les pièces, il exprime ses pensées.|
+INTRIGUE|Enchaînement des événements d'un récit, d'une pièce ou d'un film. Aussi : machination secrète pour obtenir un avantage.|
+NARRATEUR|Celui qui raconte l'histoire dans un récit. Il peut être un personnage ou une voix extérieure.|
+STROPHE|Groupe de vers formant un ensemble dans un poème, comme un couplet de chanson.|
+BALLADE|Poème à forme fixe du Moyen Âge, ou chanson narrative. Aussi : morceau de musique romantique (les Ballades de Chopin). À ne pas confondre avec « balade », promenade.|
+PARODIE|Imitation moqueuse d'une œuvre sérieuse pour en faire rire. Aussi : imitation grossière.|
+SATIRE|Œuvre qui se moque des vices et des ridicules d'une époque ou d'une personne, avec ironie. Les Fables de La Fontaine contiennent des satires.|
+BIOGRAPHIE|Récit de la vie d'une personne, écrit par quelqu'un d'autre. Quand c'est la personne qui l'écrit, c'est une autobiographie.|
+MÉMOIRES|Récit que fait une personne de sa propre vie et des événements dont elle a été témoin. Ceux du général de Gaulle sont célèbres.|
+ROMANCIER|Auteur de romans, de longs récits en prose.|
+PRÉFACE|Texte qui présente un livre, placé au début, écrit par l'auteur ou une autre personne.|
+CORNEILLE|Pierre Corneille (1606-1684), auteur de tragédies du XVIIe siècle, dont Le Cid et Horace. Aussi : petit corbeau noir, la corneille.|
+ZOLA|Émile Zola (1840-1902), écrivain français, auteur de Germinal et des Rougon-Macquart. Il a défendu Dreyfus avec « J'accuse… ! ».|
+SHAKESPEARE|William Shakespeare (1564-1616), dramaturge anglais, auteur de Hamlet, Roméo et Juliette, Macbeth. Le plus célèbre auteur de théâtre au monde.|
+DANTE|Dante Alighieri (1265-1321), poète italien, auteur de La Divine Comédie, voyage en Enfer, Purgatoire et Paradis.|
+SPIROU|Groom d'un hôtel et héros de bande dessinée belge, avec son écureuil Spip. Créé en 1938. Aussi : journal de BD.|
+GASTON|Gaston Lagaffe, personnage de bande dessinée de Franquin, employé de bureau paresseux et gaffeur, qui invente des machines absurdes.|
+LITTÉRAIRE|Relatif à la littérature, aux lettres. Une personne littéraire aime les lettres. Au pluriel : filière littéraire (L).|
+RÉALISATEUR|Personne qui dirige la création d'un film : acteurs, caméra, mise en scène. Steven Spielberg et Agnès Varda en sont.|
+CLAP|Planche articulée qu'on claque au début d'une prise de vue pour caler le son et l'image. Dit aussi « claquette ». Cri de fin : « Clap de fin ! ».|
+GÉNÉRIQUE|Liste des noms des participants à un film ou une émission, au début ou à la fin. Aussi : médicament copie d'un autre.|
+TRAILER|Mot anglais pour « bande-annonce » : montage de courtes images pour donner envie de voir un film. Aussi : remorque.|
+SCULPTEUR|Artiste qui crée des œuvres en volume, en taillant la pierre, le marbre ou le bois, ou en modelant l'argile.|
+BUSTE|Sculpture qui représente la tête et le haut du torse. Aussi : poitrine d'une femme.|
+CHEVALET|Support à trois pieds sur lequel le peintre pose sa toile. Aussi : pièce d'un violon qui soutient les cordes.|
+AQUARELLE|Peinture à l'eau, transparente, sur papier. Les couleurs se mélangent et créent des effets délicats.|
+PASTEL|Bâtonnet de craie colorée tendre qui sert à dessiner. Aussi : couleur douce et pâle.|
+ESQUISSE|Premier dessin rapide qui prépare une œuvre. Au figuré : début, ébauche.|
+CROQUIS|Dessin rapide à main levée, qui capte l'essentiel d'un sujet, d'un paysage ou d'un objet.|
+VITRAIL|Composition de morceaux de verre colorés assemblés avec du plomb, qui orne les fenêtres des églises.|
+GRAVURE|Art de tracer des motifs sur une plaque de bois ou de métal, qui, encrée, sert à imprimer. Aussi : l'image obtenue.|
+LÉONARD|Léonard de Vinci (1452-1519), peintre, inventeur et savant italien de la Renaissance, auteur de La Joconde et de La Cène.|
+ABSTRAIT|Qui n'a pas de forme concrète ou réelle : une idée, un concept. En peinture, art non figuratif, fait de formes et de couleurs (Kandinsky).|
+ACCESSOIRE|Qui n'est pas essentiel, secondaire. Aussi : objet complémentaire, comme un sac ou une ceinture, ou élément d'un décor.|
+AUDACE|Hardiesse, courage de tenter des choses risquées ou nouvelles. « Il faut de l'audace ».|
+BANAL|Sans originalité, ordinaire, qu'on rencontre partout.|
+BIENFAIT|Acte qui rend service à quelqu'un, ou effet positif de quelque chose : les bienfaits du sport.|
+CAPRICE|Désir soudain et passager, souvent sans raison. Aussi : enfant qui fait un caprice, et œuvre musicale libre.|
+COHÉRENT|Dont les parties s'accordent logiquement, sans contradiction : un discours cohérent.|
+CONCIS|Bref et précis : qui exprime l'essentiel en peu de mots.|
+CONSCIENCE|Connaissance qu'on a de soi et du monde. Aussi : sens du bien et du mal, la « voix intérieure ». « Avoir bonne conscience ».|
+CONVICTION|Certitude profonde, croyance solide qu'on a sur un sujet. Aussi : preuve qui entraîne la condamnation (pièce à conviction).|
+CORRUPTION|Fait d'acheter ou de vendre des faveurs contre de l'argent, en abusant de sa fonction. Aussi : altération, décomposition.|
+DÉLICATESSE|Finesse, tact, qualité de quelqu'un qui évite de blesser. Aussi : mets fin et raffiné.|
+DÉVOUEMENT|Fait de se donner entièrement aux autres, au service d'une cause ou d'une personne, parfois en se sacrifiant.|
+ÉGOÏSME|Attitude de celui qui pense d'abord à lui-même et ne se soucie guère des autres.|
+GÉNÉROSITÉ|Qualité de celui qui donne sans compter, de son argent, de son temps ou de son cœur. Aussi : grandeur d'âme.|
+HUMILITÉ|Modestie sincère, fait de ne pas se croire supérieur aux autres et de reconnaître ses limites.|
+HYPOTHÈSE|Supposition qu'on fait pour expliquer quelque chose, et qu'on devra vérifier. Démarche de la science.|
+IMPASSE|Rue sans issue. Au figuré, situation bloquée, sans solution possible.|
+INTUITION|Connaissance immédiate de quelque chose, sans raisonner ; pressentiment. « Une bonne intuition ».|
+IRONIE|Manière de se moquer en disant le contraire de ce qu'on pense, ou situation absurde qui contredit ce qu'on attendait.|Dire « Quel beau temps ! » sous la pluie.
+MALICE|Tendance à taquiner, espièglerie légère. Aussi : intention de nuire. « Sans malice » : sans mauvaise intention.|
+MÉDIOCRE|Qui ne dépasse pas la moyenne, de qualité plutôt faible : un travail médiocre.|
+MÉPRIS|Sentiment de celui qui juge quelqu'un ou quelque chose indigne de respect ou d'attention.|
+NAÏVETÉ|Simplicité excessive de celui qui croit tout ce qu'on lui dit, qui ne soupçonne pas le mal.|
+NÉGLIGENCE|Manque de soin ou d'attention dans ce qu'on fait ; oubli coupable.|
+NOSTALGIE|Regret mêlé de tendresse pour un temps passé ou un lieu lointain. Du grec « nostos » (retour) et « algos » (douleur).|
+ORGUEIL|Opinion exagérée qu'on a de soi-même, fierté excessive. C'est l'un des sept péchés capitaux.|
+PRÉJUGÉ|Opinion toute faite adoptée sans examen, souvent négative, sur une personne ou un groupe.|
+RANCUNE|Ressentiment durable qu'on garde contre quelqu'un qui nous a offensé, sans pardonner.|
+TOLÉRANCE|Fait d'accepter les opinions, les croyances ou les façons de vivre des autres, même si on ne les partage pas.|
+VERTU|Disposition constante à faire le bien : le courage, la justice, la prudence. Aussi : pouvoir particulier d'une chose (les vertus d'une plante).|
+VIGILANCE|Attention soutenue qui permet de surveiller et de ne pas se laisser surprendre.|
+ESSUIE-GLACE|Dispositif à balai articulé qui essuie le pare-brise d'une voiture quand il pleut.|
+PASSE-TEMPS|Activité qu'on fait pour se distraire et occuper son temps libre, comme les mots croisés.|
+SAVOIR-FAIRE|Habileté pratique acquise avec l'expérience, compétence dans un métier ou dans une situation.|
+SAVOIR-VIVRE|Connaissance et respect des règles de politesse et de bonne conduite en société.|
+PORTE-PAROLE|Personne qui s'exprime au nom d'un groupe, d'un gouvernement ou d'un parti.|
+FAIT-DIVERS|Événement de la vie courante (accident, vol) rapporté dans un journal, sans portée politique ou économique.|
+COUP D'ÉTAT|Prise du pouvoir par la force, de façon illégale, par un groupe, souvent militaire. Dit aussi « putsch ».|
+COUP DE MAIN|Aide ponctuelle qu'on donne à quelqu'un. Aussi : attaque militaire rapide et surprise.|
+SANS-ABRI|Personne qui n'a pas de logement et dort dehors ou dans des centres d'hébergement.|
+SANS FIL|Qui fonctionne sans câble, par ondes radio : un casque sans fil, le Wi-Fi.|
+CHEZ-SOI|Lieu où l'on habite, le domicile personnel, qu'on considère comme à soi. « Se sentir chez soi ».|
+CASSE-PIEDS|Personne ennuyeuse, importune, qui dérange. Se dit aussi d'une situation lassante.|
+GARDE-ROBE|Ensemble des vêtements d'une personne. À l'origine, pièce où l'on rangeait les robes et les habits.|
+PORTE-AVIONS|Grand navire de guerre dont le pont sert de piste de décollage et d'atterrissage pour les avions de combat.|
+GRILLE-PAIN|Appareil électrique qui grille des tranches de pain de mie. On dit aussi « toaster ».|
+PETIT-FOUR|Pâtisserie minuscule, qu'on sert en une bouchée avec le café ou lors d'une réception.|
+HAUT-PARLEUR|Appareil qui transforme un signal électrique en son, et le diffuse : l'enceinte d'une chaîne hi-fi, d'un téléphone.|
+BASSE-COUR|Partie d'une ferme où l'on élève les volailles et les lapins : poules, canards, oies.|
+DEMI-TOUR|Changement de direction à 180°, pour repartir en sens inverse. Au figuré : revirement.|
+NOUVEAU-NÉ|Bébé qui vient de naître (jusqu'à quatre semaines environ).|
+TIRE-LIRE|Petite boîte fermée par une fente, où l'on met ses économies. Souvent en forme de cochon.|
+TRAIT D'UNION|Petit tiret (-) qui relie deux mots ou deux parties d'un mot (arc-en-ciel). Au figuré : ce qui relie deux choses.|
+VIS-À-VIS|Situation de deux personnes ou choses placées face à face. Aussi : immeuble situé en face (« sans vis-à-vis »), ou attitude envers quelqu'un.|
+CAFÉ CRÈME|Boisson chaude faite de café et de lait, qu'on sert dans un grand verre ou une tasse.|
+CHAT BOTTÉ|Conte de Charles Perrault où un chat rusé, portant des bottes, fait la fortune de son jeune maître, un meunier.|
+COURANT D'AIR|Mouvement d'air qui traverse une pièce, quand deux ouvertures sont ouvertes. Il fait claquer les portes.|
+CROIX-ROUGE|Organisation humanitaire internationale, fondée en 1863 par Henri Dunant, qui secourt les victimes de guerres et de catastrophes.|
+LUNE DE MIEL|Voyage ou période de bonheur qui suit le mariage. Au figuré : début heureux d'une relation.|
+MAL DE MER|Nausée et vertiges ressentis par certains passagers à cause du mouvement d'un bateau.|
+NID DE POULE|Trou creusé dans la chaussée par l'usure ou le gel, où une voiture peut abîmer sa roue.|
+POIDS LOURD|Camion de grande taille, de plus de 3,5 tonnes. Aussi : catégorie de boxeurs.|
+ARGILE|Terre fine et grasse, imperméable, qui devient malléable avec l'eau. On s'en sert pour la poterie, les briques et la sculpture.|
+AUBE|Moment où le jour se lève, avec les premières lueurs. Aussi : vêtement blanc d'un prêtre, ou pale d'une roue à eau.|
+CAMÉLÉON|Reptile aux yeux mobiles qui peut changer de couleur et capture ses proies avec sa langue. Au figuré : personne qui change d'avis selon les circonstances.|
+CORBEILLE|Panier d'osier ou de métal. Dans un ordinateur, dossier où vont les fichiers supprimés. Aussi : balcon d'un théâtre.|
+GOUTTIÈRE|Conduit au bord d'un toit, qui recueille l'eau de pluie et la dirige vers un tuyau.|
+MONASTÈRE|Bâtiment où vivent des moines ou des moniales, à l'écart du monde. L'abbaye du Mont-Saint-Michel en est un.|
+TOURELLE|Petite tour, souvent ronde, accolée à l'angle d'un bâtiment ou d'un château. Aussi : poste de tir d'un char.|
+VOÛTE|Plafond en arc, de pierre ou de brique, qui couvre un espace. Au figuré : « la voûte céleste », le ciel.|
+CORAIL|Matière dure formée par de minuscules animaux marins (polypes), qui construisent des récifs colorés dans les mers chaudes. Aussi : bijou rouge.|
+ÉMERAUDE|Pierre précieuse d'un vert intense, variété de béryl. Aussi : couleur verte.|
+GRANIT|Roche très dure, grise ou rose, formée de cristaux de quartz, mica et feldspath. On la trouve en Bretagne et dans les Vosges.|
+QUARTZ|Minéral très répandu, dur et transparent ou coloré, composé de silice. Le cristal de roche en est une forme. Dans les montres : cristal qui vibre régulièrement.|
+RUBIS|Pierre précieuse d'un rouge profond, l'une des plus chères. Aussi : pierre dure qui sert de palier dans une montre.|
+SAPHIR|Pierre précieuse bleue, très dure, variété de corindon. Aussi : pointe de lecture d'un tourne-disque.|
+CAILLE|Petit oiseau trapu de la famille des perdrix, élevé pour sa chair et ses œufs. « Mignonne comme une caille ».|
+GOÉLAND|Gros oiseau marin aux ailes puissantes et au cri strident, qui niche sur les côtes et suit les bateaux.|
+MÉSANGE|Petit oiseau vif au plumage coloré (la mésange bleue, la charbonnière), qui mange des insectes et visite les mangeoires l'hiver.|
+RAPACE|Oiseau de proie aux serres puissantes et au bec crochu : aigle, faucon, hibou. Au figuré : qui cherche à s'enrichir par la force ou la ruse.|
+TOURTERELLE|Petit pigeon à plumage gris-rosé, au roucoulement doux. Symbole de tendresse et de paix.|
+BLEUET|Fleur bleue des champs de blé, au cœur de la plaine. Symbole de mémoire des anciens combattants en France, le 11 novembre.|

@@ -1,0 +1,200 @@
+CAPTEUR|Appareil qui mesure une grandeur (température, lumière, mouvement) et la transforme en signal électrique. Ton téléphone en contient plusieurs.|
+CHLORE|Gaz verdâtre, très réactif, de symbole Cl. Il désinfecte l'eau des piscines et entre dans le sel de cuisine (chlorure de sodium).|
+CIMENT|Poudre grise qui, mélangée à de l'eau, du sable et des graviers, forme le béton en durcissant.|
+CIRCUIT|Chemin fermé que suit le courant électrique. Aussi : parcours d'une course automobile, ou trajet touristique.|
+CRISTAL|Solide dont les atomes sont rangés de façon ordonnée, comme le sel ou le sucre. Aussi : verre très transparent et brillant.|
+CYCLE|Suite de phases qui se répète : les saisons, le cycle de l'eau. Aussi : vélo, ou programme de lavage.|
+ÉLÉMENT|Substance simple qui ne peut pas être décomposée chimiquement, comme l'or ou l'oxygène. Le tableau périodique de Mendeleïev les classe.|
+ENGRENAGE|Ensemble de roues dentées qui s'entraînent l'une l'autre pour transmettre un mouvement. Au figuré : enchaînement difficile à arrêter.|
+ÉQUATION|Égalité mathématique contenant une inconnue qu'on cherche à trouver.|Dans 2x = 10, l'inconnue x vaut 5.
+FIBRE|Fin filament : fibre textile (coton), fibre de verre, ou fibre alimentaire des légumes. Aussi : sensibilité, comme « avoir la fibre artistique ».|
+FORMULE|Écriture qui résume une règle mathématique ou la composition d'une molécule (H2O). Aussi : expression toute faite, ou type d'abonnement.|
+FUSIBLE|Petit fil qui fond en cas de surintensité pour couper le courant et protéger l'installation. On dit que « les plombs sautent ».|
+HÉLIUM|Gaz plus léger que l'air, qui ne brûle pas, de symbole He. Il fait voler les ballons et rend la voix aiguë.|
+HUMIDITÉ|Quantité de vapeur d'eau contenue dans l'air ou dans un matériau. Aussi : humidité sur les murs d'une maison.|
+ISOLANT|Matériau qui laisse mal passer le courant électrique, la chaleur ou le son, comme le plastique, la laine de verre.|
+LASER|Faisceau de lumière très concentrée, d'une seule couleur, utilisé en chirurgie, en lecture de disques ou en découpe. Sigle anglais.|
+LEVIER|Barre rigide qui pivote autour d'un point, pour soulever une charge avec moins d'effort. Au figuré : moyen d'action.|
+MASSE|Quantité de matière d'un corps, mesurée en kilogrammes. Ne pas confondre avec le poids, qui dépend de la gravité. Aussi : foule, ou gros marteau.|
+MATIÈRE|Ce dont les corps sont faits : solide, liquide ou gaz. Aussi : sujet d'un cours, ou substance (matière grasse).|
+MÉCANIQUE|Science des mouvements et des forces. Aussi : ensemble des pièces d'une machine.|
+NEURONE|Cellule du système nerveux qui transmet des signaux électriques. Le cerveau humain en possède environ 86 milliards.|
+NOYAU|Centre d'une cellule qui contient l'ADN, ou centre d'un atome. Aussi : graine dure d'un fruit comme la cerise.|
+NUCLÉAIRE|Relatif au noyau de l'atome. L'énergie nucléaire vient de la fission de noyaux d'uranium. Aussi : famille nucléaire (parents et enfants).|
+ONDE|Propagation d'une perturbation sans déplacement de matière : vague, son, lumière, signal radio.|
+OPTIQUE|Science de la lumière et de la vision. Aussi : ensemble des lentilles d'un appareil, ou point de vue.|
+ORBITE|Trajectoire d'un astre autour d'un autre : la Lune est en orbite autour de la Terre. Aussi : cavité osseuse de l'œil.|
+ORGANISME|Être vivant, ou l'ensemble de ses organes. Aussi : institution ou association.|
+OZONE|Gaz de formule O3. La couche d'ozone, dans l'atmosphère, filtre les rayons ultraviolets du Soleil.|
+PENDULE|Masse suspendue à un fil qui oscille régulièrement. Aussi : horloge à balancier (au féminin : une pendule).|
+PISTON|Pièce qui coulisse dans un cylindre sous l'effet de la pression, comme dans un moteur. Aussi : appui de quelqu'un (avoir du piston).|
+PRESSION|Force exercée sur une surface (en pascals). La pression atmosphérique est celle de l'air. Aussi : contrainte, stress.|
+RADAR|Appareil qui détecte la position d'objets en envoyant des ondes radio qui reviennent en écho. Aussi : contrôle de vitesse.|
+RÉACTION|Transformation chimique de substances, ou réponse à un événement. Aussi : propulsion d'un avion à réaction.|
+RESSORT|Pièce élastique en spirale qui reprend sa forme après avoir été comprimée ou étirée. Au figuré : énergie intérieure.|
+ROTATION|Mouvement d'un corps qui tourne autour d'un axe. La Terre fait un tour sur elle-même en 24 heures.|
+SPHÈRE|Solide parfaitement rond, dont tous les points sont à égale distance du centre : un ballon, une planète.|
+TENSION|Différence de potentiel électrique entre deux points, mesurée en volts. Aussi : force qui étire, ou conflit.|
+URANIUM|Métal lourd et radioactif, utilisé comme combustible dans les centrales nucléaires. Le nom vient de la planète Uranus.|
+VITAMINE|Substance présente en petite quantité dans les aliments et indispensable à la santé. La vitamine C se trouve dans les agrumes.|
+VOLT|Unité de tension électrique, de symbole V. Le courant des prises en France est de 230 volts. Nom donné en hommage à Volta.|
+VOLUME|Espace occupé par un corps, en litres ou en mètres cubes. Aussi : intensité du son, ou livre d'une série.|
+WATT|Unité de puissance, de symbole W. Une ampoule de 60 watts consomme 60 joules d'énergie par seconde. Nom donné en hommage à James Watt.|
+DÉCIMAL|Qui s'écrit avec une virgule ou concerne les puissances de 10. Le système décimal compte par dizaines.|
+DIAGONALE|Droite qui relie deux sommets non voisins d'un polygone. Aussi : ligne oblique.|
+DIAMÈTRE|Segment qui passe par le centre d'un cercle et joint deux de ses points : c'est la plus longue corde, égale à deux rayons.|
+ÉQUERRE|Instrument en forme d'angle droit, pour tracer ou vérifier des angles de 90°. « À l'équerre » : bien d'équerre, à angle droit.|
+LOSANGE|Quadrilatère dont les quatre côtés sont égaux, qui ressemble à un carré penché.|
+MULTIPLE|Résultat de la multiplication d'un nombre par un entier : 12 est un multiple de 3. Aussi : qui est composé de plusieurs parties.|
+PÉRIMÈTRE|Longueur du contour d'une figure plane. Pour un rectangle : deux fois la longueur plus deux fois la largeur.|
+PREMIER|Se dit d'un nombre entier divisible seulement par 1 et par lui-même : 2, 3, 5, 7, 11, 13… Aussi : qui vient en tête.|
+RAPPORT|Quotient de deux grandeurs. Aussi : lien entre deux choses, ou compte rendu écrit, ou relation sexuelle.|
+SÉRIE|Suite de choses de même nature qui se suivent. Aussi : feuilleton télévisé, ou ensemble de questions.|
+SYMÉTRIE|Correspondance exacte entre les deux côtés d'une figure par rapport à un axe, comme dans un miroir.|
+VARIABLE|Quantité qui peut prendre des valeurs différentes, dans une équation ou un programme. Aussi : qui change, comme le temps variable.|
+CARBURANT|Combustible qui alimente un moteur : essence, gazole, éthanol, hydrogène.|
+CATAPULTE|Machine de guerre ancienne qui lançait de lourds projectiles. Aussi : dispositif qui lance un avion depuis un porte-avions.|
+CENTRALE|Usine qui produit de l'électricité : nucléaire, thermique, hydraulique ou solaire.|
+COMPTEUR|Appareil qui mesure et affiche une consommation ou une vitesse : compteur électrique, d'eau, kilométrique.|
+ÉTINCELLE|Petite particule incandescente ou décharge électrique brève et lumineuse. Au figuré : ce qui déclenche une explosion.|
+FORGE|Atelier où l'on chauffe le métal pour le battre et le façonner, avec un feu et une enclume. Le forgeron y travaille.|
+GOUDRON|Substance noire et collante issue du pétrole ou du charbon, utilisée pour recouvrir les routes. Aussi : résidu du tabac.|
+HÉLICE|Ensemble de pales qui tournent autour d'un axe pour propulser un bateau ou un avion. Aussi : forme de spirale, comme l'ADN.|
+NAVETTE|Véhicule qui fait des allers-retours réguliers entre deux lieux. Aussi : engin spatial réutilisable, ou instrument du tisserand.|
+PLATEFORME|Surface plane et surélevée. Aussi : site web qui regroupe des services, ou programme politique.|
+POULIE|Roue à gorge sur laquelle passe une corde, pour soulever une charge avec moins d'effort.|
+ABDOMEN|Partie du corps entre le thorax et le bassin, qui contient l'estomac et les intestins. Aussi : partie arrière d'un insecte.|
+ARTÈRE|Vaisseau qui emporte le sang du cœur vers les organes. Aussi : grande voie de circulation d'une ville.|
+ASTHME|Maladie chronique des bronches qui provoque des crises de gêne respiratoire, avec sifflements. On soigne avec un inhalateur.|
+CHIRURGIE|Soin qui consiste à opérer le corps avec des instruments : retirer, réparer, remplacer un organe.|
+CHOLESTÉROL|Graisse présente dans le sang, utile en petite quantité. En excès, elle peut boucher les artères.|
+DIABÈTE|Maladie où le taux de sucre dans le sang est trop élevé, car le corps ne fabrique pas ou n'utilise pas bien l'insuline.|
+DIAGNOSTIC|Identification d'une maladie par un médecin d'après les symptômes et les examens. Aussi : analyse d'une situation.|
+DIGESTION|Transformation des aliments dans le tube digestif en substances que le corps peut absorber.|
+DOSAGE|Détermination de la quantité exacte d'un médicament ou d'un ingrédient à utiliser.|
+ÉPIDÉMIE|Maladie contagieuse qui se propage rapidement dans une région. Si elle touche le monde entier, c'est une pandémie.|
+GLANDE|Organe qui fabrique et libère une substance : la thyroïde, les glandes sudoripares (sueur), les glandes salivaires.|
+INTESTIN|Long tube enroulé dans le ventre, entre l'estomac et l'anus, où se finit la digestion. Il se divise en intestin grêle et gros intestin.|
+MÂCHOIRE|Chacun des deux os de la bouche qui portent les dents, un en haut, un en bas, permettant de mâcher.|
+SYMPTÔME|Signe visible ou ressenti qui révèle une maladie : fièvre, toux, douleur, fatigue.|
+TIBIA|Os principal de la jambe, entre le genou et la cheville, à l'avant, celui qu'on se cogne.|
+ABONNEMENT|Contrat qui donne accès à un service pendant une durée (magazine, téléphone, salle de sport) contre paiement régulier.|
+BILAN|Document comptable qui résume la situation d'une entreprise (ce qu'elle possède et doit). Aussi : résultat d'une période ou d'un événement.|
+CAPITAL|Somme d'argent investie ou prêtée, qui produit des intérêts. Aussi : très important, ou ville principale (capitale).|
+DÉFICIT|Excès des dépenses sur les recettes. Aussi : manque, par exemple un déficit d'attention.|
+INFLATION|Hausse générale et durable des prix, qui fait baisser la valeur de l'argent.|
+OBLIGATION|Devoir imposé par la loi ou la morale. En finance : titre d'emprunt émis par une entreprise ou un État.|
+AUDIENCE|Séance d'un tribunal où l'on plaide. Aussi : nombre de personnes qui regardent une émission, ou entretien accordé par un chef.|
+DÉLIT|Infraction de gravité moyenne, jugée par le tribunal correctionnel. Il est moins grave qu'un crime, plus grave qu'une contravention.|
+JURÉ|Citoyen tiré au sort pour participer au jugement des crimes à la cour d'assises, avec les magistrats.|
+NOTAIRE|Officier public qui rédige et authentifie les actes importants : vente d'une maison, testament, contrat de mariage.|
+SENTENCE|Décision rendue par un juge, ou pensée courte qui exprime une vérité morale (maxime).|
+TESTAMENT|Acte par lequel une personne explique à qui ira son héritage après sa mort. Dans la Bible : Ancien et Nouveau Testament.|
+VERDICT|Réponse du jury ou du juge sur la culpabilité de l'accusé. Au figuré : jugement définitif.|
+ALTO|Voix de femme grave, ou instrument à cordes un peu plus grand que le violon. Aussi : chanteur à voix aiguë.|
+CLARINETTE|Instrument à vent en bois, à anche simple, au son chaud et rond, utilisé en jazz et en classique.|
+CYMBALES|Deux disques de métal qu'on frappe l'un contre l'autre ou avec une baguette. Elles ponctuent l'orchestre d'un bruit éclatant.|
+ÉTUDE|Pièce de musique conçue pour travailler une difficulté technique. Aussi : travail d'apprentissage, ou analyse approfondie.|
+FANFARE|Orchestre de cuivres et de percussions qui joue dans les défilés. Aussi : bruit éclatant.|
+HARMONICA|Petit instrument à anches métalliques qu'on tient à la bouche et dans lequel on souffle ou aspire. Typique du blues et de la country.|
+HARPE|Grand instrument à cordes verticales qu'on pince avec les doigts. Dans les images, les anges en jouent.|
+ORGUE|Grand instrument à clavier et à tuyaux, qui joue par la soufflerie. On le trouve dans les églises. Au pluriel et féminin : « les grandes orgues ».|
+PARTITION|Texte écrit de la musique, qui indique les notes à jouer. Aussi : division d'un territoire en parts.|
+SAXOPHONE|Instrument à vent en cuivre muni d'une anche, inventé par Adolphe Sax, très utilisé en jazz.|
+SOPRANO|Voix de femme la plus aiguë, ou chanteuse qui l'a. Aussi : jeune garçon à la voix non muée.|
+SYMPHONIE|Grande œuvre pour orchestre, divisée en plusieurs mouvements. Celles de Beethoven et de Mozart sont célèbres.|
+TROMBONE|Instrument de cuivre à coulisse, qu'on allonge pour changer de note. Aussi : petite agrafe de bureau.|
+VALSE|Danse à trois temps, tournoyante, née en Allemagne et à Vienne. Aussi : au figuré, succession rapide (la valse des étiquettes).|
+VIOLONCELLE|Grand instrument à cordes frottées, de la famille du violon, tenu entre les genoux. On dit aussi « violoncelle ».|
+ADVERBE|Mot invariable qui précise un verbe, un adjectif ou un autre adverbe : vite, très, hier.|
+CONJUGAISON|Ensemble des formes d'un verbe selon le temps, le mode et la personne : je chante, nous chanterons.|
+ORTHOGRAPHE|Façon correcte d'écrire les mots, avec les accents et les lettres justes.|
+PONCTUATION|Ensemble des signes qui organisent un texte : point, virgule, point-virgule, points d'exclamation.|
+PRONOM|Mot qui remplace un nom ou un groupe nominal : il, elle, celui-ci, le sien.|
+SYLLABE|Groupe de sons prononcés d'une seule émission de voix. Le mot « chocolat » compte trois syllabes (cho-co-lat).|
+COURRIEL|Mot français pour « e-mail » : message électronique envoyé par internet.|
+CURSEUR|Petite flèche ou trait qui indique la position à l'écran. Aussi : pièce mobile qui glisse le long d'une règle.|
+NAVIGATEUR|Logiciel qui permet de parcourir les pages web : Firefox, Chrome, Edge. Aussi : personne qui dirige un bateau ou un avion.|
+TÉLÉCHARGER|Copier un fichier depuis un serveur sur son appareil.|
+BABORD|Côté gauche d'un navire quand on regarde vers l'avant (le côté droit est tribord). Sa couleur sur les cartes est le rouge.|
+ÉQUIPAGE|Ensemble des personnes qui assurent la marche d'un navire, d'un avion ou d'un engin spatial.|
+ESCALE|Arrêt d'un navire ou d'un avion dans un port ou un aéroport, durant un voyage.|
+HUBLOT|Petite fenêtre ronde et épaisse d'un navire ou d'un avion. Aussi : vitre d'un lave-linge.|
+NAUFRAGE|Perte d'un navire qui coule ou s'échoue. Au figuré : échec complet. Le Titanic a fait naufrage en 1912.|
+PROUE|Partie avant d'un bateau, qui fend les vagues. L'arrière est la poupe.|
+HEXAGONE|Figure plane à six côtés. Par extension, surnom de la France métropolitaine, dont la forme rappelle cette figure.|
+ALLIANCE|Accord entre États ou personnes, pour s'entraider. Aussi : bague de mariage.|
+AMBASSADE|Représentation officielle d'un pays dans un autre pays, et bâtiment où elle se trouve. Aussi : mission confiée à un ambassadeur.|
+ANTIQUITÉ|Période historique des civilisations de la Grèce et de Rome, jusqu'à la chute de l'Empire romain d'Occident en 476. Aussi : objet ancien.|
+ASSEMBLÉE|Réunion de personnes pour délibérer. L'Assemblée nationale est la chambre des députés.|
+CHARTE|Texte fondamental qui fixe des droits ou des règles, comme la charte d'un forum. Au Moyen Âge, acte écrit qui accorde des droits.|
+CITOYEN|Personne qui a des droits et des devoirs dans son pays (voter, payer ses impôts). À l'origine, habitant d'une cité.|
+COLONIE|Territoire occupé et gouverné par un pays étranger, la métropole. Aussi : groupe d'animaux vivant ensemble, ou camp de vacances.|
+CONQUÊTE|Prise d'un territoire par les armes, ou fait de gagner quelque chose avec effort (conquête de l'espace).|
+DICTATURE|Régime politique où un homme ou un groupe détient tous les pouvoirs, sans contrôle ni élection libre.|
+ESCLAVAGE|Système dans lequel des êtres humains sont possédés comme des biens et forcés à travailler. Aboli en France en 1848.|
+EXIL|Obligation de quitter sa patrie, ou fait de vivre loin d'elle. Victor Hugo a vécu dix-neuf ans en exil.|
+GALÈRE|Navire de guerre à rames et à voiles, où ramaient des esclaves ou des forçats. Au figuré : situation pénible.|
+GUILLOTINE|Machine à trancher la tête, adoptée en France en 1792 comme un moyen d'exécution jugé plus humain. Utilisée jusqu'en 1977, supprimée en 1981.|
+HÉRITIER|Personne qui reçoit un héritage ou la succession de quelqu'un. Au figuré : continuateur.|
+MANDAT|Durée pendant laquelle un élu exerce sa fonction (cinq ans pour le président). Aussi : document de paiement, ou pouvoir confié.|
+MÉDIÉVAL|Relatif au Moyen Âge, période entre 476 et 1492 environ. Il évoque châteaux forts et chevaliers.|
+MIGRATION|Déplacement d'une population ou d'animaux d'un lieu à un autre. Les hirondelles migrent chaque automne.|
+NOBLESSE|Classe sociale privilégiée de naissance, avec des titres : duc, comte, baron. Aussi : grandeur d'âme.|
+PARLEMENT|Assemblée qui vote les lois. En France, il comprend l'Assemblée nationale et le Sénat.|
+PRÉFET|Représentant de l'État dans un département ou une région. Dans la Rome antique, haut fonctionnaire.|
+RÉBELLE|Personne qui se révolte contre l'autorité, ou qui refuse de se soumettre. Aussi : indocile.|
+RÉFORME|Changement profond d'une institution pour l'améliorer. Avec une majuscule : mouvement religieux du XVIe siècle qui a donné le protestantisme.|
+RÉGIME|Forme de gouvernement d'un pays (monarchie, république). Aussi : alimentation suivie pour maigrir, ou grappe de bananes.|
+RÉSISTANT|Personne qui a combattu l'occupant allemand en France pendant la Seconde Guerre mondiale, de 1940 à 1944. Aussi : qui résiste.|
+SÉNAT|Assemblée parlementaire haute. En France, 348 sénateurs élus au suffrage indirect. À Rome, assemblée des chefs de famille.|
+SÉNATEUR|Membre du Sénat. Il est élu pour six ans.|
+SEIGNEUR|Au Moyen Âge, maître d'un fief qui possède terres et châteaux, et que servent des vassaux et des paysans. Aussi : Dieu, dans la religion.|
+SIÈGE|Encerclement d'une ville ou d'une forteresse par une armée pour la prendre. Aussi : meuble pour s'asseoir, ou lieu central d'une entreprise.|
+SOUVERAIN|Chef suprême d'un État (roi, reine, empereur). Aussi : très efficace, ou ancienne pièce d'or britannique.|
+TERREUR|Période de la Révolution française (1793-1794) où le gouvernement a fait exécuter des milliers de suspects. Aussi : grande peur.|
+TRAITÉ|Accord écrit entre États, comme le traité de Versailles en 1919. Aussi : ouvrage savant sur un sujet.|
+VERSAILLES|Château du Roi-Soleil, Louis XIV, aux portes de Paris, symbole de la monarchie. La galerie des Glaces et les jardins y sont célèbres.|
+BASTILLE|Forteresse-prison de Paris, prise par le peuple le 14 juillet 1789, événement symbole de la Révolution et de la Fête nationale.|
+JEANNE|Jeanne d'Arc (1412-1431), jeune paysanne lorraine qui a aidé Charles VII à repousser les Anglais pendant la guerre de Cent Ans. Brûlée à Rouen, elle est sainte.|
+SPARTE|Cité de la Grèce antique, célèbre pour son éducation sévère et ses guerriers. « Spartiate » signifie austère.|
+TROIE|Ville antique d'Asie Mineure, assiégée dix ans par les Grecs, qui la prirent par la ruse du cheval de bois (légende de l'Iliade).|
+WATERLOO|Village de Belgique où Napoléon fut définitivement vaincu le 18 juin 1815. « Un Waterloo » : une défaite écrasante.|
+ALEXANDRE|Alexandre le Grand (356-323 av. J.-C.), roi de Macédoine. Il conquit un immense empire jusqu'à l'Inde avant ses 33 ans.|
+ATHÈNES|Capitale de la Grèce, ville antique où est née la démocratie, avec l'Acropole et le Parthénon. Cité de Périclès.|
+ALGER|Capitale de l'Algérie, grand port de la Méditerranée. Son vieux quartier, la Casbah, domine la baie.|
+BAGDAD|Capitale de l'Irak, sur le Tigre, fondée au VIIIe siècle et célèbre au temps des Mille et Une Nuits.|
+BANGKOK|Capitale de la Thaïlande, grande ville animée, connue pour ses temples bouddhistes et ses marchés flottants.|
+BERNE|Capitale fédérale de la Suisse, ville médiévale sur l'Aar, avec une fosse aux ours.|
+BUDAPEST|Capitale de la Hongrie, formée par Buda et Pest, de chaque côté du Danube.|
+CASABLANCA|Plus grande ville du Maroc, port de l'Atlantique, avec une immense mosquée, celle de Hassan II. Titre d'un film célèbre.|
+DAKAR|Capitale du Sénégal, port sur l'Atlantique, à la pointe de l'Afrique de l'Ouest. Ancienne arrivée du rallye Paris-Dakar.|
+DUBLIN|Capitale de l'Irlande, sur la mer d'Irlande, patrie de la Guinness et de James Joyce.|
+FLORENCE|Ville de Toscane, en Italie, berceau de la Renaissance, dirigée par les Médicis. Elle abrite le Dôme et les Offices.|
+HAVANE|Capitale de Cuba, avec ses vieilles voitures américaines et son quartier colonial.|
+ISTANBUL|Plus grande ville de Turquie, à cheval sur l'Europe et l'Asie, sur le Bosphore. Ancienne Byzance puis Constantinople.|
+JÉRUSALEM|Ville sainte du judaïsme, du christianisme et de l'islam, au Proche-Orient.|
+KIEV|Capitale de l'Ukraine, sur le Dniepr, ville millénaire aux églises à coupoles dorées.|
+LIMA|Capitale du Pérou, sur la côte Pacifique.|
+LIVERPOOL|Port d'Angleterre, ville natale des Beatles, célèbre aussi pour son club de football.|
+LUXEMBOURG|Petit pays d'Europe de l'Ouest (grand-duché) entre France, Belgique et Allemagne, et sa capitale. Aussi : palais et jardin à Paris.|
+MONTRÉAL|Plus grande ville francophone d'Amérique, au Québec, sur une île du Saint-Laurent.|
+MUNICH|Capitale de la Bavière, en Allemagne, connue pour sa fête de la bière, l'Oktoberfest, et son club de football.|
+NAPLES|Grande ville du sud de l'Italie, au pied du Vésuve, berceau de la pizza.|
+OTTAWA|Capitale du Canada, sur la rivière des Outaouais, à la frontière du Québec et de l'Ontario.|
+RABAT|Capitale du Maroc, sur l'Atlantique, à ne pas confondre avec Casablanca ou Marrakech.|
+SÉOUL|Capitale de la Corée du Sud, immense ville moderne, centre de la K-pop et du jeu vidéo.|
+STOCKHOLM|Capitale de la Suède, bâtie sur quatorze îles, où se remet chaque année le prix Nobel (sauf celui de la paix).|
+SYDNEY|Plus grande ville d'Australie, célèbre pour son opéra aux voiles blanches et son pont en arc.|
+TUNIS|Capitale de la Tunisie, près des ruines de Carthage.|
+VARSOVIE|Capitale de la Pologne, sur la Vistule, reconstruite après la Seconde Guerre mondiale.|
+ZURICH|Plus grande ville de Suisse, centre financier, au bord d'un lac.|
+AMIENS|Ville de la Somme, en Picardie, connue pour sa cathédrale gothique, la plus vaste de France, et ses macarons.|
+ANGERS|Ville du Maine-et-Loire, en Anjou, avec son château fort aux murs rayés et sa célèbre tenture de l'Apocalypse.|
+ANNECY|Ville de Haute-Savoie, au bord d'un lac alpin très pur, surnommée « la Venise des Alpes ».|
+BIARRITZ|Station balnéaire du Pays basque, sur l'Atlantique, réputée pour le surf et ses plages.|
+CAEN|Ville de Normandie où vécut Guillaume le Conquérant, qui y fit construire une abbaye. Elle abrite le Mémorial pour la paix.|
+DUNKERQUE|Port du Nord, au bord de la mer du Nord. En 1940, plus de 330 000 soldats alliés y furent évacués vers l'Angleterre.|
+LIMOGES|Ville du Limousin, célèbre dans le monde entier pour sa porcelaine.|
+METZ|Ville de Lorraine, préfecture de la Moselle, avec une grande cathédrale aux immenses vitraux et un centre Pompidou.|
+MONTPELLIER|Grande ville de l'Hérault, dans le Languedoc, dynamique et étudiante, au bord de la Méditerranée.|

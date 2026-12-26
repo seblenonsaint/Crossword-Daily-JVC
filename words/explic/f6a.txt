@@ -1,0 +1,134 @@
+HITBOX|Zone invisible attachée à un personnage de jeu vidéo : c'est elle, et non le dessin à l'écran, qui décide si un coup ou un projectile vous touche.|Sa hitbox est plus petite que son sprite : le coup a l'air de toucher mais passe à côté.
+ROGUELIKE|Jeu vidéo où le donjon est recréé au hasard à chaque partie et où mourir oblige à tout recommencer. Le nom vient de Rogue, un jeu de 1980.|Chaque run de ce roguelike est différent, et on perd tout en cas de mort.
+SHADER|Petit programme exécuté par la carte graphique qui calcule l'allure de chaque point d'une image 3D : couleur, lumière, reflets, ombres.|Ce shader donne un aspect dessiné à la lumière du soleil.
+POLYGONE|En 3D, petite surface plate, souvent un triangle, dont l'assemblage forme un objet. Plus il y en a, plus le modèle est détaillé (et lourd à afficher).|Ce personnage est fait de 30 000 polygones.
+FRAMERATE|Nombre d'images affichées chaque seconde, exprimé en FPS (images par seconde). Autour de 60, l'animation paraît fluide ; sous 30, elle saccade.|Mon framerate chute à 20 FPS dès qu'il y a trop d'ennemis.
+PHISHING|Arnaque où un faux message (courriel, SMS) imite votre banque ou un site connu pour vous pousser à donner mots de passe ou numéros de carte. En français : hameçonnage.|Ne cliquez pas sur ce lien : c'est du phishing.
+COMPILATEUR|Programme qui traduit un code écrit par un humain (C, Rust…) en instructions que le processeur peut exécuter directement.|Le compilateur signale une erreur à la ligne 12.
+PÉRIHÉLIE|Point de l'orbite d'une planète où elle est la plus proche du Soleil. L'inverse s'appelle l'aphélie. La Terre y passe début janvier.|La Terre est au périhélie en janvier, en plein hiver dans l'hémisphère nord.
+QUASAR|Objet extrêmement lointain et lumineux : le centre d'une jeune galaxie où un trou noir géant avale de la matière en brillant plus que des milliards d'étoiles.|
+PULSAR|Étoile morte, très dense et qui tourne très vite, dont le faisceau radio balaie l'espace comme un phare : on le reçoit sous forme d'impulsions régulières.|
+ENTROPIE|Mesure du désordre d'un système. Dans un système isolé, elle ne peut qu'augmenter : c'est pour cela qu'une tasse brisée ne se recolle pas toute seule.|
+ISOTOPE|Variante d'un même élément chimique : même nombre de protons mais pas le même nombre de neutrons. Le carbone 14, par exemple, sert à dater les objets anciens.|
+MITOSE|Division d'une cellule en deux cellules filles identiques, avec le même nombre de chromosomes. C'est ainsi que le corps grandit et se répare.|
+CHROMOSOME|Structure en bâtonnet, située dans le noyau des cellules, faite d'ADN enroulé et porteuse des gènes. L'être humain en a 46, soit 23 paires.|
+EUPHÉMISME|Façon d'adoucir une idée dure ou choquante en la disant autrement.|Dire « il nous a quittés » pour « il est mort » est un euphémisme.
+ALLITÉRATION|Répétition d'un même son consonne dans une suite de mots, pour créer un effet sonore (rythme, bruit, ambiance).|« Trois gros rats gris grignotent » répète le son [gr].
+PÉGASE|Cheval blanc ailé de la mythologie grecque, né du sang de la Gorgone Méduse. Le héros Bellérophon le monta pour vaincre la Chimère.|
+STALACTITE|Pointe de calcaire qui pend du plafond d'une grotte, formée goutte à goutte par l'eau chargée de minéraux. Elle descend, alors que la stalagmite monte.|
+STALAGMITE|Pointe de calcaire qui pousse vers le haut depuis le sol d'une grotte, là où tombent les gouttes d'eau du plafond. Souvent en face d'une stalactite.|
+BEFFROI|Tour d'une ville (surtout dans le Nord et en Belgique) qui abritait la cloche d'alarme et un guetteur. Symbole des libertés des villes au Moyen Âge, plusieurs sont classés à l'UNESCO.|
+GAMBIT|Aux échecs, ouverture où l'on sacrifie volontairement un pion (ou une pièce) pour obtenir ensuite un avantage de position.|Le gambit de la Dame est une ouverture célèbre.
+ANACOLUTHE|Rupture dans la construction d'une phrase : elle commence d'une manière et se termine d'une autre, sans respecter la grammaire. À l'oral, on en fait sans s'en rendre compte.|
+SYNECDOQUE|Figure de style qui désigne un tout par l'une de ses parties (ou l'inverse).|« Une voile à l'horizon » pour parler d'un bateau.
+OXYMORE|Association de deux mots de sens opposés pour créer un effet frappant.|Un « silence assourdissant » ou une « obscure clarté ».
+PLÉONASME|Redondance : on dit deux fois la même chose. C'est parfois une faute, parfois un effet voulu pour insister.|« Monter en haut » ou « au jour d'aujourd'hui » sont des pléonasmes.
+APHORISME|Phrase courte et frappante qui résume une vérité, un conseil ou une réflexion.|« Connais-toi toi-même » est un aphorisme célèbre.
+ÉPITAPHE|Texte gravé sur une tombe pour rendre hommage au défunt (nom, dates, parfois quelques mots).|
+PALIMPSESTE|Parchemin dont on avait effacé le texte pour en écrire un autre, mais dont l'écriture d'origine reste parfois lisible. Au figuré : ce qui garde la trace de couches successives.|
+ASTROLABE|Instrument ancien qui permet de mesurer la hauteur des astres dans le ciel, donc de se repérer, de connaître l'heure ou la latitude. Ancêtre du sextant.|
+SEXTANT|Instrument de navigation qui mesure l'angle entre un astre et l'horizon, pour calculer sa latitude en mer. Son nom vient du sixième de cercle.|
+CHRONOMÈTRE|Montre de très haute précision. Les chronomètres de marine, au XVIIIe siècle, ont permis de calculer la longitude en mer en gardant l'heure du port de départ.|
+HOMÈRE|Poète grec de l'Antiquité, à qui l'on attribue l'Iliade (guerre de Troie) et l'Odyssée (retour d'Ulysse). On ne sait presque rien de lui, et son existence même est discutée.|
+SOCRATE|Philosophe athénien du Ve siècle av. J.-C. Il n'a rien écrit : il posait des questions pour faire réfléchir. Condamné à mort, il but la ciguë.|
+PLATON|Philosophe grec, disciple de Socrate et maître d'Aristote. Il a écrit des dialogues, dont La République, et imaginé le mythe de la caverne.|
+ARISTOTE|Philosophe grec, élève de Platon et précepteur d'Alexandre le Grand. Il a étudié la logique, la morale, la politique et les sciences de la nature.|
+NIETZSCHE|Philosophe allemand du XIXe siècle. Il critique la morale traditionnelle, annonce que « Dieu est mort » et rêve d'un « surhomme » qui crée ses propres valeurs.|
+DESCARTES|Philosophe et mathématicien français du XVIIe siècle. Il part du doute pour trouver une certitude : « Je pense, donc je suis ». Les coordonnées « cartésiennes » viennent de lui.|
+PASCAL|Blaise Pascal, savant et écrivain français du XVIIe siècle : machine à calculer (la Pascaline), études sur la pression, et un livre de réflexions, les Pensées. Aussi une unité de pression.|
+LOGARITHME|Fonction qui répond à la question : « à quelle puissance faut-il élever la base pour obtenir ce nombre ? » Elle transforme les multiplications en additions.|En base 10, le logarithme de 1 000 est 3, car 10 × 10 × 10 = 1 000.
+HYPOTHÉNUSE|Plus grand côté d'un triangle rectangle, celui qui est en face de l'angle droit. La graphie moderne est « hypoténuse ». Le théorème de Pythagore la relie aux deux autres côtés.|
+ASYMPTOTE|Droite dont une courbe se rapproche de plus en plus, sans jamais la toucher.|La courbe de 1/x s'approche des axes sans jamais les atteindre : ce sont ses asymptotes.
+ISOCÈLE|Se dit d'un triangle qui a deux côtés de même longueur. Il a aussi deux angles égaux, à la base.|
+PÉRIPLE|Long voyage, à l'origine en bateau autour d'une mer ou d'un continent. Aujourd'hui, tout grand voyage avec des étapes et des détours.|
+SYMBIOSE|Association durable entre deux êtres vivants qui en profitent tous les deux. Au figuré, union étroite et harmonieuse.|Le lichen est une symbiose entre un champignon et une algue.
+OSMOSE|Passage de l'eau à travers une membrane très fine, du côté le moins concentré vers le plus concentré en substances dissoutes. Au figuré : influence mutuelle.|
+MÉTABOLISME|Ensemble des transformations chimiques qui se déroulent dans un être vivant : fabriquer, transformer et dépenser de l'énergie.|Son métabolisme de base brûle de l'énergie même au repos.
+CATALYSEUR|Substance qui accélère une réaction chimique sans être consommée. Au figuré : ce qui déclenche ou accélère un changement.|
+PLASMA|Gaz si chaud ou si chargé que ses atomes sont déchirés en ions : le quatrième état de la matière, après solide, liquide et gaz. Le Soleil, les éclairs et les néons en contiennent. En médecine : la partie liquide du sang.|
+PARADIGME|Modèle de pensée dominant, qui fixe à une époque ce qu'on considère comme normal ou vrai dans un domaine.|La révolution copernicienne a changé le paradigme de l'astronomie.
+SYLLOGISME|Raisonnement logique en trois temps : deux affirmations de départ (prémisses) dont on tire une conclusion.|Tous les hommes sont mortels ; Socrate est un homme ; donc Socrate est mortel.
+DIALECTIQUE|Art de raisonner en confrontant des idées opposées (thèse, antithèse) pour aboutir à une idée plus riche (synthèse).|
+GENETTE|Petit animal carnivore, élancé, tacheté, à longue queue annelée. Il vit surtout en Afrique et dans le sud de l'Europe, et chasse la nuit.|
+HYGROMÈTRE|Instrument qui mesure l'humidité de l'air. Les plus simples utilisent un cheveu, qui s'allonge quand l'air est humide.|
+LOIR|Petit rongeur à longue queue touffue, qui passe l'hiver endormi dans un trou, d'où l'expression « dormir comme un loir ».|
+LEVRAUT|Jeune lièvre, avant l'âge adulte.|
+ISARD|Nom donné au chamois dans les Pyrénées : une sorte de chèvre de montagne aux cornes recourbées en crochet.|
+MOUFLON|Mouton sauvage des montagnes ; le mâle porte de grandes cornes enroulées. Il vit notamment en Corse et en Sardaigne.|
+SIROCCO|Vent chaud et sec venu du Sahara, qui souffle sur la Méditerranée et peut charger l'air de sable rouge.|
+ARC-BOUTANT|Demi-arc bâti à l'extérieur d'une cathédrale gothique pour contrebalancer la poussée de la voûte et soutenir les murs. Notre-Dame de Paris en a beaucoup.|
+PLÉIADES|Amas de jeunes étoiles bleues, dans la constellation du Taureau, visible à l'œil nu : on l'appelle aussi les Sept Sœurs.|
+CROMLECH|Cercle de menhirs (grandes pierres dressées) datant de la préhistoire. Le mot vient du breton.|
+NÉOLITHIQUE|Période de la préhistoire, dite « de la pierre polie » : les humains deviennent agriculteurs, éleveurs et sédentaires, fabriquent des poteries.|
+ANION|Atome ou molécule qui a gagné des électrons, et porte donc une charge électrique négative.|Le chlorure Cl⁻ est un anion.
+BORE|Élément chimique de numéro 5 (symbole B). On le trouve dans l'acide borique, le verre résistant à la chaleur et certains engrais.|
+DIFFRACTION|Étalement d'une onde (lumière, son, vagues) lorsqu'elle rencontre un obstacle ou passe par une très petite ouverture.|
+GYROSCOPE|Appareil formé d'une roue qui tourne très vite et garde son orientation. Il sert à stabiliser les bateaux, avions et se trouve dans les téléphones.|
+IONISATION|Transformation d'atomes ou de molécules en ions, en leur retirant ou en leur ajoutant des électrons.|
+MICRON|Millième de millimètre, noté µm. Un cheveu mesure environ 70 microns d'épaisseur.|
+POLYMÈRE|Très grande molécule formée par la répétition d'un même petit motif. Les plastiques, le caoutchouc et l'ADN en sont.|
+PROTOZOAIRE|Être vivant formé d'une seule cellule, mais avec un vrai noyau : l'amibe ou la paramécie. Certains provoquent des maladies, comme le paludisme.|
+RUBIDIUM|Métal mou, très réactif (numéro 37, symbole Rb), qui s'enflamme au contact de l'eau. Utilisé dans certaines horloges atomiques.|
+SUBLIMATION|Passage direct d'un corps de l'état solide à l'état gazeux, sans passer par le liquide.|La glace carbonique « fume » par sublimation.
+OLÉODUC|Long tuyau enterré ou posé au sol, qui transporte du pétrole brut sur de grandes distances.|
+COCCYX|Petit os situé à l'extrémité de la colonne vertébrale, vestige de la queue de nos lointains ancêtres.|
+MÉNISQUE|Petit cartilage en forme de croissant, dans le genou, qui amortit les chocs entre le fémur et le tibia. Sa déchirure est fréquente chez les sportifs.|
+MUQUEUSE|Fine membrane humide qui tapisse l'intérieur du nez, de la bouche ou de l'intestin et sécrète du mucus pour les protéger.|
+PÉRONÉ|Os long et fin de la jambe, situé à l'extérieur, à côté du tibia.|
+SCOLIOSE|Déviation de la colonne vertébrale, qui se courbe sur le côté et se tord légèrement. Elle apparaît souvent à l'adolescence.|
+ABROGER|Supprimer officiellement une loi ou un règlement, par décision de l'autorité qui l'avait établi.|La loi est abrogée par un nouveau texte.
+ASSIGNATION|Acte de justice remis par un huissier pour convoquer quelqu'un à un procès. On parle aussi d'assignation à résidence.|
+ORATORIO|Grande œuvre musicale pour chœur, solistes et orchestre, souvent sur un sujet religieux, jouée sans décor ni costumes. Le Messie de Haendel en est un.|
+PICCOLO|Très petite flûte traversière, qui joue une octave plus haut que la flûte ordinaire. Le mot signifie « petit » en italien.|
+PIZZICATO|Consigne musicale : jouer en pinçant les cordes avec les doigts plutôt qu'en utilisant l'archet.|
+RONDO|Forme musicale où le même refrain revient plusieurs fois, entre des couplets différents.|
+DIPHTONGUE|Voyelle dont le son change en cours de syllabe, comme dans le mot anglais « bike ». Elle est rare en français.|
+BASTINGAGE|Garde-corps ou rambarde qui entoure le pont d'un navire, pour empêcher de tomber à l'eau.|Les passagers se penchent au bastingage pour voir le port.
+CABESTAN|Treuil à axe vertical, qui sert à lever l'ancre ou à tirer de lourds cordages sur un bateau.|
+CHAMBELLAN|Officier de la cour chargé de la chambre du roi, puis de l'étiquette et des cérémonies.|
+CONCORDAT|Accord signé entre un État et le pape pour régler la place de l'Église catholique dans le pays. Napoléon en signa un en 1801.|
+ÉCHEVIN|Magistrat municipal sous l'Ancien Régime. En Belgique, c'est encore aujourd'hui le titre d'un adjoint au bourgmestre.|
+HÉRALDIQUE|Qui concerne les blasons et les armoiries, ou science qui les étudie : leurs couleurs, figures et règles de description.|
+HOPLITE|Soldat grec de l'Antiquité, lourdement armé (casque, bouclier rond, lance), qui combattait en rangs serrés, la phalange.|
+OLIGARCHIE|Régime politique où le pouvoir appartient à un petit nombre de personnes (richesse, famille, parti).|
+PLÉBÉIEN|Dans la Rome antique, membre de la plèbe, c'est-à-dire du peuple, par opposition aux patriciens. Au figuré : de goût populaire ou commun.|
+PLÉBISCITE|Vote où tout le peuple répond par oui ou non à une question, souvent pour approuver un dirigeant. Napoléon III en organisa plusieurs.|
+SUZERAIN|Seigneur féodal dont dépendent des vassaux, qui lui doivent fidélité et services en échange de terres et de protection.|
+TRIUMVIRAT|Gouvernement de trois hommes. À Rome, le premier réunit César, Pompée et Crassus.|
+BOLCHEVIK|Révolutionnaire russe de la tendance de Lénine, qui prit le pouvoir en 1917. Le mot signifie « majoritaire » en russe.|
+CROMWELL|Oliver Cromwell (1599-1658), chef de l'armée du Parlement anglais. Il fit exécuter le roi Charles Ier et gouverna l'Angleterre comme Lord Protecteur.|
+FRONDE|Révolte de parlementaires et de grands seigneurs contre le ministre Mazarin et la régente Anne d'Autriche, de 1648 à 1653, pendant l'enfance de Louis XIV.|
+MAZARIN|Cardinal d'origine italienne, ministre de Louis XIII puis principal conseiller de la régente Anne d'Autriche. Il forma le jeune Louis XIV et fit face à la Fronde.|
+PÉRICLÈS|Homme d'État athénien du Ve siècle av. J.-C. Sous son influence, Athènes vit son âge d'or : démocratie, arts, Parthénon.|
+BAKOU|Capitale de l'Azerbaïdjan, port sur la mer Caspienne, grande ville pétrolière.|
+NICOSIE|Capitale de Chypre, restée la seule capitale d'Europe coupée en deux par une ligne de démarcation.|
+VILNIUS|Capitale de la Lituanie, connue pour sa vieille ville baroque.|
+YANGTSÉ|Plus long fleuve d'Asie (environ 6 300 km), qui traverse la Chine. On l'appelle aussi le fleuve Bleu. Le barrage des Trois-Gorges s'y trouve.|
+STROMBOLI|Île et volcan au nord de la Sicile, presque constamment en éruption légère : on le surnomme le phare de la Méditerranée.|
+MATTERHORN|Nom allemand du Cervin, montagne pyramidale de 4 478 m, à la frontière entre la Suisse et l'Italie.|
+NAMIB|Désert côtier de Namibie, le long de l'océan Atlantique, parmi les plus anciens du monde, célèbre pour ses dunes rouges géantes.|
+ATACAMA|Désert du nord du Chili, l'un des plus secs du monde, où certaines stations ne reçoivent presque jamais de pluie. Son ciel clair attire de grands observatoires.|
+BOTSWANA|Pays d'Afrique australe, sans accès à la mer, célèbre pour le delta de l'Okavango et ses éléphants. Sa capitale est Gaborone.|
+OCTOSYLLABE|Vers de huit syllabes, souvent utilisé dans les chansons et les poèmes simples.|
+HÉMISTICHE|Moitié d'un vers, séparée de l'autre par une pause (la césure). L'alexandrin en compte deux de six syllabes.|
+CALLIGRAMME|Poème dont les lettres sont disposées pour former un dessin en rapport avec le sujet (une tour, une pluie…). Apollinaire les a rendus célèbres.|
+ACROSTICHE|Poème dont les premières lettres de chaque vers, lues de haut en bas, forment un mot ou un nom.|
+THÉSAURUS|Ouvrage ou base de données qui classe les mots par idées et synonymes, pour trouver le terme le plus juste.|
+ÉPIGRAPHE|Citation placée en tête d'un livre ou d'un chapitre pour en donner le ton. Aussi : inscription gravée sur un monument.|
+CALAME|Roseau taillé en pointe, utilisé comme plume dans l'Antiquité et en Orient pour écrire à l'encre.|
+MALLARMÉ|Stéphane Mallarmé (1842-1898), poète français symboliste, auteur de L'Après-midi d'un faune et d'Un coup de dés jamais n'abolira le hasard.|
+VIGNY|Alfred de Vigny (1797-1863), écrivain romantique français, auteur de poèmes comme La Mort du loup et de la pièce Chatterton.|
+NERVAL|Gérard de Nerval (1808-1855), poète et conteur romantique français, auteur de Sylvie et des Chimères.|
+GIONO|Jean Giono (1895-1970), écrivain provençal, auteur de Regain, de Colline et du Hussard sur le toit.|
+SOPHOCLE|Poète tragique athénien du Ve siècle av. J.-C., auteur d'Œdipe roi et d'Antigone.|
+ESCHYLE|Premier grand poète tragique grec, au Ve siècle av. J.-C. : Les Perses, l'Orestie.|
+EURIPIDE|Poète tragique grec du Ve siècle av. J.-C., connu pour ses héroïnes : Médée, Les Troyennes, Les Bacchantes.|
+ARISTOPHANE|Auteur comique athénien (Ve-IVe siècle av. J.-C.), qui se moque des puissants dans Les Grenouilles, Les Nuées ou Lysistrata.|
+LAVIS|Technique de dessin ou de peinture avec de l'encre ou de la couleur très diluée dans l'eau, qui donne des teintes transparentes et des dégradés.|
+CAMÉE|Pierre fine à plusieurs couches de couleurs, taillée en relief : le motif se détache en clair sur un fond sombre. On en fait des broches et des bijoux.|
+FAUVISME|Mouvement de peinture né en 1905 : couleurs pures, vives et audacieuses. Matisse et Derain en sont les figures. Un critique avait parlé de « cage aux fauves ».|
+VERMEER|Peintre néerlandais du XVIIe siècle, installé à Delft : scènes d'intérieur baignées de lumière douce, comme La Laitière ou La Jeune Fille à la perle.|
+DÜRER|Albrecht Dürer (1471-1528), peintre et graveur allemand de la Renaissance, célèbre pour ses gravures comme Melencolia I.|
+GIOTTO|Peintre et architecte florentin (vers 1267-1337), considéré comme un précurseur de la Renaissance : ses personnages ont du volume et des émotions.|
+UFFIZI|Galerie d'art de Florence, l'un des plus grands musées du monde, riche en chefs-d'œuvre de la Renaissance, dont La Naissance de Vénus de Botticelli.|
+HERMITAGE|Immense musée de Saint-Pétersbourg, installé dans l'ancien palais d'Hiver des tsars, avec des millions d'œuvres.|

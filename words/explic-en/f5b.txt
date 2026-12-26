@@ -1,0 +1,155 @@
+ARTHROSE|Wear of the cartilage in a joint, which causes pain and stiffness. It mostly affects older people, in the knees, hips and hands.|
+CORNÉE|The clear, curved layer at the front of the eye. It lets light in and focuses it. It is the "window" of the eye.|
+ÉPIDERME|The outer layer of the skin, the one we see, which is always renewing itself.|
+GLYCÉMIE|The level of sugar (glucose) in the blood. It is often measured in people with diabetes.|
+HÉPATITE|Swelling of the liver, caused by a virus (A, B, C), alcohol or drugs.|
+HUMÉRUS|The bone of the upper arm, between the shoulder and the elbow.|
+INFARCTUS|The death of part of an organ because blood does not reach it. A myocardial infarction hits the heart.|
+LARYNX|An organ in the throat, between the pharynx and the windpipe. It holds the vocal cords and makes the voice.|
+LIGAMENT|A strong band of tissue that links two bones and holds a joint. A sprain stretches or tears one.|
+OMOPLATE|A large flat triangular bone in the upper back, behind the shoulder.|
+PANCRÉAS|A gland behind the stomach that makes digestive juices and insulin.|
+PLAQUETTE|A blood cell that closes a wound by forming a clot. Also: a small slab, like a block of butter.|
+PRONOSTIC|A doctor's forecast about how an illness will go and end. Figuratively: a prediction.|
+STÉTHOSCOPE|A Y-shaped tool that the doctor puts on your chest to listen to the heart and lungs.|
+SUTURE|A stitch that closes a wound. Also, the line where two skull bones join.|
+TRACHÉE|The tube that brings air from the throat to the lungs, held open by rings of cartilage.|
+ARBITRAGE|Settling a dispute by a third person chosen by both sides. In sport, the referee's job. On the stock market: a deal that profits from a price gap.|
+CRÉANCE|A sum of money you have the right to ask someone for. The one who owes is the debtor, the one who is owed is the creditor.|
+DIVIDENDE|A share of a company's profit paid to its shareholders. In mathematics: the number you divide.|
+HYPOTHÈQUE|A guarantee a bank takes on a property when it lends money. If the borrower does not repay, the bank can have it sold.|
+PLUS-VALUE|The gain you make when you sell something for more than you paid.|
+RÉCESSION|A fall in economic activity, shown by lower production for at least two quarters.|
+SUBVENTION|Money given by the state or a local authority to a club or a company.|
+BARREAU|All the lawyers of a town, or the lawyer's profession. Also: a bar of a gate.|
+CASSATION|The highest court in France. The Court of Cassation does not judge the facts again; it checks that the law was applied correctly.|
+DIFFAMATION|Words or writing that harm someone's honour by publicly accusing them of a precise fact. It is an offence.|
+ÉDIT|A decision or rule published by a king or an emperor in the past. The Edict of Nantes (1598) gave Protestants freedom of worship.|
+HUISSIER|A court officer who delivers summonses, records facts and has court decisions carried out.|
+JURIDICTION|The power to give justice, or the court that does it. It also marks the area of a court.|
+LÉGISLATEUR|The one(s) who make laws: in France, Parliament (the National Assembly and the Senate).|
+PLAIDOIRIE|A speech given by a lawyer in court to defend a client.|
+ADAGIO|A music instruction to play slowly and calmly. Also a slow piece.|
+ARPÈGE|A chord played note by note, going up or down, instead of all at once.|
+CANTATE|A piece of music for one or more voices with an orchestra, often religious. Bach wrote more than two hundred.|
+DIAPASON|A small steel fork that vibrates and always gives the same note, A, to tune instruments. "To be in tune" means to be in harmony with others.|
+FUGUE|A piece of music where several voices take up the same theme in turn. Bach is the master. Another meaning: leaving home suddenly.|
+LUTH|An old plucked string instrument with a round body shaped like half a pear and a bent neck. An ancestor of the guitar.|
+MÉTRONOME|A device that beats a steady, adjustable pulse, to play a piece at the right speed.|
+NOCTURNE|A dreamy piece of music about the night, especially for piano. Chopin wrote many. Also: happening at night.|
+POLKA|A lively dance in two beats, born in Bohemia (today's Czech Republic) in the 19th century.|
+REQUIEM|A mass for the dead, or the music written for it. Mozart's is famous. The word comes from Latin for "rest".|
+TAMBOURIN|A hand percussion instrument: a round frame with a stretched skin and small cymbals. Also a long drum from Provence.|
+UKULÉLÉ|A small four-string guitar, from Hawaii.|
+DÉTERMINANT|A word placed before a noun to make it clear: article (the, a), possessive (my), demonstrative (this)... In mathematics: a number linked to a matrix.|
+ÉTYMOLOGIE|The origin of a word and how its meaning changed over time.|The French word "salaire" comes from Latin "sal", salt.
+ONOMATOPÉE|A word that imitates a noise or a cry, like "boom", "meow" or "glug".|
+PARTICIPE|A verb form that can be used as an adjective or help make a compound tense. Present participle: "singing". Past participle: "sung".|
+ABORDAGE|Attacking a ship by hooking onto its side, or a collision of two boats. "Boarding!" is the pirates' cry.|
+CARÈNE|The part of a boat's hull under water. To "careen" a boat is to clean and repair it.|
+FLOTTILLE|A group of small boats sailing together.|
+MOUSSAILLON|A young sailor, an apprentice on a ship. It is also used as a friendly way to call a child.|
+RADE|A large bay or basin open to the sea where ships can anchor in shelter. The harbour of Brest is famous. "Laisser en rade" means to abandon.|
+SILLAGE|The trail a boat leaves on the water as it moves. Figuratively: a trace left behind someone.|
+TANGAGE|The movement of a boat rocking from front to back, from bow to stern. Not the same as rolling, which tilts from side to side.|
+COSINUS|In trigonometry, the ratio of the side next to an angle to the hypotenuse, in a right triangle.|
+HYPOTÉNUSE|The longest side of a right triangle, opposite the right angle. Pythagoras' theorem links it to the other two sides.|
+PARABOLE|A curve shaped like an arch, like the path of a thrown ball. Also: a short story with a lesson, like those in the Gospels.|
+SINUS|In trigonometry, the ratio of the side opposite an angle to the hypotenuse. Also: the hollow spaces in the bones around the nose.|
+BLOCUS|Surrounding a country or a city to cut off all supplies. Napoleon ordered the "Continental Blockade" against England.|
+BOURGEOISIE|The social class of town people who live from trade, industry or professions. It gained importance after the French Revolution.|
+CAPITALISME|An economic system based on private ownership of businesses and the search for profit, where prices are set by the market.|
+CHANCELIER|A high official, a minister. In Germany and Austria, the head of government.|
+CITOYENNETÉ|The status of a person who has rights (to vote, to be protected) and duties (to obey the law, to pay tax) in their country.|
+DESPOTE|A ruler who governs in an absolute and arbitrary way, without respecting any law. Figuratively: a very bossy person.|
+ÉMIR|A title for a leader, prince or governor in the Arab world. Qatar is ruled by an emir.|
+FIEF|Land that a lord gave to his vassal in the Middle Ages in return for loyalty. Figuratively: a stronghold.|
+GUILDE|A group of merchants or craftsmen in the Middle Ages, which defended its interests and its trade rules. Also: a team of players in an online game.|
+HÉRÉSIE|A teaching that differs from the official teaching of a religion. Figuratively: an opinion that shocks accepted ideas.|
+INQUISITION|A court of the Catholic Church that, in the Middle Ages and later, hunted heretics. It used torture.|
+JACOBIN|A member of a political club in the French Revolution, in favour of a strong, central state. Today: a supporter of centralisation.|
+MUTINERIE|A group revolt of soldiers or sailors against their leaders.|
+PATRICIEN|In ancient Rome, a citizen from the oldest and most privileged families, as opposed to the plebeians.|
+PONTIFE|A high-ranking priest. The "sovereign pontiff" is the pope. In ancient Rome, a priest of the religious college.|
+RÉGENT|A person who rules a state in place of a king who is too young or unable.|
+RELIQUE|An object or remains kept and honoured because they belonged to a saint or to Christ. Figuratively: a precious memory.|
+TRIBUT|Money paid by a defeated or ruled people to a winner. Figuratively: a price to pay.|
+TROUBADOUR|A poet and musician of southern France in the Middle Ages, who sang of courtly love in the language of Oc.|
+VASSAL|A free man tied to a lord by an oath of loyalty, in return for land (a fief) and protection.|
+ANNEXION|Adding a territory to a country, often by force.|Alsace was annexed by Germany in 1871.
+APARTHEID|A system of racial separation in South Africa, from 1948 to 1991. Nelson Mandela was jailed for fighting it. The word means "separateness" in Afrikaans.|
+DREYFUS|Alfred Dreyfus, a Jewish French officer, wrongly accused of treason in 1894. The "Dreyfus affair" divided France until his innocence was recognised in 1906.|
+ROBESPIERRE|Maximilien de Robespierre (1758-1794), a lawyer and Jacobin leader of the French Revolution. He led the Terror before he was guillotined.|
+BYZANCE|An ancient Greek city that became Constantinople and then Istanbul. It gave its name to the Byzantine Empire, heir of the eastern Roman Empire.|
+ACCRA|The capital of Ghana, on the Gulf of Guinea.|
+ADDIS-ABEBA|The capital of Ethiopia, high above sea level. Home of the African Union.|
+AMMAN|The capital of Jordan.|
+CARACAS|The capital of Venezuela, surrounded by mountains.|
+CARDIFF|The capital of Wales, a port on the Irish Sea.|
+GLASGOW|The largest city in Scotland, once a great industrial port on the Clyde.|
+JAKARTA|The capital of Indonesia, on the island of Java, one of the biggest cities in the world.|
+KABOUL|The capital of Afghanistan, in a mountain valley.|
+LAGOS|The biggest city in Nigeria, on the Atlantic coast, and one of the most crowded in Africa.|
+NAIROBI|The capital of Kenya, at the gate of national parks like Nairobi National Park.|
+QUITO|The capital of Ecuador, more than 2,800 m high in the Andes, near the equator.|
+REYKJAVIK|The capital of Iceland, the northernmost capital in the world.|
+RIGA|The capital of Latvia, a port on the Baltic Sea, famous for its Art Nouveau buildings.|
+SOFIA|The capital of Bulgaria, at the foot of Mount Vitosha.|
+ZAGREB|The capital of Croatia.|
+TROYES|A town in the Aube, old capital of Champagne, known for its half-timbered houses and its knitwear.|
+CHARENTE|A river in western France that flows into the Atlantic. It gives its name to two départements and to the cognac region.|
+OISE|A river in northern France, a tributary of the Seine.|
+YONNE|A river in Burgundy, a tributary of the Seine, which flows through Auxerre.|
+ALLIER|A river in the Massif Central, a tributary of the Loire. Also a département in central France.|
+ZAMBÈZE|A great river of southern Africa, famous for Victoria Falls between Zambia and Zimbabwe.|
+HUDSON|A river in New York State that flows into the Atlantic at New York.|
+MÉKONG|A great river of Southeast Asia, crossing China, Laos, Thailand, Cambodia and Vietnam.|
+INDUS|A great river of Asia that crosses Pakistan. It gave its name to India.|
+EUPHRATE|A river of Mesopotamia, with the Tigris: it fed the first great civilisations.|
+JOURDAIN|A small river of the Middle East, flowing into the Dead Sea. By tradition, Jesus was baptised in it.|
+OURAL|A mountain range in Russia, marking the border between Europe and Asia. Also a river.|
+CAUCASE|A mountain range between the Black Sea and the Caspian Sea, which traditionally separates Europe and Asia.|
+GOBI|A large desert in Asia, between Mongolia and China, with very cold winters.|
+KALAHARI|A large semi-dry desert in southern Africa, covering part of Botswana and Namibia.|
+BORNÉO|The third largest island in the world, shared by Indonesia, Malaysia and Brunei. It has rainforest and orangutans.|
+SUMATRA|A big island of Indonesia, west of Java, covered with rainforest and volcanoes.|
+CEYLAN|The old name of Sri Lanka, the island south of India. It gave its name to a famous tea.|
+TERRE-NEUVE|A large island in eastern Canada, long famous for cod fishing. Large dogs have the same name (Newfoundland).|
+OUGANDA|A country in East Africa, crossed by the equator and bordered by Lake Victoria. Its capital is Kampala.|
+ANGOLA|A country in southern Africa, on the Atlantic, a former Portuguese colony. Its capital is Luanda.|
+NAMIBIE|A country in southern Africa, on the Atlantic, with few people, famous for its deserts. Its capital is Windhoek.|
+ZIMBABWE|A country in southern Africa, with Victoria Falls shared with Zambia. Its capital is Harare.|
+MOZAMBIQUE|A country in eastern Africa, on the Indian Ocean. Its capital is Maputo.|
+URUGUAY|A small country in South America, between Brazil and Argentina. Its capital is Montevideo.|
+PARAGUAY|A South American country with no coast. Its capital is Asunción.|
+ÉNÉIDE|An epic poem by Virgil about Aeneas, a Trojan hero, after the fall of Troy, until the founding of Rome.|
+PASTICHE|A work that imitates the style of an author or artist, not to mock but for fun or as a tribute.|
+PAMPHLET|A short, harsh text that attacks or criticises a person or an institution strongly.|
+ANTHOLOGIE|A collection of chosen texts, poems or pieces of music.|
+ALMANACH|A yearly calendar that also holds useful facts: saints' days, festivals, tips, weather forecasts.|
+POSTFACE|A text at the end of a book that sheds light on it. The opposite of a preface.|
+DIDEROT|Denis Diderot (1713-1784), a writer and philosopher of the Enlightenment. He led the Encyclopédie with d'Alembert.|
+RABELAIS|François Rabelais (about 1494-1553), a Renaissance writer, author of Pantagruel and Gargantua, funny stories about giants.|
+MONTAIGNE|Michel de Montaigne (1533-1592), a French Renaissance writer, author of the Essays, where he describes himself honestly.|
+VERLAINE|Paul Verlaine (1844-1896), French poet, author of Poèmes saturniens and musical texts like "Chanson d'automne". Rimbaud's partner.|
+APOLLINAIRE|Guillaume Apollinaire (1880-1918), French poet, author of Alcools and Calligrammes, friend of the cubist painters.|
+LAMARTINE|Alphonse de Lamartine (1790-1869), French romantic poet, author of the Méditations poétiques ("Le Lac"), and a politician.|
+MUSSET|Alfred de Musset (1810-1857), French romantic poet and playwright, author of On ne badine pas avec l'amour and Lorenzaccio.|
+COLETTE|Colette (1873-1954), French novelist, author of Gigi, Chéri and the Claudine series.|
+GIDE|André Gide (1869-1951), French writer, author of The Immoralist and The Counterfeiters. Nobel Prize in Literature in 1947.|
+CERVANTÈS|Miguel de Cervantes (1547-1616), Spanish writer, author of Don Quixote.|
+OVIDE|A Latin poet (43 BC-17 AD), author of the Metamorphoses, which tell how gods and humans change shape.|
+VIRGILE|A Latin poet of the 1st century BC, author of the Aeneid, the great national poem of Rome.|
+HORACE|A Latin poet of the 1st century BC, author of the Odes and the Art of Poetry. Also a hero in a play by Corneille.|
+HEMINGWAY|Ernest Hemingway (1899-1961), American writer, author of The Old Man and the Sea. Nobel Prize in 1954.|
+MAFALDA|An Argentine girl, the heroine of a comic by Quino. She cares about politics and hates soup.|
+VANITÉ|A kind of 17th-century still life about death and passing time: a skull, a candle, an hourglass. Also: pride.|
+ESTAMPE|A picture printed from an engraved plate, like a woodcut or a copper engraving. Japanese prints are famous.|
+CÉZANNE|Paul Cézanne (1839-1906), French painter from Provence, a forerunner of cubism, famous for still lifes and Mont Sainte-Victoire.|
+KLIMT|Gustav Klimt (1862-1918), an Austrian painter of symbolism and Art Nouveau, known for The Kiss and his gold.|
+MUNCH|Edvard Munch (1863-1944), a Norwegian painter, author of The Scream.|
+GOYA|Francisco de Goya (1746-1828), a Spanish painter, author of The Disasters of War and The Third of May.|
+RUBENS|Peter Paul Rubens (1577-1640), a Flemish baroque painter, known for his mythological scenes and his full-figured women.|
+RAPHAËL|Raphael (1483-1520), an Italian Renaissance painter and architect, author of The School of Athens.|
+CAMILLE|Camille Claudel (1864-1943), a French sculptor, student and partner of Rodin, and then an artist in her own right.|
+PRADO|A large art museum in Madrid, showing Velázquez and Goya among others.|

@@ -1,0 +1,160 @@
+NANCY|A town in Lorraine, famous for Place Stanislas, its golden gates and the École de Nancy art school (Art Nouveau).|
+NÎMES|A town in the Gard, famous for its very well kept Roman arena and the Maison Carrée. Near the Pont du Gard. The word "denim" comes from "de Nîmes".|
+ORLÉANS|A town on the Loire, freed from the English by Joan of Arc in 1429, which earned it the name "Maid of Orléans".|
+REIMS|A town in Champagne, where the kings of France were crowned, in Notre-Dame cathedral. The capital of champagne.|
+TOULON|A big naval port in the Var, on the Mediterranean, base of the French fleet.|
+TOURS|A town in Indre-et-Loire, on the Loire, where Balzac was born and Rabelais lived. Speciality: rillettes.|
+GARONNE|A river in south-west France that starts in the Pyrenees, flows through Toulouse and Bordeaux, and forms the Gironde estuary.|
+DORDOGNE|A river and département of Périgord, famous for its castles, prehistory (Lascaux) and foie gras.|
+SOMME|A river in Picardy. Also: a département, and a great battle of 1916. In everyday use, the result of an addition, or a sum of money. "En somme" means in short.|
+MARNE|A tributary of the Seine, flowing through Champagne. The Battle of the Marne stopped the German army in 1914.|
+UKRAINE|A large country in eastern Europe, west of Russia, whose capital is Kyiv.|
+CONGO|The second longest river in Africa, which crosses the equatorial forest. It gives its name to two countries: the Republic of the Congo and the Democratic Republic of the Congo.|
+GANGE|A sacred river of India that starts in the Himalayas and flows into the Bay of Bengal. Hindus bathe in it to purify themselves. The Ganges.|
+VOSGES|A mountain range in eastern France, with rounded tops covered in fir forests. A département of Lorraine.|
+JURA|A mountain range between France and Switzerland. Also: a département and a geological period (the Jurassic) when dinosaurs lived.|
+HIMALAYA|The highest mountain range in the world, in Asia, with Everest (8,849 m). Its name means "home of the snows".|
+ETNA|The biggest active volcano in Europe (about 3,300 m), in Sicily, closely watched. Etna.|
+VÉSUVE|A volcano in Italy, near Naples. Its eruption in 79 buried Pompeii and Herculaneum under ash. Vesuvius.|
+SIBÉRIE|A vast region of north-east Russia, very cold, with huge forests. Prisoners were sent there in exile. Siberia.|
+LAPONIE|A region of northern Europe, beyond the Arctic Circle, shared by Norway, Sweden, Finland and Russia. By tradition, Santa Claus lives there. Lapland.|
+TOSCANE|A region of central Italy, with Florence and Pisa. Known for its hills, cypresses and vineyards (chianti). Tuscany.|
+SICILE|The largest island in the Mediterranean, south of Italy, with the volcano Etna. Its capital is Palermo. Sicily.|
+CRÈTE|The largest Greek island, ruled by Minos, where the Labyrinth stood. Also: a ridge of a relief, or a tuft of feathers (a cock's crest). Crete.|
+MALTE|A small island country in the Mediterranean, south of Sicily. Its capital is Valletta. The Knights of Malta lived there. Malta.|
+IBIZA|An island in the Balearics, in Spain, famous for its beaches and its club nights.|
+GROENLAND|The largest island in the world, covered with ice, north-east of Canada. A self-governing Danish territory. Capital: Nuuk. Greenland.|
+MARTINIQUE|An island of the French West Indies, volcanic (Mount Pelée), an overseas département of France. Its capital is Fort-de-France.|
+GUADELOUPE|An archipelago of the French West Indies shaped like a butterfly, an overseas département. Its main town is Basse-Terre.|
+RÉUNION|A French island in the Indian Ocean, east of Madagascar, with an active volcano, the Piton de la Fournaise. An overseas département. Also: the act of gathering.|
+TAHITI|The largest island of French Polynesia, in the South Pacific. Its capital is Papeete. Gauguin lived there.|
+HAWAÏ|An American archipelago in the Pacific, in the middle of the ocean, with volcanoes, surf beaches and the capital Honolulu. Hawaii.|
+BALI|An island of Indonesia, nicknamed "the Island of the Gods", known for its beaches, temples and rice fields.|
+FINLANDE|A country in northern Europe, with thousands of lakes and forests, where Santa Claus is said to live. Capital: Helsinki. Finland.|
+ROUMANIE|A country in eastern Europe, with the Carpathians and Count Dracula's Transylvania. Capital: Bucharest. Romania.|
+VIETNAM|A country in Southeast Asia, very long and thin, on the South China Sea. Capital: Hanoi. It had a long war from 1955 to 1975.|
+CAMBODGE|A country in Southeast Asia where the temples of Angkor stand. Capital: Phnom Penh. Cambodia.|
+NÉPAL|A Himalayan country between India and China, home to eight of the ten highest peaks in the world, including Everest. Capital: Kathmandu. Nepal.|
+MALI|A West African country with no coast, with the historic city of Timbuktu and the Niger river. Capital: Bamako.|
+NIGERIA|The most populated country in Africa, in the west of the continent, on the Gulf of Guinea. Capital: Abuja.|
+KENYA|An East African country, crossed by the equator, famous for its safaris. Capital: Nairobi.|
+CHILI|A South American country, very long and narrow, between the Andes and the Pacific Ocean. Capital: Santiago. Not the same as the spicy dish "chili". Chile.|
+PÉROU|A South American country of the ancient Incas, with the city of Machu Picchu. Capital: Lima. Peru.|
+COLOMBIE|A South American country in the north, famous for its coffee and emeralds. Capital: Bogotá. Colombia.|
+COULISSES|The space hidden from the public, behind the stage of a theatre. Figuratively: what happens in secret, out of sight. "Behind the scenes of power". Backstage.|
+RÉPLIQUE|What a character says in reply to another in a play. Also: an exact copy of a work, or a sharp answer.|
+MONOLOGUE|A speech that a character gives alone, or aloud, with nobody to answer. In plays, it shows his thoughts.|
+INTRIGUE|The chain of events of a story, play or film. Also: a secret scheme to gain an advantage. A plot.|
+NARRATEUR|The one who tells the story in a narrative. He can be a character or an outside voice. A narrator.|
+STROPHE|A group of lines forming a unit in a poem, like a verse of a song. A stanza.|
+BALLADE|A medieval poem with a fixed form, or a story song. Also: a romantic piece of music (Chopin's Ballades). Not the same as "balade", a walk.|
+PARODIE|A mocking imitation of a serious work to make people laugh. Also: a rough imitation. A parody.|
+SATIRE|A work that mocks the vices and silly sides of an era or a person, with irony. La Fontaine's Fables contain satires.|
+BIOGRAPHIE|The story of a person's life, written by someone else. When the person writes it, it is an autobiography. A biography.|
+MÉMOIRES|A person's own account of their life and the events they saw. General de Gaulle's are famous. Memoirs.|
+ROMANCIER|An author of novels, long stories in prose. A novelist.|
+PRÉFACE|A text that introduces a book, placed at the start, written by the author or another person.|
+CORNEILLE|Pierre Corneille (1606-1684), author of 17th-century tragedies, including Le Cid and Horace. Also: a small black crow, "la corneille".|
+ZOLA|Émile Zola (1840-1902), French writer, author of Germinal and the Rougon-Macquart. He defended Dreyfus with "J'accuse...!".|
+SHAKESPEARE|William Shakespeare (1564-1616), English playwright, author of Hamlet, Romeo and Juliet, Macbeth. The most famous playwright in the world.|
+DANTE|Dante Alighieri (1265-1321), Italian poet, author of The Divine Comedy, a journey through Hell, Purgatory and Paradise.|
+SPIROU|A hotel bellboy and hero of a Belgian comic, with his squirrel Spip. Created in 1938. Also: a comics magazine.|
+GASTON|Gaston Lagaffe, a comic character by Franquin, a lazy, clumsy office worker who invents absurd machines.|
+LITTÉRAIRE|About literature, letters. A literary person loves books. In schools: the literature stream (L).|
+RÉALISATEUR|A person who directs the making of a film: actors, camera, staging. Steven Spielberg and Agnès Varda are some. A director.|
+CLAP|A hinged board snapped at the start of a take to match sound and picture. Also called a clapperboard. The end cry: "That's a wrap!".|
+GÉNÉRIQUE|A list of the names of those who took part in a film or show, at the start or end. Also: a copy of a brand drug. The credits.|
+TRAILER|The English word for "bande-annonce": a montage of short clips to make you want to see a film. Also: a trailer, towed behind a vehicle.|
+SCULPTEUR|An artist who makes works in 3D, by cutting stone, marble or wood, or by shaping clay. A sculptor.|
+BUSTE|A sculpture of the head and upper chest. Also: a woman's chest. A bust.|
+CHEVALET|A three-legged stand on which the painter rests his canvas. Also: the part of a violin that holds up the strings. An easel.|
+AQUARELLE|A transparent water-based paint, on paper. The colours blend and create delicate effects. Watercolour.|
+PASTEL|A stick of soft coloured chalk used for drawing. Also: a soft, pale colour.|
+ESQUISSE|A first quick drawing that prepares a work. Figuratively: a start, a rough draft. A sketch.|
+CROQUIS|A quick freehand drawing that catches the main point of a subject, landscape or object. A sketch.|
+VITRAIL|A picture made of pieces of coloured glass joined with lead, that decorates church windows. Stained glass.|
+GRAVURE|The art of cutting patterns into a wooden or metal plate that, once inked, is used for printing. Also: the image obtained. Engraving.|
+LÉONARD|Leonardo da Vinci (1452-1519), an Italian painter, inventor and scholar of the Renaissance, author of the Mona Lisa and The Last Supper.|
+ABSTRAIT|Having no concrete or real form: an idea, a concept. In painting, non-figurative art, made of shapes and colours (Kandinsky). Abstract.|
+ACCESSOIRE|Not essential, secondary. Also: an extra object, like a bag or a belt, or an element of a set. An accessory.|
+AUDACE|Boldness, the courage to try risky or new things. "It takes audacity".|
+BANAL|Without originality, ordinary, found everywhere.|
+BIENFAIT|An act that helps someone, or a positive effect of something: the benefits of sport.|
+CAPRICE|A sudden, short wish, often without reason. Also: a child throwing a tantrum, and a free-form piece of music. A whim.|
+COHÉRENT|Whose parts agree logically, with no contradiction: a coherent speech.|
+CONCIS|Short and exact: saying the main thing in few words. Concise.|
+CONSCIENCE|Knowing yourself and the world. Also: a sense of right and wrong, the "inner voice". "Avoir bonne conscience" means to have a clear conscience.|
+CONVICTION|Deep certainty, a strong belief about a subject. Also: proof that leads to a guilty verdict (pièce à conviction, evidence).|
+CORRUPTION|Buying or selling favours for money, abusing one's position. Also: decay, rot.|
+DÉLICATESSE|Fineness, tact, the quality of someone who avoids hurting others. Also: a fine, refined dish. Delicacy.|
+DÉVOUEMENT|Giving yourself entirely to others, to the service of a cause or a person, sometimes by sacrificing yourself. Devotion.|
+ÉGOÏSME|The attitude of someone who thinks of himself first and cares little for others. Selfishness.|
+GÉNÉROSITÉ|The quality of someone who gives without counting, money, time or heart. Also: greatness of soul. Generosity.|
+HUMILITÉ|Real modesty, not thinking yourself better than others and knowing your limits. Humility.|
+HYPOTHÈSE|A guess made to explain something, which must be checked. A step in science. A hypothesis.|
+IMPASSE|A street with no way out. Figuratively, a blocked situation with no possible solution. A dead end.|
+INTUITION|Immediate knowledge of something without reasoning; a feeling in advance. "A good hunch". Intuition.|
+IRONIE|A way of mocking by saying the opposite of what you think, or an absurd situation that contradicts what was expected. Irony.|Saying "What lovely weather!" in the rain.
+MALICE|A tendency to tease, light mischief. Also: intent to harm. "Sans malice" means with no bad intent.|
+MÉDIOCRE|Not above average, of rather low quality: a poor piece of work. Mediocre.|
+MÉPRIS|The feeling of someone who judges a person or thing unworthy of respect or attention. Contempt.|
+NAÏVETÉ|Too much simplicity in someone who believes all they are told, who does not suspect evil. Naivety.|
+NÉGLIGENCE|A lack of care or attention in what you do; a blameworthy oversight. Negligence.|
+NOSTALGIE|A regret mixed with tenderness for a past time or a far-off place. From Greek "nostos" (return) and "algos" (pain). Nostalgia.|
+ORGUEIL|An exaggerated opinion of yourself, too much pride. It is one of the seven deadly sins. Pride.|
+PRÉJUGÉ|A ready-made opinion adopted without examination, often negative, about a person or group. A prejudice.|
+RANCUNE|A lasting resentment kept against someone who offended us, without forgiving. A grudge.|
+TOLÉRANCE|Accepting the opinions, beliefs or ways of life of others, even if you do not share them. Tolerance.|
+VERTU|A steady habit of doing good: courage, justice, prudence. Also: a special power of a thing (the virtues of a plant). Virtue.|
+VIGILANCE|Steady attention that lets you watch and not be caught by surprise. Vigilance.|
+ESSUIE-GLACE|A device with a hinged arm that wipes a car's windscreen when it rains. A windscreen wiper.|
+PASSE-TEMPS|An activity done for fun and to fill free time, like crosswords. A pastime.|
+SAVOIR-FAIRE|Practical skill gained from experience, ability in a job or in a situation. Know-how.|
+SAVOIR-VIVRE|Knowing and respecting the rules of politeness and good behaviour in society. Good manners.|
+PORTE-PAROLE|A person who speaks on behalf of a group, a government or a party. A spokesperson.|
+FAIT-DIVERS|An everyday event (accident, theft) reported in a newspaper, with no political or economic importance. A news item.|
+COUP D'ÉTAT|Taking power by force, illegally, by a group, often military. Also called a "putsch".|
+COUP DE MAIN|A one-off help given to someone. Also: a quick, surprise military attack. A helping hand.|
+SANS-ABRI|A person with no home who sleeps outside or in shelters. Homeless.|
+SANS FIL|Working without a cable, by radio waves: wireless headphones, Wi-Fi.|
+CHEZ-SOI|The place where you live, your own home, which you see as yours. "To feel at home".|
+CASSE-PIEDS|A boring, annoying person who disturbs you. Also said of a tiring situation. A pain in the neck.|
+GARDE-ROBE|All the clothes of a person. Originally, a room where dresses and clothes were kept. A wardrobe.|
+PORTE-AVIONS|A large warship whose deck serves as a runway for take-off and landing of fighter planes. An aircraft carrier.|
+GRILLE-PAIN|An electric device that toasts slices of bread. A toaster.|
+PETIT-FOUR|A tiny pastry, served in one bite with coffee or at a reception.|
+HAUT-PARLEUR|A device that turns an electric signal into sound and plays it: the speaker of a hi-fi, of a phone. A loudspeaker.|
+BASSE-COUR|The part of a farm where poultry and rabbits are raised: hens, ducks, geese. A farmyard.|
+DEMI-TOUR|A change of direction by 180°, to go back the other way. Figuratively: a U-turn.|
+NOUVEAU-NÉ|A baby just born (up to about four weeks). A newborn.|
+TIRE-LIRE|A small box closed with a slot, where you put your savings. Often shaped like a pig. A piggy bank.|
+TRAIT D'UNION|A short dash (-) that links two words or two parts of a word (arc-en-ciel). Figuratively: what links two things. A hyphen.|
+VIS-À-VIS|Two people or things placed face to face. Also: a building across the way ("sans vis-à-vis" means with no one opposite), or an attitude toward someone.|
+CAFÉ CRÈME|A hot drink made of coffee and milk, served in a tall glass or a cup.|
+CHAT BOTTÉ|A tale by Charles Perrault where a clever cat in boots makes the fortune of his young master, a miller's son. Puss in Boots.|
+COURANT D'AIR|A movement of air through a room when two openings are open. It slams doors. A draught.|
+CROIX-ROUGE|An international humanitarian organisation, founded in 1863 by Henri Dunant, which helps victims of wars and disasters. The Red Cross.|
+LUNE DE MIEL|A trip or a happy time after the wedding. Figuratively: a happy start of a relationship. Honeymoon.|
+MAL DE MER|Nausea and dizziness felt by some passengers because of a boat's movement. Seasickness.|
+NID DE POULE|A hole made in the road by wear or frost, where a car can damage its wheel. A pothole.|
+POIDS LOURD|A big truck, over 3.5 tonnes. Also: a boxing weight class. A heavy goods vehicle.|
+ARGILE|A fine, greasy, waterproof earth that becomes soft with water. Used for pottery, bricks and sculpture. Clay.|
+AUBE|The time when day breaks, with the first light. Also: a priest's white garment, or a blade of a water wheel. Dawn.|
+CAMÉLÉON|A reptile with moving eyes that can change colour and catches prey with its tongue. Figuratively: a person who changes opinion with the situation. A chameleon.|
+CORBEILLE|A basket of wicker or metal. On a computer, the folder where deleted files go. Also: a theatre balcony. A bin.|
+GOUTTIÈRE|A channel at the edge of a roof that collects rainwater and sends it to a pipe. A gutter.|
+MONASTÈRE|A building where monks or nuns live, away from the world. The abbey of Mont-Saint-Michel is one. A monastery.|
+TOURELLE|A small tower, often round, attached to the corner of a building or castle. Also: the gun position of a tank. A turret.|
+VOÛTE|An arched ceiling, of stone or brick, that covers a space. Figuratively: "la voûte céleste", the sky. A vault.|
+CORAIL|A hard material built by tiny sea animals (polyps), which make coloured reefs in warm seas. Also: a red jewel. Coral.|
+ÉMERAUDE|A precious stone of intense green, a kind of beryl. Also: a green colour. An emerald.|
+GRANIT|A very hard rock, grey or pink, made of crystals of quartz, mica and feldspar. Found in Brittany and the Vosges. Granite.|
+QUARTZ|A very common mineral, hard, clear or coloured, made of silica. Rock crystal is a form of it. In watches: a crystal that vibrates steadily.|
+RUBIS|A precious stone of deep red, one of the most expensive. Also: a hard stone used as a bearing in a watch. A ruby.|
+SAPHIR|A blue precious stone, very hard, a kind of corundum. Also: the needle of a record player. A sapphire.|
+CAILLE|A small, stocky bird of the partridge family, raised for its meat and eggs. "Mignonne comme une caille" means very cute. A quail.|
+GOÉLAND|A big sea bird with strong wings and a shrill cry, which nests on coasts and follows boats. A seagull.|
+MÉSANGE|A small lively bird with colourful feathers (the blue tit, the great tit), which eats insects and visits feeders in winter. A tit.|
+RAPACE|A bird of prey with strong claws and a hooked beak: eagle, falcon, owl. Figuratively: someone who tries to get rich by force or trickery.|
+TOURTERELLE|A small pigeon with grey-pink feathers and a soft cooing. A symbol of tenderness and peace. A turtle dove.|
+BLEUET|A blue flower of wheat fields, in the heart of the plain. In France, a symbol of remembrance for veterans on 11 November. A cornflower.|

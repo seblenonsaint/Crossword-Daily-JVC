@@ -1,0 +1,280 @@
+LOGIQUE|The art of reasoning correctly: linking ideas in a clear order, without contradiction.|If all cats are animals and Felix is a cat, then Felix is an animal.
+MÉMOIRE|The brain's ability to record, keep and find information. In computing: a part that stores data.|
+ESPRIT|The seat of thought and intelligence. Also: a supernatural being, a ghost. "Avoir de l'esprit" means to be witty.|
+RAISON|The ability to think, to judge and to tell true from false. Also: the reason for an act.|
+ÉCLIPSE|When one star hides another. In a solar eclipse, the Moon passes in front of the Sun. In a lunar eclipse, the Earth puts the Moon in its shadow.|
+BIBLIOTHÈQUE|A place where you can read or borrow books. Also: a piece of furniture with shelves for them.|
+ESCRIME|A combat sport where two opponents touch each other with a blade: épée, foil or sabre.|
+MODÉRATEUR|On a forum, a person who checks that the rules are followed and removes banned messages. More widely: someone who calms things.|
+LABYRINTHE|A network of paths where it is easy to get lost. The most famous one, in Greek legend, held the Minotaur.|
+SORCIER|In stories, a man who uses magic and casts spells. Figuratively: very skilful.|
+POTION|A drink with magic or healing powers. In Asterix, Getafix's potion gives superhuman strength.|
+DONJON|The main tower of a castle, the last refuge in an attack. In a video game: an underground place full of monsters.|
+EXPÉRIENCE|Knowledge gained by doing. Also: a scientific test to check an idea, or points that make a game character stronger.|
+VIRTUEL|Not existing in the real world but only in a simulation or on a screen, like a video game world.|
+MÉLODIE|A series of notes that forms a tune you can sing or hum.|
+RYTHME|The way sounds, movements or events are spread over time: the regular beat of a song, a heart...|
+CHORALE|A group of people who sing together, often in several voices.|
+DÉTECTIVE|A person who investigates to find the truth. Sherlock Holmes is a fictional detective.|
+ENQUÊTE|A search for information to establish facts: the police's about a crime, or a journalist's about a subject.|
+MOLÉCULE|A group of atoms joined together. Water is a molecule: two hydrogen atoms and one oxygen atom (H2O).|
+GÈNE|A piece of DNA with an instruction to make a protein. This is how some traits, like eye colour, are passed on.|
+ALGÈBRE|A branch of mathematics that uses letters for unknown numbers, to solve equations.|In x + 3 = 5, we find x = 2.
+HYDROGÈNE|The lightest of all elements, symbol H. With oxygen it makes water. It is the fuel of stars.|
+GRAVITÉ|The force that pulls bodies toward each other. On Earth it keeps us on the ground and makes things fall.|
+ÉLECTRICITÉ|Energy made by the movement of electric charges (electrons). It powers our lamps and devices.|
+AIMANT|An object that attracts iron and some metals. It has a north pole and a south pole.|
+BATTERIE|A device that stores electric energy to give it back later. In music: the drums of a band.|
+TÉLESCOPE|An optical instrument, with lenses and mirrors, that lets you see very far objects like stars.|
+MICROSCOPE|An instrument that enlarges things too small to see with the naked eye, like cells or germs.|
+FOSSILE|The remains or trace of an ancient living thing kept in rock: a bone, a shell, a print.|
+ÉVOLUTION|The slow change of living species over generations, explained by Darwin with natural selection.|
+EMPIRE|A large territory with several peoples, ruled by an emperor: the Roman Empire, Napoleon's Empire.|
+CLÉOPÂTRE|The last queen of ancient Egypt (69-30 BC), an ally of Julius Caesar and then of Mark Antony.|
+HERCULE|A hero of Roman myth (Heracles for the Greeks), famous for his strength and his twelve labours.|
+ULYSSE|The king of Ithaca, the clever hero of Homer's Odyssey. It takes him ten years to get home from the Trojan War.|
+CROISADE|A Christian military expedition, between the 11th and 13th centuries, to take Jerusalem back from Muslims.|
+STRASBOURG|A city in Alsace, on the Rhine, home of the European Parliament and famous for its cathedral.|
+PYRÉNÉES|A mountain range between France and Spain, whose highest peak is Aneto. Andorra lies in it.|
+LOIRE|The longest river in France (1,006 km), lined with Renaissance castles: Chambord, Chenonceau...|
+RHÔNE|A river that starts in Switzerland (Valais), flows through Lyon and into the Mediterranean.|
+NORMANDIE|A region in north-west France, famous for its camembert, its cliffs and the D-Day beaches of 6 June 1944.|
+PROVENCE|A region in south-east France, known for its lavender fields, its cicadas, its sun and its accent.|
+ALSACE|A region in eastern France on the German border, known for its white wines, its sauerkraut and its half-timbered houses.|
+SAGESSE|The quality of someone who judges well and acts with care and balance, thanks to experience.|
+CHANCE|A lucky event: being in the right place at the right time without looking for it. Synonym: luck.|
+DESTIN|A series of events said to be fixed in advance, which nothing can change.|
+HONNEUR|The feeling of your own dignity and keeping your promises. "Parole d'honneur" is a sacred promise.|
+HASARD|What happens without a known cause or will: rolling a die, for example.|
+MYSTÈRE|Something hard to explain or secret, which makes you curious.|
+DELTA|The mouth of a river that splits into several arms, in a triangle shape (like the Greek letter Δ). The Nile's is famous.|
+STEPPE|A large, dry, grassy plain with no trees, in central Asia and eastern Europe.|
+TUNDRA|A frozen plain in high latitudes, where only moss and lichen grow. Also written "toundra" in French.|
+EVEREST|The highest mountain in the world, 8,849 m, in the Himalayas, between Nepal and China.|
+AMAZONE|The most powerful river in the world, in South America, lined by the largest rainforest. In myth: a woman warrior.|
+DANUBE|The second longest river in Europe. It crosses ten countries, including Austria and Hungary, from Germany to the Black Sea.|
+TAMISE|A river in southern England that flows through London, with Big Ben and Tower Bridge on its banks.|
+ANDES|A long mountain range along the west of South America, from Colombia to Chile.|
+SAHARA|The largest hot desert in the world, covering much of northern Africa.|
+ISLANDE|A volcanic island in the North Atlantic, land of geysers and glaciers. Its capital is Reykjavik.|
+NORVÈGE|A Scandinavian country with famous fjords. Its capital is Oslo.|
+AUTRICHE|A country in central Europe, land of the Alps and Mozart. Its capital is Vienna.|
+HONGRIE|A country in central Europe crossed by the Danube. Its capital is Budapest.|
+POLOGNE|A country in eastern Europe, east of Germany. Its capital is Warsaw.|
+TURQUIE|A country across Europe and Asia, whose biggest city is Istanbul. Its capital is Ankara.|
+TUNISIE|A North African country on the Mediterranean, home to the ruins of Carthage. Its capital is Tunis.|
+SÉNÉGAL|A West African country on the Atlantic. Its capital is Dakar.|
+MADAGASCAR|A large island in the Indian Ocean, east of Africa, famous for its lemurs and baobabs.|
+MOLIÈRE|A great playwright of the 17th century (1622-1673), author of comedies like The Misanthrope, The Miser and Tartuffe.|
+HUGO|Victor Hugo (1802-1885), French writer: Les Misérables, The Hunchback of Notre-Dame, and poems too.|
+BALZAC|Honoré de Balzac (1799-1850), French novelist, author of La Comédie humaine, a huge set of novels about the society of his time.|
+VOLTAIRE|A philosopher of the Enlightenment (1694-1778), author of Candide, a defender of tolerance and free speech.|
+CAMUS|Albert Camus (1913-1960), French writer, author of The Stranger and The Plague. Nobel Prize in Literature in 1957.|
+GOTHIQUE|A medieval building style, with ribbed vaults and tall stained-glass windows, like Notre-Dame de Paris.|
+FRESQUE|A painting made on a wall while the plaster is still wet, so the colour sticks. The Sistine Chapel is an example.|
+MOSAÏQUE|A decoration made of small pieces of stone, glass or ceramic put together to form a picture. Typical of ancient Rome.|
+DYNASTIE|A series of rulers from the same family: the Capetians, the Bourbons, pharaohs of one line.|
+RÉPUBLIQUE|A political system where power is not inherited: leaders are chosen, often by election. France is one.|
+TYRAN|A ruler who takes or keeps power by force, without respecting the law. Figuratively: a bossy and cruel person.|
+OLYMPE|A mountain in Greece where, in myth, the gods lived, including Zeus.|
+ILIADE|A poem by Homer about one part of the Trojan War, especially the anger of Achilles.|
+PHÉNIX|A mythical bird that, after burning, is born again from its ashes. A symbol of rebirth.|
+ZÉNITH|The point in the sky straight above the observer's head. Figuratively: the top, the peak.|
+GEYSER|A hot spring that shoots out now and then in a strong jet of steam. The word comes from an Icelandic geyser, Geysir.|
+ALLIAGE|A mix of several metals (or a metal and another element). Steel is an alloy of iron and carbon.|
+BRONZE|An alloy of copper and tin, which gave its name to the Bronze Age. Used for statues and bells.|
+CUIVRE|A reddish metal that conducts heat and electricity well, found in electric wires and pans.|
+PLOMB|A grey, soft and very heavy metal, symbol Pb. It is toxic: it is no longer used in paint or pipes.|
+MERCURE|A metal that is liquid at room temperature, toxic, symbol Hg. Also: the planet closest to the Sun, and the Roman messenger god.|
+SONNET|A poem of fourteen lines: two quatrains and two tercets. Ronsard and Baudelaire wrote some.|
+ODE|A lyric poem that celebrates someone or something, like the "Ode to Joy".|
+SYNONYME|A word with a very close meaning to another, which you can often use in its place.|"Joli" and "beau" are synonyms in French.
+MONARCHIE|A political system led by a king or a queen, whose power usually passes down in the family.|
+LOOT|In a video game, the prize left by a beaten enemy or found in a chest: weapons, money, gear.|
+PATCH|An update that fixes errors or changes the balance of a game or a program. The word means a "repair patch".|
+PING|The time (in milliseconds) a signal takes to go to a server and come back. The lower it is, the faster the connection.|
+SKIN|In a video game, the look of a character or a weapon, which changes how it looks but not what it can do.|
+PERSIENNE|An outside shutter made of slanted slats that let in air and a little light.|
+TRAVERSIN|A long round cushion placed across the bed, under the pillow, to hold the head.|
+MITAINE|A glove that leaves the fingers bare, or has one space for the four fingers together.|
+FENOUIL|A vegetable with a white bulb and an aniseed taste, eaten raw or cooked. Its seeds flavour dishes.|
+TAPIOCA|A starch from cassava, sold as small pearls, used to thicken soups or make desserts.|
+LÉGUMINEUSE|A plant whose seeds grow in a pod: bean, lentil, pea. Rich in protein.|
+PROFITEROLE|A small choux bun filled with vanilla ice cream and covered with hot chocolate.|
+LANGOUSTE|A large sea crustacean with no claws and long antennae, with very prized flesh. Not the same as a lobster.|
+CIBOULETTE|A herb with thin hollow green stems and a mild onion taste. It is cut over omelettes and salads. Chives.|
+SAFRAN|A golden spice from the crocus flower, the most expensive in the world. It colours paella and bouillabaisse.|
+BÊCHE|A garden tool with a flat blade and a straight handle, pushed into the soil with the foot to turn it. A spade.|
+TENAILLES|A tool with two joined arms to grip, cut or pull out things, like nails. Pincers.|
+SACOCHE|A shoulder bag, of leather or cloth, used to carry papers or tools.|
+RETRAIT|The act of taking out: taking money from a cash machine, leaving a place, the sea pulling back.|
+ALBATROS|A large sea bird with very long wings (up to 3.5 m), which glides for hours over oceans. Baudelaire wrote a poem about it.|
+ANACONDA|A huge South American snake, not poisonous, which squeezes its prey. It lives in the water of marshes.|
+BARRACUDA|A large tropical sea fish with a slim body and very sharp teeth.|
+BLAIREAU|A stocky night animal with a black and white striped face that lives in a burrow. Also: a shaving brush. In English: a badger.|
+BOUQUETIN|A wild mountain goat, the male with big curved horns, seen in the Alps. An ibex.|
+CAIMAN|A reptile close to the crocodile, from Central and South America.|
+CHACAL|A wild animal close to the wolf, which eats prey and dead animals, from Africa and Asia. A jackal.|
+CORMORAN|A big black sea bird that dives to catch fish and dries its wings spread out.|
+COYOTE|A wild animal close to the wolf, from North America, which howls at night.|
+ÉPERVIER|A small, fast bird of prey that hunts small birds in woods and gardens. A sparrowhawk.|
+ÉTOURNEAU|A black, spotted, very social bird. In autumn it forms huge clouds with moving shapes. A starling.|
+FOURMILIER|A South American mammal with a long toothless snout and a sticky tongue, which eats ants and termites. An anteater.|
+IBIS|A large wading bird with a long beak curved downward. It was sacred in ancient Egypt.|
+ORQUE|A large black and white dolphin, a fearsome sea hunter, sometimes called a "killer whale".|
+PIVERT|A bird with green feathers that hits tree bark with its beak to find insects. A woodpecker.|
+ROSSIGNOL|A small brown bird famous for its sweet song, especially at night in spring. A nightingale.|
+SALAMANDRE|A black amphibian spotted with yellow, living in wet forests. It gives off an irritating liquid.|
+SCARABÉE|A beetle with a hard, shiny shell. For the Egyptians, the sacred scarab stood for rebirth.|
+ALOÈS|A succulent plant with thick, fleshy leaves, whose gel soothes skin, burns and sunburn.|
+ANÉMONE|A colourful spring flower. The sea anemone, though, is a sea animal with tentacles, fixed to rocks.|
+BRUYÈRE|A small bush of moors with little pink or purple flowers. A "bruyère" pipe is made from its root.|
+CAMÉLIA|A bush with lovely pink, red or white flowers, blooming in winter or spring. "La Dame aux camélias" is a novel by Dumas fils.|
+CAPUCINE|An orange, yellow or red flower whose leaves and flowers are eaten in salads, with a peppery taste. A nasturtium.|
+CHÂTAIGNIER|A large tree that gives sweet chestnuts. Not the same as the horse chestnut, whose conkers cannot be eaten.|
+CIPRÈS|A slim, flame-shaped conifer, common in hot countries and cemeteries. A cypress.|
+EDELWEISS|A small high-mountain flower, white and covered with woolly down. A symbol of the Alps.|
+ÉPICÉA|A conifer with sharp needles, often chosen as a Christmas tree. A spruce.|
+GLYCINE|A climbing plant with sweet-smelling bunches of mauve flowers, often seen on house fronts. Wisteria.|
+HÊTRE|A large forest tree with smooth grey bark, which gives beechnuts. A beech.|
+JACINTHE|A spring flower in a cluster, very fragrant, growing from a bulb. A hyacinth.|
+MAGNOLIA|A tree or bush with big white or pink flowers in spring.|
+NÉNUPHAR|A water plant with wide round floating leaves and lovely flowers. Monet painted it in his "Water Lilies".|
+PERVENCHE|A small plant covered with blue-violet flowers. "Pervenche" is also a slang word for a traffic warden.|
+PRIMEVÈRE|A flower that announces spring, pale yellow or coloured. Its name means "first of spring". A primrose.|
+RHUBARBE|A plant whose long red stems, very sour, are eaten cooked in compote or pie.|
+SEQUOIA|A giant conifer of California, among the biggest trees in the world: some are over 100 m tall.|
+YUCCA|A house or garden plant with long, pointed, sword-shaped leaves.|
+BOURRASQUE|A sudden, strong gust of wind, often with rain, that does not last long.|
+CREVASSE|A deep crack in a glacier or snowfield. It can be hidden under snow, which is a danger in the mountains.|
+CUMULUS|A big white cloud with clear outlines, like a cauliflower or cotton wool.|
+DÉPRESSION|An area of low air pressure, which often brings rain and wind. Also: a state of deep sadness, an illness.|
+ÉROSION|The slow wearing away of the land by water, wind or ice, which carries off soil and rock.|
+GÉLÉE|A light frost in the early morning that leaves a thin layer of white ice on the grass. Also: a jelly made from fruit juice.|
+HUMUS|A dark, rich layer of soil made by the rotting of leaves and dead plants. It feeds plants.|
+LAGON|A calm, shallow stretch of water, sheltered from the sea by a coral reef or an atoll.|
+PÉNINSULE|Land surrounded by water on almost all sides, except one. Italy and Brittany are examples.|
+PRÉCIPICE|A very deep, steep drop. Figuratively: a dangerous situation, just before a fall.|
+RÉCIF|A rock or coral barrier just under the sea surface, dangerous for boats.|
+BAROMÈTRE|A tool that measures air pressure and helps forecast the weather. Figuratively: a sign of public opinion.|
+ÉCOSYSTÈME|A whole made of a place (pond, forest...) and all the living things that live and interact there.|
+HÉMISPHÈRE|Half of the Earth: North and South, or East and West. Also: half of the brain.|
+LATITUDE|The position of a place north or south of the equator, measured in degrees. The parallels mark it.|
+LONGITUDE|The position of a place east or west of the Greenwich meridian, measured in degrees.|
+MÉRIDIEN|An imaginary half-circle linking the two poles. The Greenwich meridian, the original one, passes through London.|
+ORANG-OUTAN|A big red-haired ape of Southeast Asia, living in the trees of Borneo and Sumatra. Its Malay name means "man of the forest".|
+HERMINE|A small animal with brown fur in summer and white in winter. Its white fur decorated kings' coats. A symbol of Brittany.|
+FAON|The young of a deer, fallow deer or roe deer, with a white-spotted coat.|
+ÉCLAIRCIE|A moment when the sky clears between two showers or two cloudy periods, letting the sun through.|
+ASTÉROÏDE|A small rocky body that goes around the Sun, mostly between Mars and Jupiter. An asteroid is thought to have wiped out the dinosaurs.|
+MÉTÉORITE|A piece of rock or metal from space that fell on Earth. When it crosses the atmosphere it glows: it is a shooting star.|
+URANUS|The seventh planet of the solar system, blue-green, spinning on its side. In myth, the god of the sky.|
+POLAIRE|About the poles of the Earth. The Pole Star shows north in the northern sky.|
+ORION|A constellation easy to recognise with its three stars in a line, the "belt". Also a giant hunter in myth.|
+TROPIQUE|Each of the two imaginary lines (Cancer in the north, Capricorn in the south) that mark the hot zone of the Earth.|
+LAGUNE|A stretch of shallow salt water separated from the sea by a strip of sand. Venice is built on a lagoon.|
+MARÉCAGE|Wet, muddy ground covered with standing water and plants. Synonym: marsh.|
+GOUFFRE|A very deep natural hole in the ground or the sea, with steep sides. Figuratively: a huge expense, an abyss.|
+DOLMEN|A prehistoric stone monument: a large slab laid on upright stones, often a tomb. Many are found in Brittany.|
+NÉRON|A Roman emperor from 54 to 68, famous for his cruelty. By legend, he played the lyre while Rome burned.|
+CLOVIS|A king of the Franks (466-511), who was baptised around 496 and founded the Frankish kingdom. He was the first Christian king of the Franks.|
+AMPÈRE|The unit that measures the strength of an electric current, symbol A. The name comes from André-Marie Ampère, a French physicist.|
+ARSENIC|Chemical element number 33, very toxic. It was long used as a poison.|
+BRONCHE|A tube that brings air from the windpipe to each lung, and splits into finer tubes. Bronchitis is its swelling.|
+COMBUSTION|A chemical reaction that gives off heat and often light: a burning candle, a running engine.|
+CONDUCTEUR|A material that lets electric current or heat pass, like metals. Also: the person who drives a vehicle.|
+CORROSION|The slow destruction of a metal by a chemical reaction with air or water. Rust is the corrosion of iron.|
+DENSITÉ|The ratio between the mass of an object and its volume: something dense is heavy for its size. Lead is denser than wood.|
+DYNAMO|A small generator that turns movement into electricity, like the one that lights a bike lamp.|
+ÉVAPORATION|The slow change of a liquid into gas at its surface, without boiling. This is how washing dries.|
+FRÉQUENCE|The number of times something repeats in one second (measured in hertz); or how often it happens in general.|
+FRICTION|Two surfaces rubbing against each other. Figuratively: tension between people.|
+GÉNÉTIQUE|The science of heredity: it studies genes and how they pass traits from one generation to the next.|
+GÉNOME|The complete set of genes (DNA) of a living thing. The human genome was sequenced in 2003.|
+GÉOLOGIE|The science that studies the Earth: its rocks, its history, its volcanoes, its earthquakes.|
+GLUCOSE|A simple sugar, the main source of energy for cells. It flows in the blood: it is the level measured in blood sugar tests.|
+GRAPHITE|A form of carbon, black and soft, that leaves a mark: it is the "lead" in pencils.|
+HORMONE|A substance made by a gland and carried by the blood, which controls some body functions: growth, sleep, stress.|
+IMMUNITÉ|The body's ability to resist germs and viruses, thanks to its defences. A vaccine strengthens it.|
+INSULINE|A hormone made by the pancreas, which lowers blood sugar. People with diabetes lack it or resist it.|
+JOULE|A unit of energy, symbol J, named after the English physicist James Joule.|
+LITHIUM|The lightest metal, very reactive, used in phone and electric car batteries.|
+MAGNÉTISME|The property of some bodies to attract or push away iron, like a magnet. The Earth itself acts like a giant magnet.|
+MEMBRANE|A thin, flexible wall around a cell or between parts, that lets only some substances through.|
+MINERAI|A rock holding a metal in a quantity worth mining, which is taken from a mine and treated to get the metal.|
+MUTATION|An accidental change in the DNA of a living thing, which may change a trait. Also: a move to a new job post.|
+NÉON|A rare gas that gives a red-orange light when an electric current passes through it. It lights up shop signs.|
+NICKEL|A silver-white metal, hard and rust-resistant, used for coins and stainless steel. Figuratively: very clean.|
+OHM|The unit of electrical resistance, symbol Ω, named after the German physicist Georg Ohm.|
+OXYDE|A compound of an element with oxygen. Rust is an iron oxide.|
+PIGMENT|A coloured substance, mineral or organic, used in paint. Also: what colours skin, melanin.|
+PLANCTON|A group of very small organisms that float in water and feed many sea animals, including whales.|
+PLATINE|A silver-white metal, rarer than gold, used in jewellery and catalytic converters. Also: a record player, or a very light blonde colour.|
+PROTÉINE|An essential molecule of the body, which makes muscles, hair and enzymes. It is found in meat, eggs and legumes.|
+RADIATION|Energy given off as waves or particles: light, X-rays, the rays of a radioactive element.|
+RÉACTEUR|A jet engine of a plane, or the core of a nuclear power plant where the reactions happen.|
+RÉSISTANCE|The ability to hold out against a force. In electricity: how much a material opposes the current (measured in ohms). Also: a movement against an occupier.|
+SILICIUM|Chemical element number 14, very common in sand, used to make electronic chips. Silicon.|
+SODIUM|A soft, very reactive metal. Combined with chlorine, it makes table salt.|
+SOLVANT|A liquid able to dissolve another substance, like water for salt, or acetone for nail polish.|
+SPECTRE|The spreading of light into colours, like in a rainbow. Also: a ghost, or a threat.|
+SYNTHÈSE|Making a complex substance from simpler parts. Also: an overall summary that brings several elements together.|
+TANGENTE|A line that touches a curve at one point only, without crossing it. In trigonometry: the ratio of sine to cosine.|
+TITANE|A light, very strong metal that resists corrosion, used in aviation and for implants. Titanium.|
+TRANSISTOR|A tiny electronic part that boosts or switches a current. A processor has billions of them.|
+TURBINE|A wheel with blades driven by a fluid (water, steam, gas) to make movement or electricity, in a dam or a plane.|
+ZINC|A bluish metal that protects steel from rust (galvanising). Also: a Paris roof, and a café counter.|
+ZOOLOGIE|The science that studies animals, their body, their behaviour and their classification.|
+FONCTION|In mathematics, a relation that gives each number x exactly one number y. Also: the role of a person or a thing.|The function f(x) = 2x doubles every number.
+PROBABILITÉ|A measure of the chance that an event happens, between 0 (impossible) and 1 (certain).|With a die, the probability of a 6 is 1 in 6.
+STATISTIQUE|The science that collects, sorts and reads numbers to draw conclusions. Also: a figure that comes from such a calculation.|
+TRAPÈZE|A four-sided shape with two parallel sides. Also: a circus bar hung on ropes.|
+VECTEUR|An arrow that shows a quantity with a direction and a length, like a force or a speed. Also: what carries a disease.|
+COMBUSTIBLE|A material that burns to give heat or energy: wood, coal, oil, gas.|
+CRAMPON|A spike fixed under a sole for better grip on ice, snow or grass (rugby, football, mountaineering).|
+DÉMOLITION|The destruction of a building or structure, for example with a digger or explosives.|
+ÉCLUSE|A device on a canal that lets a boat pass from one water level to another, with gates and a basin that is filled or emptied. A lock.|
+GÉNÉRATEUR|A device that produces electricity or any other kind of energy. Also: what gives rise to something.|
+INGÉNIERIE|All the work of designing and building technical systems: bridges, machines, software. Engineering.|
+PROTOTYPE|The first copy of an object or machine, built to test it before making it in large numbers.|
+RAFFINERIE|A factory that turns crude oil into petrol, diesel, jet fuel and other products.|
+SOUDURE|Joining two parts, mostly metal, by melting or with an added metal. Also: the joined spot. A weld.|
+TÉLÉGRAPHE|A device that sends coded messages far away by electric signals, invented in the 19th century. Samuel Morse made the code used.|
+VANNE|A big tap that controls the flow of a liquid in a canal or pipe. Also: a mocking remark, a joke.|
+ADRÉNALINE|A hormone released when you are afraid or make an effort, which speeds up the heart and prepares the body to act or flee. An "adrenaline rush" is that burst of excitement.|
+ANESTHÉSIE|A temporary loss of feeling of pain (local) or of consciousness (general), caused by a drug, so that a patient can be operated on without pain.|
+CARDIOLOGUE|A doctor who specialises in the heart and blood vessels.|
+CLAVICULE|A long, thin bone linking the breastbone to the shoulder. It is the bone often broken in a bike fall.|
+FÉMUR|The thigh bone, the longest and strongest bone in the human body.|
+GREFFE|The transplant of an organ, tissue or plant part onto another. We graft a kidney, skin or a fruit tree.|
+MOELLE|Soft tissue in the centre of bones that makes blood cells. The spinal cord, though, is in the spine and carries messages from the brain.|
+PÉDIATRE|A doctor who specialises in children, from birth to the teenage years.|
+PNEUMONIE|An infection of the lungs, caused by a virus or bacteria, with fever, cough and trouble breathing.|
+PROTHÈSE|A device that replaces a limb, an organ or a body part: an artificial leg, a tooth, a hip.|
+RÉÉDUCATION|Care and exercises to get back the use of a limb or a function after an accident or illness.|
+RÉTINE|The layer at the back of the eye that catches light and sends pictures to the brain through the optic nerve.|
+ROTULE|A small flat, round bone at the front of the knee. Also: a mechanical joint part.|
+SÉRUM|The liquid part of blood. Also: a solution given by drip, or a skin-care product. An "antivenom serum" treats bites.|
+TENDON|A strong cord that attaches a muscle to a bone. The biggest in the body is the Achilles tendon, at the heel.|
+THORAX|The part of the body between the neck and the belly, which holds the heart and lungs, protected by the ribs.|
+VERTÈBRE|Each of the small bones stacked to form the spine and protect the spinal cord.|
+COTISATION|Money paid regularly to a body (union, insurance, club, pension fund) to join it or pay for its services.|
+ÉCHÉANCE|The deadline by which a sum must be paid or a task finished.|
+FAILLITE|When a company can no longer pay its debts and must stop. Figuratively: a complete failure.|
+FISCALITÉ|All the rules that set up the taxes of a country.|
+FRANCHISE|Honesty of someone who says what they think. Also: the part of costs the insured person pays, or the right to use a brand.|
+PATRIMOINE|All the goods (money, houses, objects) a person owns, or the cultural heritage of a country (monuments, traditions).|
+PÉNURIE|A serious lack of a product or resource, which is no longer available in enough quantity.|
+CAUTION|A guarantee given by someone who promises to pay in place of another person if they do not. Also: a deposit left as a guarantee, like for a flat.|
+CLAUSE|A specific condition of a contract or treaty, which sets a rule.|
+LITIGE|A disagreement between two sides, which a court may have to decide.|
+MAGISTRAT|A person who delivers justice (a judge) or acts for society (a prosecutor).|
+PROCUREUR|A magistrate who represents the state and defends society's interest in a trial, asking for a penalty for the accused.|
+BASSON|A woodwind instrument with a double reed and a deep sound, like a big tube folded in two. A bassoon.|
+CLAVECIN|A keyboard instrument, ancestor of the piano, whose strings are plucked and not hit. Much used in the Baroque era. A harpsichord.|
+CONCERTO|A piece of music for a solo instrument and an orchestra, which talk to each other. It often has three movements.|
+CONTREBASSE|The largest and lowest of the bowed string instruments of the orchestra. You play it standing or sitting on a stool. A double bass.|
+CRESCENDO|In music, a gradual rise in loudness. Figuratively: a slow build-up.|
+HAUTBOIS|A woodwind instrument with a double reed and a clear, high sound. It gives the A to the orchestra. An oboe.|
+MANDOLINE|A small plucked string instrument, born in Naples, with a lively, trembling sound. Also: a kitchen tool to slice thinly.|
+OCTAVE|An interval of eight notes between two notes of the same name, for example between one C and the next C. The second sound has twice the frequency.|

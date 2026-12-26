@@ -1,0 +1,213 @@
+RHINOCÉROS|A big mammal of Africa or Asia with thick skin and one or two horns on its nose. Threatened by poaching. A rhinoceros.|
+SCORPION|A small animal with eight legs, big pincers and a tail ending in a poisonous sting. It lives in hot regions. Also: a zodiac sign.|
+TAUREAU|The adult male of the cow, not castrated, raised for breeding or the bullfight. Also: a zodiac sign. A bull.|
+TRUITE|A fish of fresh, fast water, with spotted sides, liked for its fine flesh. A trout.|
+COQUELICOT|A bright red wild flower with paper-thin petals, growing in wheat fields. A symbol of remembrance in the United Kingdom. A poppy.|
+GÉRANIUM|A plant with red, pink or white flowers, very common on balconies and window ledges.|
+MAÏS|A cereal with big yellow cobs, which gives grain for food (popcorn, polenta) and for cattle. It comes from America. Corn.|
+MENTHE|A scented plant with fresh leaves, used in herbal tea, in syrup or in mint tea. Mint.|
+NOYER|A large tree that gives walnuts. Its wood is also used to make furniture. A walnut tree.|
+OLIVIER|A tree of the Mediterranean with silvery leaves, bearing the olives from which oil is made. The olive branch is a symbol of peace. An olive tree.|
+ORTIE|A wild plant whose hairy leaves cause a burning feeling when touched. It can be eaten in soup. A nettle.|
+PAQUERETTE|A small wild flower with white petals and a yellow heart, flowering in lawns in spring. A daisy.|
+PIN|A conifer with needles in twos or threes, which bears pine cones. Pine wood is used in carpentry. A pine.|
+TOURNESOL|A big yellow flower whose head follows the Sun. Its seeds give oil. A sunflower.|
+VIGNE|A climbing shrub that makes grapes. Vines form vineyards, where wine comes from.|
+CÔTE|The seaside, the shore. Also: a bone of the rib cage, or a slope (climbing a hill). A coast, a rib.|
+ÉTANG|A small stretch of calm, shallow water, natural or man-made, where fish and frogs live. A pond.|
+GROTTE|A natural hollow cut in rock, in the mountains or on the coast. A cave.|
+HORIZON|The far-off line where the sky seems to touch the land or sea. Figuratively: prospects for the future.|
+LAVE|Melted rock that flows out of an erupting volcano and hardens as it cools. Lava.|
+MARÉE|The regular rise and fall of the sea level, caused by the pull of the Moon. About two high tides a day. The tide.|
+OASIS|An area of plants and water in the middle of a desert, with palm trees. Figuratively: a place of calm.|
+PLAINE|A wide stretch of flat or low land, often farmed. A plain.|
+SAVANE|A big grassy plain in tropical regions, with a few lone trees, where lions, giraffes and elephants live. A savanna.|
+SOURCE|The place where water comes out of the ground and gives birth to a stream or river. Figuratively: the origin of information. A spring, a source.|
+SAUTERELLE|An insect with long back legs that jumps, whose male makes a rattling sound. Close to the locust. A grasshopper.|
+HIPPOPOTAME|A big African mammal that spends the day in river water. The word means "river horse". A hippopotamus.|
+TAUPE|A small mammal that lives underground and digs tunnels, leaving molehills. It is almost blind. A mole.|
+BREBIS|The female sheep, which gives wool, milk and lambs. Sheep cheese: Roquefort. A ewe.|
+CHEVREUIL|A small deer of our forests, with red or brown fur, whose male has small antlers. Its young is the fawn. A roe deer.|
+SANGLIER|A wild pig with hard bristles and tusks, living in forests. It digs the ground with its snout. Obelix eats it. A wild boar.|
+RENNE|A deer of the Far North, in which both sexes have antlers. In tradition, it pulls Santa Claus's sleigh. A reindeer.|
+OURAGAN|A very violent tropical storm, with winds over 118 km/h, formed over the ocean. A hurricane.|
+CANICULE|A period of very strong heat, lasting several days, day and night. The word comes from Canicula, the "little dog", Latin name of the star Sirius. A heatwave.|
+SATELLITE|A body that goes around a planet. The Moon is the Earth's natural satellite. There are also artificial satellites (weather, GPS).|
+ASTRONAUTE|A person trained to travel in space. Called a cosmonaut in Russia, a "spationaute" in France. An astronaut.|
+SATURNE|The sixth planet of the solar system, surrounded by rings of ice and rock. It is the second largest planet. Roman god of farming. Saturn.|
+JUPITER|The biggest planet of the solar system, a gas giant with a Great Red Spot. King of the Roman gods.|
+VÉNUS|The second planet from the Sun, the hottest (about 460 °C), very bright in the sky. Roman goddess of love. Venus.|
+MAMMOUTH|A prehistoric elephant covered in long hair, with big curved tusks, which died out about 4,000 years ago. A mammoth.|
+MOMIE|A human or animal body kept after death by embalming, as in ancient Egypt. A mummy.|
+CÉSAR|Julius Caesar (100-44 BC), Roman general and politician, who conquered Gaul. He was killed on the Ides of March (15 March). Also: a French film award.|
+JEANNE D'ARC|A young peasant girl from Lorraine (1412-1431) who helped Charles VII drive out the English. Burned at Rouen, made a saint in 1920. Joan of Arc.|
+ALGUE|A water plant with no roots, stems or true leaves, living in the sea or fresh water. Some are eaten (nori). Seaweed.|
+BÉTON|A building material that mixes cement, sand, gravel and water, and hardens as it dries. Concrete.|
+DIAMANT|A clear precious stone made of pure crystallised carbon: the hardest natural material. Also: a tool to cut glass. A diamond.|
+FILTRE|A device that holds back impurities from a liquid, gas or light (coffee filter, photo filter). A filter.|
+THERMOMÈTRE|A tool that measures temperature, in degrees Celsius or Fahrenheit. It may contain mercury or coloured alcohol. A thermometer.|
+VACCIN|A product injected to prepare the body to fight a disease, without making it ill. Invented by Pasteur for rabies. A vaccine.|
+VAPEUR|Water in gas form, which forms when it boils. The steam engine launched the industrial revolution. Steam.|
+CALCUL|An operation on numbers: addition, subtraction, multiplication, division. Also: a stone formed in an organ (kidney stone). A calculation.|
+CUBE|A solid with six identical square faces, like a die. In maths, the cube of a number is that number multiplied three times by itself.|
+DIVISION|An operation that shares a number into equal parts. Also: a split, or a disagreement.|
+ENTIER|A number with no decimal point, positive or negative: 0, 1, 2, −3. Also: whole, with nothing missing. An integer.|
+FRACTION|A way of writing a number as the quotient of two numbers: 1/2, 3/4. Also: a small part.|
+GRAPHIQUE|A visual representation of data by points, curves or bars. Also: about drawing or writing. A graph.|
+MOYENNE|The value you get by adding several numbers and dividing by how many there are. Also: the mark you need "to pass" (10/20). The average.|
+RAYON|A segment from the centre of a circle to one of its points, half the diameter. Also: a beam of light, or a shelf in a shop. A radius, a ray.|
+RECTANGLE|A four-sided shape with four right angles and equal opposite sides. A square is a special case.|
+BOUSSOLE|A tool with a magnetic needle that always points to magnetic north, for finding your way. A compass.|
+CHARBON|A black, burnable rock from fossilised plants, used as energy. Also: charcoal for the barbecue. Coal.|
+ÉOLIENNE|A machine that turns wind force into electricity, with big spinning blades. It gives renewable energy. A wind turbine.|
+GRUE|A large site machine that lifts and moves heavy loads. Also: a big migrating bird with long legs. A crane.|
+MOULIN|A machine that grinds grain into flour, driven by wind or water. Also: a small kitchen tool (pepper mill) or a cabaret (Moulin Rouge). A mill.|
+PÉTROLE|A black mineral oil from underground, which gives petrol, diesel and plastics. It is called "black gold". Oil.|
+RÉSERVOIR|A tank that holds a liquid or gas (fuel tank, water tank). Also: a natural reserve.|
+TRACTEUR|A powerful farm vehicle with big wheels, which pulls tools or trailers in fields. A tractor.|
+VENTILATEUR|A device with spinning blades that stirs the air to cool or air a room. A fan.|
+ALLERGIE|An excessive reaction of the body to a normally harmless substance (pollen, peanut, cat hair), with sneezing and itching. An allergy.|
+ANGINE|Swelling of the tonsils or throat, which causes pain when swallowing and fever. Tonsillitis.|
+COLONNE|A round vertical pillar that holds up or decorates a building. The spine is the bony axis of the back. Also: a line of people, or a column of figures. A column.|
+CRÂNE|The bone of the head that surrounds and protects the brain. Also a symbol of death (skull). A skull.|
+FRACTURE|A break of a bone, caused by a blow or a fall. It is treated with a cast or an operation. A fracture.|
+MIGRAINE|A strong headache, often on one side, with nausea and sensitivity to light. A migraine.|
+ORDONNANCE|A paper signed by the doctor that lists the medicines to take. Also: a legal text issued by the government, or an order, an arrangement. A prescription.|
+URGENCES|The hospital department that takes in serious cases and accidents day and night. The emergency room.|
+BOURSE|A market where shares and financial securities are bought and sold. Also: a small purse, or financial help for students. The stock exchange, a grant.|
+BUDGET|A forecast of the income and spending of a household, company or state over a period. A budget.|
+CHÔMAGE|The situation of people with no job who are looking for work. Also: the benefit paid to the unemployed. Unemployment.|
+DOUANE|The administration that checks what passes at borders and collects taxes. Also: the office where you go through it. Customs.|
+ÉPARGNE|Money you put aside instead of spending it, in a savings book or account. Savings.|
+LOYER|The sum you pay regularly to rent a home or premises. Rent.|
+TARIF|The price set for a service or product. Also: the list of those prices. A rate.|
+TAXE|A tax charged on a product, service or activity: VAT is a tax on consumption.|
+PROCÈS|A debate before a court that sets two sides against each other, to settle a dispute or try an accused person. Also: an accusation (faire le procès de quelqu'un). A trial.|
+TÉMOIN|A person who saw or heard something and can report it. Also: the baton passed in a relay race. A witness.|
+ORCHESTRE|A large group of instrument players who play together under the direction of a conductor. Also: the stalls of a concert hall. An orchestra.|
+ADJECTIF|A word that goes with a noun to describe or specify it: a big house, an interesting book. An adjective.|
+CONSONNE|A letter or sound that is not a vowel: b, c, d, f, g... It is said by blocking the passage of air. A consonant.|
+FÉMININ|The grammatical gender of words like "table" or "fleur", as opposed to masculine. Also: about women. Feminine.|
+GRAMMAIRE|All the rules that explain how words combine to form correct sentences in a language. Grammar.|
+PLURIEL|The form of a word that refers to several beings or things, usually with an "s": cats. Plural.|
+VOYELLE|A letter or sound said without blocking the air: a, e, i, o, u, y. A vowel.|
+FICHIER|A set of information saved under a name on a computer: text, image, music. Also: a box of index cards. A file.|
+RÉSEAU|A set of machines, lines or people linked together: a computer, road or social network. A network.|
+IMPRIMANTE|A machine linked to a computer that prints text or images on paper. A printer.|
+ANCRE|A heavy piece of iron thrown to the bottom of the water to hold a boat. "Lever l'ancre" means to set off. An anchor.|
+CAP|A point of land that sticks out into the sea. Also: the direction followed by a boat, or a vocational diploma (CAP). A cape.|
+ARMURE|A protective metal garment worn by knights in battle. Also: a knitted pattern in relief. Armour.|
+COMMUNE|The smallest administrative division in France, run by a mayor. It covers a village or town. There are about 35,000.|
+CONSEIL|Advice given to guide someone. Also: an assembly that debates (town council). A council.|
+COURONNE|A circle of gold or precious stones worn on the head, a symbol of a king or queen's power. Also: a ring of flowers or bread. A crown.|
+DÉPUTÉ|An elected person who represents citizens in the National Assembly and votes laws. There are 577 in France. A member of parliament.|
+DROIT|All the rules that organise life in society. Also: an adjective (not curved), or a right (the right to vote). Law.|
+ÉLECTION|The choice of representatives by citizens' votes: presidential, municipal, legislative. An election.|
+EMPEREUR|The supreme ruler of an empire, like Napoleon or Charlemagne. An emperor.|
+ÉTAT|A territory organised with a government, laws and a population. Also: the condition of a thing (in good state), or a unit of a federation (the United States). A state.|
+FRONTIÈRE|A line that separates two countries or regions, sometimes marked by a fence or a river. A border.|
+GAULOIS|An inhabitant of Gaul, an ancient Celtic people who lived in France before the Roman conquest. Asterix is a Gaul.|
+GRÈVE|A collective stop of work to get something from the employer. Also: a beach of pebbles or sand. A strike.|
+IMPÔT|Money citizens pay to the state to fund public services: schools, hospitals, roads. A tax.|
+MINISTRE|A member of the government, in charge of a field (health, education). The Prime Minister leads the government. A minister.|
+PALAIS|A grand, rich home of a king, head of state or wealthy person. Also: the roof of the mouth, and the organ of taste. A palace.|
+PRISONNIER|A person who is locked in prison, or deprived of freedom (prisoner of war). A prisoner.|
+TRIBUNAL|A place or institution where legal cases are judged: civil, criminal, commercial. A court.|
+LOUIS|A first name of sixteen kings of France, from Louis I to Louis XVIII. Also: an old gold coin (louis d'or).|
+GAULE|The ancient land of the Gauls, mostly today's France and Belgium. Vercingetorix defended it against Julius Caesar. Gaul.|
+BRUXELLES|The capital of Belgium and seat of the European Union, in the middle of the country. Famous for its Manneken Pis and its waffles. Brussels.|
+GENÈVE|A Swiss city on Lake Geneva, home of the European UN office and the Red Cross. It is also the capital of watchmaking. Geneva.|
+LISBONNE|The capital of Portugal, built on seven hills by the Tagus, famous for its yellow trams. Lisbon.|
+MILAN|A big city in northern Italy, the capital of fashion and football (Inter, AC Milan), with its Gothic cathedral and La Scala. Also: a bird of prey (a kite). Milan.|
+MOSCOU|The capital of Russia, with the Kremlin and Red Square. Moscow.|
+OSLO|The capital of Norway, a port at the end of a fjord, where the Nobel Peace Prize is awarded.|
+PÉKIN|The capital of China, where the Forbidden City, the old palace of the emperors, stands. Beijing.|
+PRAGUE|The capital of Czechia, the city of a hundred spires on the Vltava, with its Charles Bridge and astronomical clock.|
+VENISE|A city in Italy built on a lagoon, with canals instead of streets, gondolas and a carnival. It was long ruled by a doge. Venice.|
+VIENNE|The capital of Austria, a city of music (Mozart, Strauss), waltz and cafés. Also: a town in Isère, and a French river. Vienna.|
+AVIGNON|A town in Vaucluse, seat of the popes in the 14th century, with its palace and Pont Saint-Bénézet, famous for its theatre festival.|
+BREST|A big port in Finistère, in Brittany, a base of the French navy, at the western end of France. Rebuilt after the war.|
+DIJON|A town in Burgundy, famous for its mustard, its wines and its dukes of Burgundy.|
+GRENOBLE|A town at the foot of the Alps, in Isère, surrounded by mountains, a big university and science centre.|
+ROUEN|A town in Normandy on the Seine, called "the city of a hundred spires", where Joan of Arc was burned in 1431. Famous for its cathedral painted by Monet.|
+RHIN|A great river of Europe that starts in Switzerland and crosses Germany, forming the border with France in Alsace, before the North Sea. The Rhine.|
+NIL|A river of Africa, the longest in the world (about 6,650 km), crossing Egypt before the Mediterranean. It allowed the rise of Egyptian civilisation. The Nile.|
+DANEMARK|A country in northern Europe, between the North Sea and the Baltic Sea. Its capital is Copenhagen. It is known for Lego. Denmark.|
+CORÉE|A peninsula in East Asia, split since 1953 into two states: North Korea and South Korea. Korea.|
+THAÏLANDE|A country in Southeast Asia, formerly Siam, known for its Buddhist temples and beaches. Its capital is Bangkok. Thailand.|
+IRAN|A Middle Eastern country, formerly Persia, between the Caspian Sea and the Persian Gulf. Its capital is Tehran.|
+IRAK|A Middle Eastern country, cradle of Mesopotamia between the Tigris and the Euphrates. Its capital is Baghdad. Iraq.|
+SYRIE|A Middle Eastern country on the Mediterranean. Its capital is Damascus, one of the oldest inhabited cities in the world. Syria.|
+LIBAN|A Middle Eastern country on the Mediterranean, whose flag has a cedar. Its capital is Beirut. Lebanon.|
+ISRAËL|A Middle Eastern state created in 1948, on the Mediterranean. Its capital is Jerusalem; Tel Aviv is its biggest economic city. Israel.|
+MEXIQUE|A country in North America, the former land of the Aztecs and Mayas. Its capital is Mexico City. Mexico.|
+ARGENTINE|A South American country of tango and the pampas, with the Andes in the west. Its capital is Buenos Aires. Argentina.|
+TRAGÉDIE|A play on a serious subject, which ends badly for the heroes (Racine, Corneille). Also: a dramatic event. A tragedy.|
+DIALOGUE|An exchange of words between two or more people, in life or in a book or play. A dialogue.|
+CHAPITRE|Each of the main parts of a book, often numbered and titled. Figuratively: a period of life. A chapter.|
+PERSONNAGE|An imaginary being who acts in a story. Also: an important person. A character.|
+HÉROÏNE|The main female character of a story. Also: a dangerous drug (mind the spelling). A heroine.|
+ÉCRIVAIN|A person who writes books, novels, poems, essays. Victor Hugo is a great writer.|
+ÉDITEUR|A person or company that publishes and distributes books, after choosing and making them. A publisher.|
+LIBRAIRE|A shopkeeper who sells books in a bookshop. A bookseller.|
+RIME|The repetition of the same sound at the end of two lines. Figuratively: "sans rime ni raison" means without sense. A rhyme.|
+ESSAI|A work of personal thought on a subject (Montaigne). Also: an attempt, and in rugby points scored. An essay, a try.|
+NOUVELLE|A short prose story, shorter than a novel. Also: recent information. A short story, news.|
+PLUME|A bird's feather. In the past, people wrote with a goose quill dipped in ink. Also: a writer's style. A feather, a pen.|
+DUMAS|Alexandre Dumas (1802-1870), French novelist, author of The Three Musketeers and The Count of Monte Cristo.|
+VERNE|Jules Verne (1828-1905), French writer, a pioneer of science fiction: Twenty Thousand Leagues Under the Sea, Around the World in 80 Days.|
+IDÉFIX|Obelix's little white dog in the Asterix comics. He cries when a tree is cut down. Dogmatix.|
+LUCKY LUKE|A comic cowboy who "shoots faster than his shadow", created by Morris, a hero of the Wild West.|
+SCÉNARIO|A text that describes the story of a film, its dialogue and scenes. Also: a series of possible events. A script, a scenario.|
+VEDETTE|An artist or personality very well known to the public, a star. Also: a small fast boat.|
+DESSIN ANIMÉ|A film made of successive drawings that give the illusion of movement. Snow White and Toy Story are some. A cartoon.|
+SCULPTURE|The art of cutting, shaping or putting together materials to make 3D works. Also: the work itself. Sculpture.|
+MARBRE|A hard limestone rock that can be polished, used for statues, floors and monuments. Carrara marble is famous. Marble.|
+PALETTE|A board on which the painter mixes his colours. Also: all the colours used, or a handling pallet. A palette.|
+PORTRAIT|A representation of a person, in painting, photo or words. The Mona Lisa is a famous one.|
+PAYSAGE|A stretch of countryside or nature that you see from one place. Also: a picture of it. A landscape.|
+MONET|Claude Monet (1840-1926), French impressionist painter, author of Impression, Sunrise, the Water Lilies and the Rouen cathedral series.|
+PICASSO|Pablo Picasso (1881-1973), a Spanish painter based in France, co-founder of cubism. Author of Guernica and Les Demoiselles d'Avignon.|
+EXPOSITION|A showing of works of art or objects to the public. Also: the way a house faces the sun. An exhibition.|
+GALERIE|A place where works of art are shown and sold. Also: a long corridor, an underground passage. A gallery.|
+FIDÉLITÉ|The quality of someone who stays loyal to a person or to their commitments. Also: accuracy (the fidelity of a copy). Loyalty.|
+IDÉAL|A model of perfection you wish to reach. Also: perfect, very suitable. Ideal.|
+ILLUSION|A misleading view of reality, like a mirage, an optical illusion. Also: a hope with no basis.|
+MORALE|The set of rules of conduct that tell good from bad. Also: the lesson of a story (the moral of the fable). Morals.|
+PHILOSOPHE|A person who thinks about big questions: existence, good, truth. Socrates, Descartes, Sartre are some. The word means "friend of wisdom". A philosopher.|
+PRUDENCE|The attitude of someone who avoids risks and thinks before acting. Caution.|
+SOLITUDE|The state of being alone, by choice or not. Also: a quiet, isolated place. Solitude.|
+TIMIDITÉ|A lack of confidence that makes you hesitate to speak or act in front of others. Shyness.|
+TRANQUILLE|Calm, peaceful, not agitated. Also: without worry, without danger. Quiet.|
+VALEUR|What makes a thing useful, precious or admired. Also: the price of an object, or a moral quality (values). Value.|
+ARC-EN-CIEL|A bright arc with seven colours (red, orange, yellow, green, blue, indigo, violet), which appears when the sun shines during rain. A rainbow.|
+CHOU-FLEUR|A vegetable with a big white head made of small florets, from the cabbage family. Cooked as a gratin, purée or steamed. Cauliflower.|
+BEAU-FRÈRE|The husband of your sister, or the brother of your spouse. Also said of the husband of your spouse's sister. A brother-in-law.|
+TIRE-BOUCHON|A tool with a spiral screw used to remove the cork from a bottle. Also: a curl of hair. A corkscrew.|
+GRATTE-CIEL|A very tall building with many floors, which seems to "scrape the sky". The first ones appeared in Chicago and New York. A skyscraper.|
+MI-TEMPS|The break between the two halves of a match. Also: part-time work (à mi-temps). Half-time.|
+PLEIN AIR|Outdoors, in the open air. "Activités de plein air" are done outside.|
+CASSE-TÊTE|A very hard problem to solve; a puzzle or logic game. Literally, a weapon.|
+PARE-BRISE|The big front glass of a vehicle, which protects the driver from wind and insects. A windscreen.|
+PARE-CHOCS|A part at the front and back of a car, meant to absorb impacts. A bumper.|
+PARASOL|A big umbrella that protects from the sun, planted in the sand or the garden.|
+LAVE-LINGE|A machine that washes clothes, with a rotating drum. Also called "machine à laver". A washing machine.|
+PIQUE-NIQUE|A meal eaten outdoors, on the grass or at the beach, with food you bring. A picnic.|
+PETIT POIS|A small round green seed that grows in pods, eaten cooked as a vegetable. A pea.|
+SOUS-MARIN|A ship able to travel under water. Also: what is under the sea. A submarine.|
+ARRÊT DE BUS|The place where the bus stops to pick up and drop off passengers, marked with a sign. A bus stop.|
+CERF-VOLANT|A toy made of cloth stretched on a frame, held by a string and flown by the wind. Also: a big insect with long jaws. A kite, a stag beetle.|
+ÉTOILE DE MER|A sea animal shaped like a five-armed star, which lives on the seabed and moves slowly. A starfish.|
+MONT-BLANC|The highest peak in the Alps and western Europe (4,805 m), between France and Italy. The roof of western Europe.|
+SENS UNIQUE|A street where you can only drive in one direction. Figuratively: a one-way relationship. One-way.|
+TABLE DE NUIT|A small piece of furniture next to the bed, where you put your lamp or alarm clock. A bedside table.|
+VER DE TERRE|A legless animal with a long, soft body, living in the soil and airing it by digging tunnels. A synonym: lombric. An earthworm.|
+VOIE LACTÉE|The galaxy that holds the Sun and the Earth, visible as a white band in the night sky. Its name means "milky way". The Milky Way.|
+FAÇADE|The front or main face of a building. Figuratively: a misleading appearance. A façade.|
+GÉNIE|In tales, a supernatural spirit that grants wishes, like Aladdin's lamp genie. Also: great creative intelligence, or a technical field (génie civil). A genie, genius.|
+ALOUETTE|A small brown bird of the fields, which sings while rising straight up. Sung in the rhyme "Alouette, gentille alouette". A lark.|
+COUCOU|A bird whose call gave it its name, which lays its eggs in other birds' nests. Also: a clock, or a casual greeting. A cuckoo.|
+CYGNE|A large white bird with a graceful long neck, swimming on lakes and ponds. In Andersen's tale, an ugly duckling becomes a swan.|
+MERLE|A bird with black feathers and an orange-yellow beak in the male, which sings and whistles lovely tunes. A blackbird.|
+BAR|A sea fish with fine flesh, also called "loup". Also: a place where you drink, a counter. A unit of pressure. A sea bass, a bar.|
+CARPE|A freshwater fish living in ponds or rivers, with golden scales. "Muet comme une carpe" means very silent. A carp.|

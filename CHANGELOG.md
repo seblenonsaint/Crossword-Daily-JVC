@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.0 — « 💡 Comprendre le mot » (mise en service le 26/12/2026 à minuit, heure de Paris)
+- **Nouveau bouton « 💡 Comprendre »** à côté de chaque mot trouvé : ouvre une fiche avec une explication simple (vulgarisation), un exemple, la taille et la force du mot, et des liens vers Wiktionnaire, CNRTL et Wikipédia.
+- **2 901 explications rédigées** : tout le dictionnaire (forces 1 à 6). Un mot sans explication afficherait l'indice et les liens dictionnaires.
+- **Activation programmée** : `LEARN_FROM = '2026-12-26'` (date du jour à Paris). Avant, le script se comporte comme la 1.1.0.
+- **Version anglaise B1** : bouton discret **🌐 EN** dans la fiche (à côté de la croix) ; bascule explication, exemple et libellés en anglais simple (niveau B1), choix mémorisé (`cdj:learn-lang`), `lang` mis à jour pour l'accessibilité. 2 901 textes dans `words/explic-en/`. L'indice de la grille n'est pas traduit (masqué en mode anglais). Script ≈ 850 Ko.
+- Navigation « Mot précédent / suivant » entre les mots trouvés ; Échap ferme la fiche seule ; le focus revient au bouton ; fiche en bas d'écran sur mobile.
+- **Aucune requête réseau du script** ; liens externes en `target="_blank" rel="noopener noreferrer"`, ouverts seulement sur clic.
+- **Grilles inchangées** (400 jours comparés à la 1.1.0).
+- Outils : `tools/check-explic.js`, `tools/embed-explic.js` ; sources dans `words/explic/`. Tests : `tests/learn.test.js` (45).
+- Fiche détaillée : `FICHE_VERSION_1.2.0.md`. L'ancienne version 1.1.0 est conservée dans `old/`.
+
 ## 1.1.0 — 2 063 nouveaux mots, rotation sans répétition rapprochée, mots composés
 - **Dictionnaire : 838 → 2 901 mots** (2 063 nouveaux, tous uniques, force 1 à 6, orthographe et indice vérifiés par `tests/v2.test.js`). Littérature, arts, histoire, sciences, médecine, droit, musique, géographie, vocabulaire soutenu, métiers, nature, expressions. 137 sont des **mots composés** (`ARC-EN-CIEL`, `SOUS-COTÉ`, `AUJOURD'HUI`, `LIEU-DIT`…).
 - **Nouvelle rotation (génération `d2` / algorithme `g2`) à partir du 16/11/2026.** Les mots sont rangés en 9 strates (longueur × palier). Chaque strate a son paquet mélangé de façon déterministe, découpé en tranches par blocs de 3 jours : un mot n'est « en jeu » qu'une fois par cycle, et un mot de la fin d'un paquet ne peut pas revenir dans la première partie du suivant. Dans un bloc, les jours sont rejoués dans l'ordre et les mots déjà posés sont retirés. Un mot resté en queue de tranche passe en tête au cycle suivant. Si les contraintes sont impossibles, trois paliers de secours (tranche du bloc → tranche la plus lointaine dans le temps → dictionnaire entier sans la tranche de la veille). Tout dépend **uniquement de la date** : jamais du joueur.

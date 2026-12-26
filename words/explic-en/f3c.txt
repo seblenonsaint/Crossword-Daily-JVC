@@ -1,0 +1,200 @@
+CAPTEUR|A device that measures a quantity (temperature, light, movement) and turns it into an electric signal. Your phone has several. A sensor.|
+CHLORE|A greenish, very reactive gas, symbol Cl. It disinfects pool water and is part of table salt (sodium chloride). Chlorine.|
+CIMENT|A grey powder that, mixed with water, sand and gravel, hardens into concrete. Cement.|
+CIRCUIT|A closed path that electric current follows. Also: the route of a car race, or a tourist trip.|
+CRISTAL|A solid whose atoms are arranged in an orderly way, like salt or sugar. Also: very clear, shiny glass. A crystal.|
+CYCLE|A series of stages that repeats: the seasons, the water cycle. Also: a bicycle, or a washing programme.|
+ÉLÉMENT|A simple substance that cannot be broken down chemically, like gold or oxygen. Mendeleev's periodic table sorts them.|
+ENGRENAGE|A set of toothed wheels that drive each other to pass on a movement. Figuratively: a chain of events hard to stop. Gears.|
+ÉQUATION|A mathematical equality with an unknown that you try to find.|In 2x = 10, the unknown x is 5.
+FIBRE|A thin thread: a textile fibre (cotton), glass fibre, or the dietary fibre in vegetables. Also: a talent, like "having an artistic streak".|
+FORMULE|A way of writing that sums up a maths rule or the make-up of a molecule (H2O). Also: a set phrase, or a type of subscription.|
+FUSIBLE|A thin wire that melts if there is too much current, to cut the power and protect the circuit. A fuse.|
+HÉLIUM|A gas lighter than air that does not burn, symbol He. It makes balloons float and makes your voice high. Helium.|
+HUMIDITÉ|The amount of water vapour in the air or in a material. Also: damp on the walls of a house. Humidity.|
+ISOLANT|A material that does not let electric current, heat or sound pass easily, like plastic or glass wool. An insulator.|
+LASER|A beam of very concentrated light, of a single colour, used in surgery, in reading discs or in cutting. An English acronym.|
+LEVIER|A stiff bar that turns around a point, to lift a load with less effort. Figuratively: a means of action. A lever.|
+MASSE|The amount of matter in a body, measured in kilograms. Not the same as weight, which depends on gravity. Also: a crowd, or a big hammer.|
+MATIÈRE|What bodies are made of: solid, liquid or gas. Also: a school subject, or a substance (fat content).|
+MÉCANIQUE|The science of movements and forces. Also: all the parts of a machine. Mechanics.|
+NEURONE|A nerve cell that sends electric signals. The human brain has about 86 billion. A neuron.|
+NOYAU|The centre of a cell that holds the DNA, or the centre of an atom. Also: the hard seed of a fruit like a cherry. A nucleus, or a stone.|
+NUCLÉAIRE|About the nucleus of the atom. Nuclear energy comes from the splitting of uranium nuclei. Also: the nuclear family (parents and children).|
+ONDE|The spread of a disturbance without moving matter: a wave, sound, light, a radio signal.|
+OPTIQUE|The science of light and sight. Also: the lenses of a device, or a point of view. Optics.|
+ORBITE|The path of one body around another: the Moon is in orbit around the Earth. Also: the bony socket of the eye.|
+ORGANISME|A living thing, or all its organs. Also: an institution or an association. An organism.|
+OZONE|A gas with the formula O3. The ozone layer in the atmosphere filters the Sun's ultraviolet rays.|
+PENDULE|A weight hung on a thread that swings regularly. Also: a pendulum clock. A pendulum.|
+PISTON|A part that slides in a cylinder under pressure, like in an engine. Also: a "boost" from someone (avoir du piston).|
+PRESSION|The force on a surface (in pascals). Atmospheric pressure is that of the air. Also: constraint, stress. Pressure.|
+RADAR|A device that detects the position of objects by sending radio waves that come back as an echo. Also: a speed camera.|
+RÉACTION|A chemical change of substances, or a response to an event. Also: jet propulsion of a plane.|
+RESSORT|An elastic coiled part that returns to its shape after being squeezed or stretched. Figuratively: inner energy. A spring.|
+ROTATION|The movement of a body turning around an axis. The Earth turns once around itself in 24 hours.|
+SPHÈRE|A perfectly round solid whose points are all the same distance from the centre: a ball, a planet. A sphere.|
+TENSION|The difference in electric potential between two points, measured in volts. Also: a force that stretches, or a conflict.|
+URANIUM|A heavy, radioactive metal used as fuel in nuclear power plants. The name comes from the planet Uranus.|
+VITAMINE|A substance found in small amounts in food and needed for health. Vitamin C is found in citrus fruit. A vitamin.|
+VOLT|The unit of electric voltage, symbol V. The mains in France is 230 volts. Named in honour of Volta.|
+VOLUME|The space taken up by a body, in litres or cubic metres. Also: loudness, or one book of a series.|
+WATT|The unit of power, symbol W. A 60-watt bulb uses 60 joules of energy per second. Named in honour of James Watt.|
+DÉCIMAL|Written with a point or about powers of 10. The decimal system counts in tens.|
+DIAGONALE|A line that joins two corners of a polygon that are not next to each other. Also: a slanting line. A diagonal.|
+DIAMÈTRE|A segment that goes through the centre of a circle and joins two of its points: the longest chord, equal to two radii. A diameter.|
+ÉQUERRE|A tool shaped like a right angle, to draw or check angles of 90°. A set square.|
+LOSANGE|A four-sided shape with four equal sides, like a tilted square. A rhombus or diamond.|
+MULTIPLE|The result of multiplying a number by a whole number: 12 is a multiple of 3. Also: made of several parts.|
+PÉRIMÈTRE|The length of the outline of a flat shape. For a rectangle: twice the length plus twice the width. Perimeter.|
+PREMIER|Said of a whole number divisible only by 1 and itself: 2, 3, 5, 7, 11, 13... Also: coming first. A prime.|
+RAPPORT|The quotient of two quantities. Also: a link between two things, or a written account, or sex. A ratio, or a report.|
+SÉRIE|A run of things of the same kind following each other. Also: a TV series, or a set of questions.|
+SYMÉTRIE|An exact match between the two sides of a shape around an axis, as in a mirror. Symmetry.|
+VARIABLE|A quantity that can take different values, in an equation or a program. Also: changing, like variable weather.|
+CARBURANT|A fuel that feeds an engine: petrol, diesel, ethanol, hydrogen.|
+CATAPULTE|An ancient war machine that threw heavy objects. Also: a device that launches a plane from an aircraft carrier. A catapult.|
+CENTRALE|A plant that produces electricity: nuclear, thermal, hydro or solar. A power station.|
+COMPTEUR|A device that measures and shows use or speed: electricity meter, water meter, mileometer.|
+ÉTINCELLE|A small glowing particle or a short, bright electric discharge. Figuratively: what starts an explosion. A spark.|
+FORGE|A workshop where metal is heated to be hammered and shaped, with a fire and an anvil. The blacksmith works there.|
+GOUDRON|A black, sticky substance from oil or coal, used to cover roads. Also: tar from tobacco.|
+HÉLICE|A set of blades that turn around an axis to push a boat or a plane. Also: a spiral shape, like DNA. A propeller.|
+NAVETTE|A vehicle that makes regular trips between two places. Also: a reusable spacecraft, or a weaver's tool. A shuttle.|
+PLATEFORME|A flat, raised surface. Also: a website that groups services, or a political programme. A platform.|
+POULIE|A grooved wheel over which a rope passes, to lift a load with less effort. A pulley.|
+ABDOMEN|The part of the body between the chest and the pelvis, containing the stomach and intestines. Also: the back part of an insect.|
+ARTÈRE|A vessel that carries blood from the heart to the organs. Also: a main traffic road in a city. An artery.|
+ASTHME|A long-term illness of the airways that causes attacks of breathing trouble, with wheezing. It is treated with an inhaler. Asthma.|
+CHIRURGIE|Care that involves operating on the body with instruments: removing, repairing or replacing an organ. Surgery.|
+CHOLESTÉROL|A fat found in the blood, useful in small amounts. Too much can block the arteries. Cholesterol.|
+DIABÈTE|An illness where blood sugar is too high, because the body does not make or use insulin well. Diabetes.|
+DIAGNOSTIC|A doctor's identification of an illness from symptoms and tests. Also: an analysis of a situation. A diagnosis.|
+DIGESTION|The breaking down of food in the digestive tube into substances the body can absorb.|
+DOSAGE|Working out the exact amount of a medicine or an ingredient to use. Dosage.|
+ÉPIDÉMIE|A contagious illness that spreads fast in a region. If it hits the whole world, it is a pandemic. An epidemic.|
+GLANDE|An organ that makes and releases a substance: the thyroid, sweat glands, salivary glands. A gland.|
+INTESTIN|A long coiled tube in the belly, between the stomach and the anus, where digestion ends. It splits into the small and large intestine.|
+MÂCHOIRE|Each of the two mouth bones that hold the teeth, one top, one bottom, allowing you to chew. A jaw.|
+SYMPTÔME|A visible or felt sign that shows an illness: fever, cough, pain, tiredness. A symptom.|
+TIBIA|The main bone of the lower leg, between the knee and the ankle, at the front, the one you bump. The shinbone.|
+ABONNEMENT|A contract that gives access to a service for a period (magazine, phone, gym) for regular payment. A subscription.|
+BILAN|An accounting document that sums up a company's position (what it owns and owes). Also: the result of a period or event. A balance sheet.|
+CAPITAL|A sum of money invested or lent, which earns interest. Also: very important, or the main city (capitale).|
+DÉFICIT|When spending exceeds income. Also: a lack, for example an attention deficit.|
+INFLATION|A general, lasting rise in prices that lowers the value of money.|
+OBLIGATION|A duty imposed by law or morals. In finance: a loan certificate issued by a company or a state. A bond.|
+AUDIENCE|A court session where cases are argued. Also: the number of people watching a show, or a meeting granted by a leader.|
+DÉLIT|An offence of medium seriousness, judged by the criminal court. Less serious than a crime, more serious than a minor offence.|
+JURÉ|A citizen chosen by lot to take part in judging crimes in the assize court, with the judges. A juror.|
+NOTAIRE|A public officer who writes and certifies important documents: sale of a house, will, marriage contract. A notary.|
+SENTENCE|A decision made by a judge, or a short thought that expresses a moral truth (a maxim).|
+TESTAMENT|A document where a person says who gets their estate after death. In the Bible: the Old and New Testament. A will.|
+VERDICT|The answer of the jury or judge on the guilt of the accused. Figuratively: a final judgement.|
+ALTO|A low woman's voice, or a string instrument a little bigger than the violin. Also: a high-voiced singer.|
+CLARINETTE|A woodwind instrument with a single reed, with a warm, round sound, used in jazz and classical music. A clarinet.|
+CYMBALES|Two metal discs hit against each other or with a stick. They punctuate the orchestra with a loud crash. Cymbals.|
+ÉTUDE|A piece of music made to practise a technical difficulty. Also: learning work, or an in-depth analysis. A study.|
+FANFARE|A brass and percussion band that plays in parades. Also: a loud noise.|
+HARMONICA|A small instrument with metal reeds that you hold to your mouth and blow or draw air through. Typical of blues and country.|
+HARPE|A large instrument with vertical strings plucked by the fingers. In pictures, angels play it. A harp.|
+ORGUE|A large keyboard instrument with pipes, played by wind. Found in churches. An organ.|
+PARTITION|Written music that shows the notes to play. Also: the splitting of a territory into parts. A score.|
+SAXOPHONE|A brass wind instrument with a reed, invented by Adolphe Sax, much used in jazz.|
+SOPRANO|The highest woman's voice, or the singer who has it. Also: a young boy with an unbroken voice.|
+SYMPHONIE|A large work for orchestra, split into several movements. Beethoven's and Mozart's are famous. A symphony.|
+TROMBONE|A brass instrument with a slide that you pull out to change notes. Also: a small office paper clip.|
+VALSE|A whirling dance in three beats, born in Germany and Vienna. Also, figuratively: a quick turnover (la valse des étiquettes). A waltz.|
+VIOLONCELLE|A large bowed string instrument of the violin family, held between the knees. A cello.|
+ADVERBE|A word that never changes and gives details about a verb, an adjective or another adverb: quickly, very, yesterday. An adverb.|
+CONJUGAISON|All the forms of a verb according to tense, mood and person: I sing, we will sing. Conjugation.|
+ORTHOGRAPHE|The correct way to write words, with the right accents and letters. Spelling.|
+PONCTUATION|All the signs that organise a text: full stop, comma, semicolon, exclamation marks. Punctuation.|
+PRONOM|A word that replaces a noun or a noun group: he, she, this one, his. A pronoun.|
+SYLLABE|A group of sounds said in one breath. The word "chocolat" has three syllables (cho-co-lat). A syllable.|
+COURRIEL|The French word for "e-mail": an electronic message sent over the internet.|
+CURSEUR|A small arrow or line that shows the position on a screen. Also: a moving part that slides along a ruler. A cursor.|
+NAVIGATEUR|Software that lets you browse web pages: Firefox, Chrome, Edge. Also: a person who steers a boat or a plane. A browser.|
+TÉLÉCHARGER|To copy a file from a server onto your device. To download.|
+BABORD|The left side of a ship when you look forward (the right side is starboard). Its colour on charts is red. Port.|
+ÉQUIPAGE|All the people who run a ship, a plane or a spacecraft. A crew.|
+ESCALE|A stop of a ship or plane at a port or airport during a trip. A stopover.|
+HUBLOT|A small, round, thick window of a ship or a plane. Also: the glass door of a washing machine. A porthole.|
+NAUFRAGE|The loss of a ship that sinks or runs aground. Figuratively: a total failure. The Titanic was wrecked in 1912.|
+PROUE|The front part of a boat, which cuts through the waves. The back is the stern. The bow.|
+HEXAGONE|A flat shape with six sides. By extension, a nickname for mainland France, whose shape resembles it. A hexagon.|
+ALLIANCE|An agreement between states or people to help each other. Also: a wedding ring.|
+AMBASSADE|The official representation of a country in another country, and the building that houses it. Also: a mission given to an ambassador. An embassy.|
+ANTIQUITÉ|The historical period of the civilisations of Greece and Rome, until the fall of the Western Roman Empire in 476. Also: an old object. Antiquity.|
+ASSEMBLÉE|A meeting of people to debate. The Assemblée nationale is the chamber of deputies.|
+CHARTE|A basic text that sets rights or rules, like the rules of a forum. In the Middle Ages, a written deed that grants rights. A charter.|
+CITOYEN|A person who has rights and duties in their country (voting, paying taxes). Originally, a city dweller. A citizen.|
+COLONIE|A territory occupied and ruled by a foreign country, the mother country. Also: a group of animals living together, or a holiday camp. A colony.|
+CONQUÊTE|The taking of a territory by arms, or gaining something with effort (the conquest of space).|
+DICTATURE|A political system where one man or group holds all power, with no control or free election. A dictatorship.|
+ESCLAVAGE|A system where human beings are owned as property and forced to work. Abolished in France in 1848. Slavery.|
+EXIL|Being forced to leave your homeland, or living far from it. Victor Hugo lived nineteen years in exile.|
+GALÈRE|A warship with oars and sails, rowed by slaves or convicts. Figuratively: a hard situation. A galley.|
+GUILLOTINE|A machine for cutting off heads, adopted in France in 1792 as a more humane way of execution. Used until 1977, abolished in 1981.|
+HÉRITIER|A person who receives an inheritance or takes over from someone. Figuratively: a continuer. An heir.|
+MANDAT|The time during which an elected person holds office (five years for the president). Also: a payment document, or power given to someone. A term of office.|
+MÉDIÉVAL|About the Middle Ages, the period between 476 and about 1492. It brings to mind castles and knights. Medieval.|
+MIGRATION|The movement of a population or animals from one place to another. Swallows migrate every autumn.|
+NOBLESSE|A social class privileged by birth, with titles: duke, count, baron. Also: greatness of soul. Nobility.|
+PARLEMENT|An assembly that votes laws. In France it has the National Assembly and the Senate. Parliament.|
+PRÉFET|The state's representative in a département or a region. In ancient Rome, a high official. A prefect.|
+RÉBELLE|A person who rises against authority, or who refuses to obey. Also: hard to control. A rebel.|
+RÉFORME|A deep change in an institution to improve it. With a capital letter: the 16th-century religious movement that gave Protestantism. A reform.|
+RÉGIME|The form of government of a country (monarchy, republic). Also: a diet to lose weight, or a bunch of bananas.|
+RÉSISTANT|A person who fought the German occupier in France during the Second World War, from 1940 to 1944. Also: resisting. A resistance fighter.|
+SÉNAT|The upper house of parliament. In France, 348 senators chosen by indirect vote. In Rome, the assembly of heads of families. The Senate.|
+SÉNATEUR|A member of the Senate. He is elected for six years. A senator.|
+SEIGNEUR|In the Middle Ages, the master of a fief with land and castles, served by vassals and peasants. Also: God, in religion. A lord.|
+SIÈGE|The surrounding of a town or fortress by an army to take it. Also: a piece of furniture to sit on, or the main place of a company. A siege, a seat.|
+SOUVERAIN|The supreme head of a state (king, queen, emperor). Also: very effective, or an old British gold coin. A sovereign.|
+TERREUR|A period of the French Revolution (1793-1794) when the government had thousands of suspects executed. Also: great fear. Terror.|
+TRAITÉ|A written agreement between states, like the Treaty of Versailles in 1919. Also: a scholarly work on a subject.|
+VERSAILLES|The castle of the Sun King, Louis XIV, at the gates of Paris, a symbol of the monarchy. The Hall of Mirrors and the gardens are famous.|
+BASTILLE|A fortress-prison in Paris, taken by the people on 14 July 1789, the event that symbolises the Revolution and Bastille Day.|
+JEANNE|Joan of Arc (1412-1431), a young peasant girl from Lorraine who helped Charles VII drive out the English in the Hundred Years' War. Burned at Rouen, she is a saint.|
+SPARTE|A city of ancient Greece, famous for its harsh education and its warriors. "Spartan" means austere. Sparta.|
+TROIE|An ancient city in Asia Minor, besieged for ten years by the Greeks, who took it with the trick of the wooden horse (the Iliad legend). Troy.|
+WATERLOO|A village in Belgium where Napoleon was finally beaten on 18 June 1815. "A Waterloo" means a crushing defeat.|
+ALEXANDRE|Alexander the Great (356-323 BC), king of Macedonia. He conquered a huge empire as far as India before he was 33.|
+ATHÈNES|The capital of Greece, an ancient city where democracy was born, with the Acropolis and the Parthenon. The city of Pericles. Athens.|
+ALGER|The capital of Algeria, a big Mediterranean port. Its old quarter, the Casbah, overlooks the bay. Algiers.|
+BAGDAD|The capital of Iraq, on the Tigris, founded in the 8th century and famous in the time of the Arabian Nights. Baghdad.|
+BANGKOK|The capital of Thailand, a busy big city, known for its Buddhist temples and floating markets.|
+BERNE|The federal capital of Switzerland, a medieval town on the Aare, with a bear pit. Bern.|
+BUDAPEST|The capital of Hungary, formed by Buda and Pest, on each side of the Danube.|
+CASABLANCA|The biggest city in Morocco, an Atlantic port, with a huge mosque, Hassan II's. Also the title of a famous film.|
+DAKAR|The capital of Senegal, a port on the Atlantic, at the tip of West Africa. Former finish of the Paris-Dakar rally.|
+DUBLIN|The capital of Ireland, on the Irish Sea, home of Guinness and James Joyce.|
+FLORENCE|A city in Tuscany, Italy, the cradle of the Renaissance, ruled by the Medici. It has the Duomo and the Uffizi.|
+HAVANE|The capital of Cuba, with its old American cars and its colonial district. Havana.|
+ISTANBUL|The biggest city in Turkey, across Europe and Asia, on the Bosphorus. Formerly Byzantium and then Constantinople.|
+JÉRUSALEM|A holy city of Judaism, Christianity and Islam, in the Middle East. Jerusalem.|
+KIEV|The capital of Ukraine, on the Dnieper, a thousand-year-old city with golden-domed churches. Kyiv.|
+LIMA|The capital of Peru, on the Pacific coast.|
+LIVERPOOL|A port in England, the birthplace of the Beatles, also famous for its football club.|
+LUXEMBOURG|A small country in western Europe (a grand duchy) between France, Belgium and Germany, and its capital. Also: a palace and garden in Paris.|
+MONTRÉAL|The biggest French-speaking city in America, in Quebec, on an island in the Saint Lawrence. Montreal.|
+MUNICH|The capital of Bavaria, in Germany, known for its beer festival, Oktoberfest, and its football club.|
+NAPLES|A big city in southern Italy, at the foot of Vesuvius, the birthplace of pizza.|
+OTTAWA|The capital of Canada, on the Ottawa River, on the border of Quebec and Ontario.|
+RABAT|The capital of Morocco, on the Atlantic. Not to be mistaken for Casablanca or Marrakech.|
+SÉOUL|The capital of South Korea, a huge modern city, a centre of K-pop and video games. Seoul.|
+STOCKHOLM|The capital of Sweden, built on fourteen islands, where the Nobel Prize is awarded each year (except the Peace Prize).|
+SYDNEY|The biggest city in Australia, famous for its opera house with white sails and its arch bridge.|
+TUNIS|The capital of Tunisia, near the ruins of Carthage.|
+VARSOVIE|The capital of Poland, on the Vistula, rebuilt after the Second World War. Warsaw.|
+ZURICH|The biggest city in Switzerland, a financial centre, on a lake.|
+AMIENS|A town in the Somme, in Picardy, known for its Gothic cathedral, the largest in France, and its macarons.|
+ANGERS|A town in Maine-et-Loire, in Anjou, with its fortress with striped walls and its famous Apocalypse tapestry.|
+ANNECY|A town in Haute-Savoie, on a very clear alpine lake, nicknamed "the Venice of the Alps".|
+BIARRITZ|A seaside resort in the Basque Country, on the Atlantic, known for surfing and its beaches.|
+CAEN|A town in Normandy where William the Conqueror lived and had an abbey built. It has the Peace Memorial.|
+DUNKERQUE|A port in the North, on the North Sea. In 1940, over 330,000 Allied soldiers were evacuated from there to England. Dunkirk.|
+LIMOGES|A town in Limousin, famous all over the world for its porcelain.|
+METZ|A town in Lorraine, the main town of Moselle, with a big cathedral with huge stained-glass windows and a Centre Pompidou.|
+MONTPELLIER|A big city in the Hérault, in Languedoc, lively and full of students, by the Mediterranean.|

@@ -1,0 +1,213 @@
+RHINOCÉROS|Gros mammifère d'Afrique ou d'Asie à peau épaisse, qui porte une ou deux cornes sur le nez. Menacé par le braconnage.|
+SCORPION|Petit animal à huit pattes, à grosses pinces et à queue terminée par un dard venimeux. Il vit dans les régions chaudes. Aussi : signe du zodiaque.|
+TAUREAU|Mâle de la vache, adulte et non castré, élevé pour la reproduction ou la corrida. Aussi : signe du zodiaque.|
+TRUITE|Poisson d'eau douce vive et fraîche, aux flancs tachetés, apprécié pour sa chair fine.|
+COQUELICOT|Fleur sauvage rouge vif, aux pétales fins comme du papier, qui pousse dans les champs de blé. Symbole du souvenir au Royaume-Uni.|
+GÉRANIUM|Plante à fleurs rouges, roses ou blanches, très courante sur les balcons et les rebords de fenêtre.|
+MAÏS|Céréale à gros épis jaunes, qui donne des grains pour l'alimentation (pop-corn, polenta) et pour le bétail. Originaire d'Amérique.|
+MENTHE|Plante aromatique à feuilles fraîches et parfumées, utilisée en infusion, en sirop ou dans le thé à la menthe.|
+NOYER|Grand arbre qui donne les noix. Son bois sert aussi à fabriquer des meubles.|
+OLIVIER|Arbre du bassin méditerranéen au feuillage argenté, qui porte les olives dont on tire l'huile. Le rameau d'olivier symbolise la paix.|
+ORTIE|Plante sauvage dont les feuilles couvertes de poils provoquent une sensation de brûlure au toucher. Elle se mange en soupe.|
+PAQUERETTE|Petite fleur sauvage à pétales blancs et au cœur jaune, qui fleurit dans les pelouses au printemps.|
+PIN|Conifère à aiguilles groupées par deux ou trois, qui porte des pommes de pin. Le bois du pin sert à la menuiserie.|
+TOURNESOL|Grande fleur jaune dont la corolle suit le Soleil. Ses graines donnent de l'huile.|
+VIGNE|Arbrisseau grimpant qui produit le raisin. Les vignes forment les vignobles, d'où vient le vin.|
+CÔTE|Bord de mer, rivage. Aussi : os de la cage thoracique, ou pente (monter une côte).|
+ÉTANG|Petite étendue d'eau calme et peu profonde, naturelle ou artificielle, où vivent poissons et grenouilles.|
+GROTTE|Cavité naturelle creusée dans la roche, en montagne ou sur la côte.|
+HORIZON|Ligne lointaine où le ciel semble toucher la terre ou la mer. Au figuré : perspectives d'avenir.|
+LAVE|Roche en fusion qui sort d'un volcan en éruption et se solidifie en refroidissant.|
+MARÉE|Montée et descente régulières du niveau de la mer, causées par l'attraction de la Lune. Deux marées hautes par jour environ.|
+OASIS|Zone de végétation et d'eau au milieu d'un désert, avec des palmiers. Au figuré : lieu de calme.|
+PLAINE|Vaste étendue de terrain plat ou peu élevé, souvent cultivée.|
+SAVANE|Grande plaine herbeuse des régions tropicales, avec quelques arbres isolés, où vivent lions, girafes et éléphants.|
+SOURCE|Endroit où l'eau sort de terre et donne naissance à un ruisseau ou une rivière. Au figuré : origine d'une information.|
+SAUTERELLE|Insecte à longues pattes arrière qui bondit et dont le mâle fait un bruit de crécelle. Aussi proche du criquet.|
+HIPPOPOTAME|Gros mammifère d'Afrique qui passe la journée dans l'eau des fleuves. Le mot signifie « cheval de rivière ».|
+TAUPE|Petit mammifère qui vit sous terre et creuse des galeries, laissant des taupinières. Elle est presque aveugle.|
+BREBIS|Femelle du mouton, qui donne de la laine, du lait et des agneaux. Le fromage de brebis : roquefort.|
+CHEVREUIL|Petit cervidé de nos forêts, au pelage roux ou brun, dont le mâle porte de petits bois. Son petit est le faon.|
+SANGLIER|Cochon sauvage à poils durs et à défenses, qui vit dans les forêts. Il fouille la terre avec son groin. Obélix en mange.|
+RENNE|Cervidé du Grand Nord, dont les deux sexes portent des bois. Dans la tradition, il tire le traîneau du Père Noël.|
+OURAGAN|Tempête tropicale très violente, avec des vents de plus de 118 km/h, qui se forme au-dessus de l'océan.|
+CANICULE|Période de très forte chaleur, de plusieurs jours, de jour comme de nuit. Le mot vient de Canicula, la « petite chienne », nom latin de l'étoile Sirius.|
+SATELLITE|Corps qui tourne autour d'une planète. La Lune est le satellite naturel de la Terre. Il existe aussi des satellites artificiels (météo, GPS).|
+ASTRONAUTE|Personne entraînée à voyager dans l'espace. Se dit cosmonaute en Russie, spationaute en France.|
+SATURNE|Sixième planète du système solaire, entourée d'anneaux de glace et de roche. C'est la deuxième plus grosse planète. Dieu romain de l'agriculture.|
+JUPITER|Plus grande planète du système solaire, une géante gazeuse à grande tache rouge. Roi des dieux romains.|
+VÉNUS|Deuxième planète à partir du Soleil, la plus chaude (environ 460 °C), très brillante dans le ciel. Déesse romaine de l'amour.|
+MAMMOUTH|Éléphant préhistorique couvert de longs poils, avec de grandes défenses recourbées, disparu il y a environ 4 000 ans. Aussi orthographié « mammouth ».|
+MOMIE|Corps humain ou animal conservé après la mort grâce à l'embaumement, comme chez les anciens Égyptiens.|
+CÉSAR|Jules César (100-44 av. J.-C.), général et homme politique romain, qui conquit la Gaule. Il fut assassiné aux ides de mars (15 mars). Aussi : récompense du cinéma français.|
+JEANNE D'ARC|Jeune paysanne lorraine (1412-1431) qui a aidé Charles VII à repousser les Anglais. Brûlée à Rouen, canonisée en 1920.|
+ALGUE|Végétal aquatique, sans racines, tiges ni feuilles vraies, qui vit dans la mer ou l'eau douce. Certaines se mangent (nori).|
+BÉTON|Matériau de construction qui mélange du ciment, du sable, du gravier et de l'eau, et durcit en séchant.|
+DIAMANT|Pierre précieuse transparente, formée de carbone pur cristallisé : c'est la matière naturelle la plus dure. Aussi : outil pour couper le verre.|
+FILTRE|Dispositif qui retient les impuretés d'un liquide, d'un gaz ou d'une lumière (filtre à café, filtre photo).|
+THERMOMÈTRE|Instrument qui mesure la température, en degrés Celsius ou Fahrenheit. Il peut contenir du mercure ou de l'alcool coloré.|
+VACCIN|Produit injecté pour préparer le corps à se défendre contre une maladie, sans le rendre malade. Inventé par Pasteur pour la rage.|
+VAPEUR|Eau à l'état gazeux, qui se forme quand elle bout. La machine à vapeur a lancé la révolution industrielle.|
+CALCUL|Opération sur les nombres : addition, soustraction, multiplication, division. Aussi : caillou formé dans un organe (calcul rénal).|
+CUBE|Solide à six faces carrées identiques, comme un dé. En mathématiques, le cube d'un nombre est ce nombre multiplié trois fois par lui-même.|
+DIVISION|Opération qui partage un nombre en parts égales. Aussi : séparation, ou désaccord.|
+ENTIER|Nombre sans virgule, positif ou négatif : 0, 1, 2, −3. Aussi : complet, sans rien en moins.|
+FRACTION|Écriture d'un nombre sous forme de quotient de deux nombres : 1/2, 3/4. Aussi : petite partie.|
+GRAPHIQUE|Représentation visuelle de données par des points, des courbes ou des barres. Aussi : relatif au dessin ou à l'écriture.|
+MOYENNE|Valeur obtenue en additionnant plusieurs nombres puis en divisant par leur quantité. Aussi : note à avoir « pour passer » (10/20).|
+RAYON|Segment du centre d'un cercle à un de ses points, moitié du diamètre. Aussi : trait de lumière, ou étagère d'un magasin.|
+RECTANGLE|Quadrilatère à quatre angles droits et dont les côtés opposés sont égaux. Un carré en est un cas particulier.|
+BOUSSOLE|Instrument avec une aiguille aimantée qui indique toujours le nord magnétique, pour s'orienter.|
+CHARBON|Roche noire combustible, issue de végétaux fossilisés, utilisée comme énergie. Aussi : charbon de bois pour le barbecue.|
+ÉOLIENNE|Machine qui transforme la force du vent en électricité, avec de grandes pales tournantes. Elle fournit une énergie renouvelable.|
+GRUE|Grande machine de chantier qui soulève et déplace de lourdes charges. Aussi : grand oiseau migrateur à longues pattes.|
+MOULIN|Machine qui broie des grains en farine, actionnée par le vent ou l'eau. Aussi : petit appareil de cuisine (moulin à poivre) ou cabaret (Moulin Rouge).|
+PÉTROLE|Huile minérale noire tirée du sous-sol, qui donne essence, gazole, plastiques. On l'appelle l'« or noir ».|
+RÉSERVOIR|Cuve qui contient un liquide ou un gaz (réservoir d'essence, d'eau). Aussi : réserve naturelle.|
+TRACTEUR|Engin agricole puissant à grandes roues, qui tire des outils ou des remorques dans les champs.|
+VENTILATEUR|Appareil à pales tournantes qui brasse l'air pour rafraîchir ou aérer une pièce.|
+ALLERGIE|Réaction excessive du corps à une substance normalement inoffensive (pollen, arachide, poils de chat), avec éternuements, démangeaisons.|
+ANGINE|Inflammation des amygdales ou de la gorge, qui provoque une douleur à la déglutition et de la fièvre.|
+COLONNE|Pilier vertical rond qui soutient ou orne un édifice. La colonne vertébrale est l'axe osseux du dos. Aussi : file de personnes, ou rangée de chiffres.|
+CRÂNE|Os de la tête qui entoure et protège le cerveau. Aussi, symbole de la mort (tête de mort).|
+FRACTURE|Cassure d'un os, causée par un choc ou une chute. On la soigne avec un plâtre ou une opération.|
+MIGRAINE|Violent mal de tête, souvent d'un seul côté, qui s'accompagne de nausées et d'une gêne à la lumière.|
+ORDONNANCE|Papier signé par le médecin qui indique les médicaments à prendre. Aussi : texte de loi pris par le gouvernement, ou ordre, arrangement.|
+URGENCES|Service d'un hôpital qui accueille jour et nuit les cas graves et les accidents.|
+BOURSE|Marché où l'on achète et vend des actions et des titres financiers. Aussi : petit porte-monnaie, ou aide financière aux étudiants.|
+BUDGET|Prévision des recettes et des dépenses d'un foyer, d'une entreprise ou d'un État sur une période.|
+CHÔMAGE|Situation des personnes sans emploi qui cherchent un travail. Aussi : allocation versée aux chômeurs.|
+DOUANE|Administration qui contrôle ce qui passe aux frontières et perçoit des taxes. Aussi : bureau où l'on y passe.|
+ÉPARGNE|Argent qu'on met de côté au lieu de le dépenser, sur un livret ou un compte.|
+LOYER|Somme qu'on paie régulièrement pour louer un logement ou un local.|
+TARIF|Prix fixé pour un service ou un produit. Aussi : liste de ces prix.|
+TAXE|Impôt prélevé sur un produit, un service ou une activité : la TVA est une taxe sur la consommation.|
+PROCÈS|Débat devant un tribunal qui oppose deux parties, pour trancher un litige ou juger un accusé. Aussi : accusation (faire le procès de quelqu'un).|
+TÉMOIN|Personne qui a vu ou entendu quelque chose, et qui peut en rendre compte. Aussi : bâton qu'on se passe dans une course de relais.|
+ORCHESTRE|Grand ensemble d'instrumentistes qui jouent ensemble sous la direction d'un chef. Aussi : partie de la salle de spectacle.|
+ADJECTIF|Mot qui accompagne un nom pour le qualifier ou le préciser : une grande maison, un livre intéressant.|
+CONSONNE|Lettre ou son qui n'est pas une voyelle : b, c, d, f, g… Elle se prononce en gênant le passage de l'air.|
+FÉMININ|Genre grammatical de mots comme « table » ou « fleur », par opposition au masculin. Aussi : relatif aux femmes.|
+GRAMMAIRE|Ensemble des règles qui expliquent comment les mots se combinent pour former des phrases correctes dans une langue.|
+PLURIEL|Forme d'un mot qui désigne plusieurs êtres ou choses, en général avec un « s » : des chats.|
+VOYELLE|Lettre ou son qui se prononce sans gêner l'air : a, e, i, o, u, y.|
+FICHIER|Ensemble d'informations enregistré sous un nom dans un ordinateur : texte, image, musique. Aussi : boîte de fiches de classement.|
+RÉSEAU|Ensemble de machines, de lignes ou de personnes reliées entre elles : réseau informatique, routier, social.|
+IMPRIMANTE|Machine reliée à un ordinateur qui imprime texte ou images sur papier.|
+ANCRE|Lourde pièce de fer qu'on jette au fond de l'eau pour retenir un bateau. « Lever l'ancre » : partir.|
+CAP|Pointe de terre qui avance dans la mer. Aussi : direction suivie par un bateau, ou diplôme professionnel (CAP).|
+ARMURE|Vêtement de protection en métal que portaient les chevaliers au combat. Aussi : tricot en relief.|
+COMMUNE|Plus petite division administrative en France, dirigée par un maire. Elle regroupe village ou ville. Il y en a environ 35 000.|
+CONSEIL|Avis qu'on donne pour guider quelqu'un. Aussi : assemblée qui délibère (conseil municipal).|
+COURONNE|Cercle d'or ou de pierres précieuses qu'on porte sur la tête, symbole du pouvoir d'un roi ou d'une reine. Aussi : cercle de fleurs ou de pain.|
+DÉPUTÉ|Élu qui représente les citoyens à l'Assemblée nationale et vote les lois. Il y en a 577 en France.|
+DROIT|Ensemble des règles qui organisent la vie en société. Aussi : adjectif (qui n'est pas courbe), ou prérogative (le droit de vote).|
+ÉLECTION|Choix de représentants par le vote des citoyens : présidentielle, municipale, législatives.|
+EMPEREUR|Chef suprême d'un empire, comme Napoléon ou Charlemagne.|
+ÉTAT|Territoire organisé avec un gouvernement, des lois et une population. Aussi : situation d'une chose (en bon état), ou unité d'une fédération (les États-Unis).|
+FRONTIÈRE|Ligne qui sépare deux pays ou deux régions, parfois marquée par une barrière ou un fleuve.|
+GAULOIS|Habitant de la Gaule, ancien peuple celte qui vivait en France avant la conquête romaine. Astérix est un Gaulois.|
+GRÈVE|Arrêt collectif du travail pour obtenir quelque chose de l'employeur. Aussi : plage de galets ou de sable.|
+IMPÔT|Somme que les citoyens versent à l'État pour financer les services publics : écoles, hôpitaux, routes.|
+MINISTRE|Membre du gouvernement, chargé d'un domaine (santé, éducation). Le Premier ministre dirige le gouvernement.|
+PALAIS|Grande demeure somptueuse d'un roi, d'un chef d'État ou d'un riche personnage. Aussi : voûte de la bouche, et organe du goût.|
+PRISONNIER|Personne qui est enfermée en prison, ou privée de liberté (prisonnier de guerre).|
+TRIBUNAL|Lieu ou institution où l'on juge les affaires de justice : civil, pénal, commercial.|
+LOUIS|Prénom de seize rois de France, de Louis Ier à Louis XVIII. Aussi : ancienne pièce d'or (louis d'or).|
+GAULE|Ancien pays des Gaulois, correspondant surtout à la France actuelle et à la Belgique. Vercingétorix l'a défendue contre Jules César.|
+BRUXELLES|Capitale de la Belgique et siège de l'Union européenne, dans le centre du pays. Célèbre pour son Manneken-Pis et ses gaufres.|
+GENÈVE|Ville suisse au bord du lac Léman, siège de l'ONU européenne et de la Croix-Rouge. Elle est aussi la capitale de l'horlogerie.|
+LISBONNE|Capitale du Portugal, bâtie sur sept collines au bord du Tage, célèbre pour ses tramways jaunes.|
+MILAN|Grande ville du nord de l'Italie, capitale de la mode et du football (Inter, Milan AC), avec sa cathédrale gothique et la Scala. Aussi : oiseau rapace.|
+MOSCOU|Capitale de la Russie, avec le Kremlin et la place Rouge.|
+OSLO|Capitale de la Norvège, port au fond d'un fjord, où est remis le prix Nobel de la paix.|
+PÉKIN|Capitale de la Chine, où se trouve la Cité interdite, ancien palais des empereurs.|
+PRAGUE|Capitale de la Tchéquie, ville aux cent clochers sur la Moldau, avec son pont Charles et son horloge astronomique.|
+VENISE|Ville d'Italie bâtie sur une lagune, aux canaux au lieu de rues, aux gondoles et au carnaval. Elle fut longtemps dirigée par un doge.|
+VIENNE|Capitale de l'Autriche, ville de la musique (Mozart, Strauss), de la valse et des cafés. Aussi : ville de l'Isère, et rivière française.|
+AVIGNON|Ville de Vaucluse, siège des papes au XIVe siècle, avec son palais et son pont Saint-Bénézet, célèbre pour son festival de théâtre.|
+BREST|Grand port du Finistère, en Bretagne, base de la marine nationale, à l'extrémité ouest de la France. Reconstruit après la guerre.|
+DIJON|Ville de Bourgogne, célèbre pour sa moutarde, ses vins et son duc de Bourgogne.|
+GRENOBLE|Ville au pied des Alpes, dans l'Isère, entourée de montagnes, grand centre universitaire et scientifique.|
+ROUEN|Ville de Normandie sur la Seine, dite « aux cent clochers », où Jeanne d'Arc fut brûlée en 1431. Célèbre pour sa cathédrale peinte par Monet.|
+RHIN|Grand fleuve d'Europe, qui naît en Suisse et traverse l'Allemagne, formant la frontière avec la France en Alsace, avant la mer du Nord.|
+NIL|Fleuve d'Afrique, le plus long du monde (environ 6 650 km), qui traverse l'Égypte avant la Méditerranée. Il a permis l'essor de la civilisation égyptienne.|
+DANEMARK|Pays du nord de l'Europe, entre mer du Nord et mer Baltique. Sa capitale est Copenhague. Il est connu pour les Lego.|
+CORÉE|Péninsule d'Asie de l'Est, divisée depuis 1953 en deux États : la Corée du Nord et la Corée du Sud.|
+THAÏLANDE|Pays d'Asie du Sud-Est, ancien Siam, connu pour ses temples bouddhistes et ses plages. Sa capitale est Bangkok.|
+IRAN|Pays du Moyen-Orient, ancienne Perse, entre la mer Caspienne et le golfe Persique. Sa capitale est Téhéran.|
+IRAK|Pays du Moyen-Orient, berceau de la Mésopotamie entre le Tigre et l'Euphrate. Sa capitale est Bagdad.|
+SYRIE|Pays du Proche-Orient, sur la Méditerranée. Sa capitale est Damas, l'une des plus anciennes villes habitées du monde.|
+LIBAN|Pays du Proche-Orient, sur la Méditerranée, dont le drapeau porte un cèdre. Sa capitale est Beyrouth.|
+ISRAËL|État du Proche-Orient créé en 1948, sur la Méditerranée. Sa capitale est Jérusalem ; Tel-Aviv en est la plus grande ville économique.|
+MEXIQUE|Pays d'Amérique du Nord, ancien territoire des Aztèques et des Mayas. Sa capitale est Mexico.|
+ARGENTINE|Pays d'Amérique du Sud, du tango et de la pampa, aux Andes à l'ouest. Sa capitale est Buenos Aires.|
+TRAGÉDIE|Pièce de théâtre au sujet grave, qui finit mal pour les héros (Racine, Corneille). Aussi : événement dramatique.|
+DIALOGUE|Échange de paroles entre deux ou plusieurs personnes, dans la vie ou dans un livre ou une pièce.|
+CHAPITRE|Chacune des grandes parties d'un livre, souvent numérotée et titrée. Au figuré : période de la vie.|
+PERSONNAGE|Être imaginaire qui agit dans une histoire. Aussi : personne importante.|
+HÉROÏNE|Personnage principal féminin d'une histoire. Aussi : drogue dangereuse (attention à l'orthographe).|
+ÉCRIVAIN|Personne qui écrit des livres, romans, poèmes, essais. Victor Hugo est un grand écrivain.|
+ÉDITEUR|Personne ou société qui publie et diffuse les livres, après les avoir sélectionnés et fabriqués.|
+LIBRAIRE|Commerçant qui vend des livres dans une librairie.|
+RIME|Répétition du même son à la fin de deux vers. Au figuré : « sans rime ni raison » : sans sens.|
+ESSAI|Ouvrage de réflexion personnelle sur un sujet (Montaigne). Aussi : tentative, au rugby points marqués.|
+NOUVELLE|Récit en prose court, moins long qu'un roman. Aussi : information récente.|
+PLUME|Poil d'oiseau. Autrefois, on écrivait avec une plume d'oie trempée dans l'encre. Aussi : style d'un écrivain.|
+DUMAS|Alexandre Dumas (1802-1870), romancier français, auteur des Trois Mousquetaires et du Comte de Monte-Cristo.|
+VERNE|Jules Verne (1828-1905), écrivain français, pionnier de la science-fiction : Vingt mille lieues sous les mers, Le Tour du monde en 80 jours.|
+IDÉFIX|Petit chien blanc d'Obélix dans la bande dessinée Astérix. Il pleure quand on abat un arbre.|
+LUCKY LUKE|Cow-boy de bande dessinée qui « tire plus vite que son ombre », créé par Morris, héros du Far West.|
+SCÉNARIO|Texte qui décrit l'histoire d'un film, ses dialogues et ses scènes. Aussi : suite d'événements possibles.|
+VEDETTE|Artiste ou personnalité très connue du grand public, une star. Aussi : petit bateau rapide.|
+DESSIN ANIMÉ|Film réalisé avec des dessins successifs qui donnent l'illusion du mouvement. Blanche-Neige et Toy Story en sont.|
+SCULPTURE|Art de tailler, modeler ou assembler des matières pour créer des œuvres en volume. Aussi : l'œuvre elle-même.|
+MARBRE|Roche calcaire dure, qui se polit et sert pour les statues, les sols et les monuments. Le marbre de Carrare est célèbre.|
+PALETTE|Plaque sur laquelle le peintre mélange ses couleurs. Aussi : ensemble des couleurs utilisées, ou plateau de manutention.|
+PORTRAIT|Représentation d'une personne, par la peinture, la photo ou les mots. La Joconde en est un célèbre.|
+PAYSAGE|Étendue de campagne ou de nature qu'on voit d'un lieu. Aussi : tableau qui la représente.|
+MONET|Claude Monet (1840-1926), peintre français impressionniste, auteur de Impression, soleil levant, des Nymphéas et de la cathédrale de Rouen.|
+PICASSO|Pablo Picasso (1881-1973), peintre espagnol installé en France, cofondateur du cubisme. Auteur de Guernica et des Demoiselles d'Avignon.|
+EXPOSITION|Présentation d'œuvres d'art ou d'objets au public. Aussi : orientation d'une maison par rapport au soleil.|
+GALERIE|Lieu où l'on expose et vend des œuvres d'art. Aussi : couloir long, passage souterrain.|
+FIDÉLITÉ|Qualité de celui qui reste attaché à quelqu'un ou à ses engagements. Aussi : exactitude (fidélité d'une copie).|
+IDÉAL|Modèle de perfection que l'on souhaite atteindre. Aussi : parfait, qui convient très bien.|
+ILLUSION|Perception trompeuse de la réalité, comme un mirage, une illusion d'optique. Aussi : espoir sans fondement.|
+MORALE|Ensemble des règles de conduite qui distinguent le bien du mal. Aussi : leçon d'une histoire (la morale de la fable).|
+PHILOSOPHE|Personne qui réfléchit aux grandes questions : l'existence, le bien, la vérité. Socrate, Descartes, Sartre en sont. Le mot veut dire « ami de la sagesse ».|
+PRUDENCE|Attitude de celui qui évite les risques et réfléchit avant d'agir.|
+SOLITUDE|État de celui qui est seul, par choix ou non. Aussi : lieu isolé, tranquille.|
+TIMIDITÉ|Manque d'assurance qui fait hésiter à parler ou à agir devant les autres.|
+TRANQUILLE|Calme, paisible, qui ne s'agite pas. Aussi : sans souci, sans danger.|
+VALEUR|Ce qui fait qu'une chose est utile, précieuse ou admirée. Aussi : prix d'un objet, ou qualité morale (valeurs).|
+ARC-EN-CIEL|Arc lumineux aux sept couleurs (rouge, orange, jaune, vert, bleu, indigo, violet), qui apparaît quand le soleil brille pendant la pluie.|
+CHOU-FLEUR|Légume à grosse tête blanche formée de petits bouquets, de la famille du chou. Cuit en gratin, en purée ou à la vapeur.|
+BEAU-FRÈRE|Mari de la sœur, ou frère du conjoint. Se dit aussi du mari de la sœur de son conjoint.|
+TIRE-BOUCHON|Outil à vis en spirale qui sert à retirer le bouchon de liège d'une bouteille. Aussi : boucle de cheveux.|
+GRATTE-CIEL|Immeuble très haut, de nombreux étages, qui semble « gratter le ciel ». Les premiers sont apparus à Chicago et à New York.|
+MI-TEMPS|Pause qui sépare les deux moitiés d'un match. Aussi : travail à temps partiel (à mi-temps).|
+PLEIN AIR|Extérieur, à l'air libre. « Activités de plein air » : se pratiquent dehors.|
+CASSE-TÊTE|Problème très difficile à résoudre ; jeu de patience ou de logique. Au sens propre, arme.|
+PARE-BRISE|Grande vitre avant d'un véhicule, qui protège le conducteur du vent et des insectes.|
+PARE-CHOCS|Pièce à l'avant et à l'arrière d'une voiture, destinée à amortir les chocs.|
+PARASOL|Grand parapluie qui protège du soleil, qu'on plante dans le sable ou le jardin.|
+LAVE-LINGE|Machine à laver le linge, avec un tambour qui tourne. On dit aussi « machine à laver ».|
+PIQUE-NIQUE|Repas pris en plein air, sur l'herbe ou à la plage, avec des provisions apportées.|
+PETIT POIS|Petite graine verte et ronde, qui pousse dans des cosses, qu'on mange cuite comme légume.|
+SOUS-MARIN|Navire capable de naviguer sous l'eau. Aussi : ce qui se trouve sous la mer.|
+ARRÊT DE BUS|Endroit où le bus s'arrête pour prendre et déposer des voyageurs, signalé par un panneau.|
+CERF-VOLANT|Jouet fait d'une toile tendue sur une armature, qu'on retient par une ficelle et que le vent fait voler. Aussi : gros insecte à longues mandibules.|
+ÉTOILE DE MER|Animal marin en forme d'étoile à cinq branches, qui vit sur les fonds et se déplace lentement.|
+MONT-BLANC|Plus haut sommet des Alpes et d'Europe occidentale (4 805 m), entre la France et l'Italie. Le toit de l'Europe occidentale.|
+SENS UNIQUE|Rue où l'on ne peut rouler que dans une seule direction. Au figuré : relation à sens unique.|
+TABLE DE NUIT|Petit meuble placé à côté du lit, où l'on pose sa lampe ou son réveil.|
+VER DE TERRE|Animal sans pattes, au corps allongé et mou, qui vit dans le sol et l'aère en creusant des galeries. Synonyme : lombric.|
+VOIE LACTÉE|Galaxie dans laquelle se trouvent le Soleil et la Terre, visible comme une bande blanche dans le ciel nocturne. Son nom signifie « chemin de lait ».|
+FAÇADE|Face avant ou principale d'un bâtiment. Au figuré : apparence trompeuse.|
+GÉNIE|Dans les contes, esprit surnaturel qui exauce les vœux, comme celui de la lampe d'Aladin. Aussi : grande intelligence créatrice, ou discipline technique (génie civil).|
+ALOUETTE|Petit oiseau brun des champs, qui chante en s'élevant à la verticale. Chantée dans la comptine « Alouette, gentille alouette ».|
+COUCOU|Oiseau au chant qui lui a donné son nom, qui pond ses œufs dans les nids d'autres oiseaux. Aussi : pendule, ou mot de salutation familier.|
+CYGNE|Grand oiseau blanc aux longs cou gracieux, qui nage sur les lacs et les étangs. Dans le conte d'Andersen, un vilain petit canard devient un cygne.|
+MERLE|Oiseau au plumage noir et au bec jaune-orangé chez le mâle, qui chante et siffle de belles mélodies.|
+BAR|Poisson de mer à chair fine, appelé aussi loup. Aussi : lieu où l'on boit, comptoir. Unité de pression.|
+CARPE|Poisson d'eau douce, vivant en étang ou en rivière, aux écailles dorées. « Muet comme une carpe » : très silencieux.|

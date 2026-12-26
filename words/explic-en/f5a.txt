@@ -1,0 +1,153 @@
+SPHINX|A monster with a lion's body and a human head. The one in Egypt guards the pyramids of Giza. In the Greek legend, it asked travellers a riddle and ate those who failed.|
+FLAUBERT|Gustave Flaubert (1821-1880), French novelist, author of Madame Bovary and Sentimental Education. He is famous for searching for the exact right word.|
+PROUST|Marcel Proust (1871-1922), French writer, author of In Search of Lost Time, a huge novel about memory. A madeleine dipped in tea brings back memories.|
+RIMBAUD|Arthur Rimbaud (1854-1891), a very young French poet, author of The Drunken Boat. He stopped writing at about 20, then travelled and traded in Africa.|
+ESTUAIRE|The wide mouth of a river, open to the sea and moved by tides, where fresh water mixes with salt water.|The Seine estuary flows into the English Channel.
+ISTHME|A narrow strip of land that links two larger lands and separates two seas.|The Isthmus of Panama joins North America and South America.
+MÉANDRE|A wide S-shaped curve made by a river in a plain. The word comes from a very winding river in Turkey.|
+ATOLL|A ring-shaped coral island around a lagoon. Common in the Pacific and Indian oceans.|
+FJORD|A valley cut by a glacier and then filled by the sea: a long cut with steep sides. Typical of Norway.|
+MAGMA|Melted rock inside the Earth. When it comes out of a volcano, it is called lava.|
+MOUSSON|A seasonal wind in South and Southeast Asia that changes direction. It brings heavy rain in summer.|
+ALIZÉ|A steady, soft wind that blows all year toward the equator in the tropics. Sailors used it to cross the Atlantic.|
+ÉQUINOXE|A time of year when day and night last the same, in spring (about 20 March) and autumn (about 22 September).|
+SOLSTICE|A time of year when the Sun is at its highest or lowest point: the longest day (June) or the shortest (December) in the north.|
+NÉBULEUSE|A huge cloud of gas and dust in space, where stars are often born.|
+ÉLECTRON|A tiny particle with a negative charge that moves around the nucleus of an atom. An electric current is a flow of electrons.|
+PHOTON|A grain of light: a particle with no mass that carries the energy of light.|
+PROTON|A particle in the nucleus of an atom, with a positive charge. The number of protons defines the chemical element.|
+NEUTRON|A particle in the nucleus of an atom, with no electric charge. It has a key role in nuclear fission.|
+ENZYME|A protein that speeds up a chemical reaction in a living thing. For example, lactase digests the lactose in milk.|
+ALCHIMIE|An old practice mixing chemistry, philosophy and magic. Its aim was to turn metals into gold and find the elixir of long life. It came before modern chemistry.|
+ALAMBIC|A still: you heat a liquid, then the steam is cooled and collected. It is used to make brandy or perfume.|
+PRISME|A block of clear glass that splits white light into a rainbow. In geometry: a solid with two identical bases.|
+HOMONYME|A word that is spelled or pronounced like another but has a different meaning.|"Vert", "verre" and "ver" are homonyms in French.
+ANTONYME|A word with the opposite meaning of another.|"Hot" is the antonym of "cold".
+MÉTAPHORE|A figure of speech that compares two things without using "like".|"This man is a lion" means he is brave.
+HYPERBOLE|A deliberate exaggeration to make an impact.|"I'm dying of hunger" is a hyperbole.
+PALINDROME|A word or sentence that reads the same in both directions.|"Radar" is a palindrome.
+ALEXANDRIN|A line of verse with twelve syllables, the great line of French classical poetry and theatre. It is split into two halves of six syllables.|
+HAIKU|A very short Japanese poem of three lines (traditionally 5, 7 and 5 syllables), about one moment in nature.|
+ÉLÉGIE|A lyric poem of sorrow and sadness, first written to mourn a dead person.|
+ÉPOPÉE|A long poem that tells the great deeds of a hero or a people.|The Iliad and the Odyssey are epics.
+PARADOXE|A surprising statement that seems against logic or common sense, but may hold some truth.|
+ELLIPSE|A closed curve shaped like a long oval, like a planet's orbit. In grammar: leaving out a word that is understood.|
+ANAGRAMME|A word made by changing the order of the letters of another word.|"Chien" gives the anagram "niche".
+RENAISSANCE|A great artistic and intellectual movement of the 15th-16th centuries, born in Italy, that rediscovered the ancient world. Leonardo da Vinci and Michelangelo belong to it.|
+BAROQUE|An artistic style of the 17th century, rich in decoration, curves and movement. Figuratively: extravagant.|
+OGIVE|An arch made of two curves that meet in a point: the typical element of Gothic architecture. Also: the tip of a missile.|
+CUBISME|An art movement of the early 20th century that breaks objects into geometric shapes seen from several angles. Picasso and Braque started it.|
+AQUEDUC|A structure that brings water over long distances, often on a row of arches. The Romans built many, like the Pont du Gard.|
+FÉODALITÉ|The social system of the Middle Ages: a lord gives land (a fief) to a vassal in return for loyalty and military help.|
+SERF|A peasant in the Middle Ages, tied to a lord's land, who owed him work and payments. He was not a slave, but not free to leave.|
+AGORA|The public square of Greek cities, where people met to talk, trade and make decisions. Figuratively: a place of debate.|
+ODYSSÉE|A poem by Homer about Ulysses' long way home after the Trojan War. By extension: a journey full of trials.|
+MINOTAURE|A monster from myth, half man and half bull, locked in the Labyrinth of Crete. Theseus killed it.|
+ATLAS|A Titan of Greek myth who carried the sky on his shoulders. Also: a book of maps, and a mountain range in Morocco.|
+CERBÈRE|A monstrous three-headed dog that guarded the entrance of the Underworld in Greek myth. By extension: a strict guard.|
+KRAKEN|A giant sea monster from Scandinavian legends that pulled ships down into the deep. It looks like a huge octopus.|
+VOLGA|The longest river in Europe. It crosses Russia and flows into the Caspian Sea.|
+ALGORITHME|A series of exact steps to solve a problem or do a task, like a cooking recipe. Computers run them all the time.|
+PROTOCOLE|A set of rules that lets two systems talk to each other (for example HTTP on the web). More widely: rules of procedure or official politeness.|
+BINAIRE|A number system with only two digits, 0 and 1. It is the basic language of computers.|
+OCTET|A group of 8 bits, the basic unit for the size of data. A text character usually takes one byte.|
+PROCESSEUR|A chip that runs the instructions of a computer: the brain of the machine.|
+THÉORÈME|A mathematical statement that has been proved from starting rules and truths.|Pythagoras' theorem links the sides of a right triangle.
+PARALLÈLE|Said of two lines that never meet. Also: an imaginary circle around the Earth, parallel to the equator, that shows latitude.|
+OXYDATION|A chemical reaction where a substance loses electrons, often by combining with oxygen. Iron rust is an example.|
+FUSION|When a solid turns into a liquid. In nuclear physics: two light nuclei joining and releasing energy, as in the Sun.|
+ABSURDE|Against reason, without sense. For Camus, the absurd comes from the gap between our need for meaning and the silence of the world.|
+CHIMÈRE|A monster from myth, a mix of lion, goat and snake. Figuratively: an impossible dream, an illusion.|
+CRYPTE|An underground room under a church, often used as a burial place.|
+NEF|The large central hall of a church, where the people sit. An old word for a large ship.|
+CLOÎTRE|A covered walkway around an inner courtyard in a monastery. By extension: the monastery.|
+ABBAYE|A monastery led by an abbot or an abbess, where monks or nuns live.|
+ARGOT|The special language of a group (thieves, students, a trade...), often coded or colourful. Sometimes it enters everyday speech.|
+JARGON|Technical language of a job or a group, hard for others to understand.|
+MAT|In chess, when the king is attacked and cannot escape: the game is won. Also: not shiny, with no reflection.|
+RESPAWN|In a video game, when a player or a monster comes back after dying.|
+NERF|In a video game, when developers make a character or a weapon weaker. The opposite is buff.|
+BUFF|In a video game, a short bonus or an upgrade for a character. The opposite is nerf.|
+GRIND|In a video game, repeating long and boring actions to earn experience or items.|
+SPEEDRUN|Finishing a video game as fast as possible, sometimes using bugs. The fastest players set world records.|
+FRAG|In a shooting game, killing an opponent. The word comes from "fragmentation".|
+CAMPER|In a shooting game, staying hidden in the same place to surprise opponents instead of moving.|
+SANDBOX|A kind of video game where the player is free to explore and build with no set goal. Minecraft is one. In computing: an isolated space to test code.|
+TEXTURE|An image that covers the surface of a 3D object to give it a material look: wood, stone, skin.|
+ÉMULATEUR|Software that imitates another machine, so its games or programs run on a different computer.|
+LOBBY|In an online game, a waiting room where players meet before the match. Outside games: a pressure group.|
+RAID|In an online game, a very hard mission done by a big group against a powerful monster. Another meaning: a quick military attack.|
+TANK|In a team game, a very tough character whose job is to take the hits. Another meaning: a military vehicle.|
+LATENCE|The delay between an action and its answer, especially the time data takes on a network. In online games we say "lag".|
+MELBA|A dessert made with peach, vanilla ice cream and raspberry sauce. It was created to honour the singer Nellie Melba.|
+JAMBONNEAU|A small cut of pork from the knuckle or shoulder, salted or cooked, eaten on the bone.|
+ÉCUMOIRE|A big flat spoon with holes, used to skim a broth or to lift food out of a liquid.|
+ÉPERLAN|A small silver fish of the sea and estuaries, eaten fried.|
+LAMANTIN|A large plant-eating sea mammal with a round body and a paddle-shaped tail. Also called a "sea cow".|
+NARVAL|An Arctic whale. The male has a long twisted tusk on his head. It inspired the legend of the sea unicorn.|
+PLIE|A flat fish of the Channel and the Atlantic, close to the dab, with orange spots on its back.|
+TURBOT|A large flat fish liked for its fine flesh and its diamond shape.|
+WOMBAT|A small, stocky Australian marsupial that digs burrows. Its droppings are cube-shaped.|
+AJONC|A thorny bush with yellow flowers, very common on the moors of Brittany.|
+CHARME|A tree of our forests with toothed leaves and a ridged trunk, close to the hazel. Also the French word for "charm".|
+FUSAIN|A stick of charcoal used for drawing. Also: a kind of shrub.|
+ÉBOULIS|A pile of stones and blocks that fell from a rock wall and gathered at the foot of a mountain.|
+POLDER|Land won from the sea or a lake, protected by dikes and drained. Typical of the Netherlands.|
+TOURBIÈRE|A wet area where dead plants pile up and form peat, a fuel.|
+TARENTULE|A big hairy spider. The name means either a spider of southern Europe (the wolf spider) or the American tarantulas.|
+TRITON|A small amphibian with a tail, close to the salamander, living in water and on land. In myth, a sea god, half man and half fish.|
+CACHALOT|A large whale with a square head that dives very deep to hunt squid. It has teeth on its lower jaw.|
+SEICHE|A sea mollusc close to the octopus and the squid, with an inner bone (the cuttlebone). It releases ink.|
+ALPAGA|An animal of the Andes close to the llama, raised for its very soft and warm wool.|
+LÉMURIEN|A small primate, like the ring-tailed lemur, that lives in Madagascar.|
+SURICATE|A small mammal of southern Africa that stands up to keep watch. It lives in colonies.|
+BELETTE|A small meat-eating animal with a very long body and brown and white fur. It hunts voles.|
+CHINCHILLA|A small rodent of the Andes with extremely soft, thick fur.|
+JUMENT|A female horse.|
+OISON|A baby goose.|
+LOUVETEAU|A wolf cub. Also: a young scout aged 8 to 11.|
+TYPHON|The name of a tropical storm in the western Pacific, like a hurricane in the Atlantic.|
+TRAMONTANE|A cold, dry north-west wind that blows over Languedoc and Roussillon.|
+SUPERNOVA|A giant explosion of a star at the end of its life, which shines for a time as much as a whole galaxy.|
+CASSIOPÉE|A W-shaped or M-shaped constellation in the northern sky. In myth, a proud queen of Ethiopia.|
+TOUNDRA|A large frozen plain in polar regions, where only moss, lichen and small bushes grow.|
+MANGROVE|A forest of trees standing in water along tropical coasts, which protects the shore.|
+TRICÉRATOPS|A plant-eating dinosaur with three horns on its head and a bony frill.|
+HIÉROGLYPHE|A sign of ancient Egyptian writing: a picture that stands for a sound, an idea or an object. Champollion read them in 1822.|
+RICHELIEU|Cardinal Richelieu (1585-1642), chief minister of Louis XIII. He strengthened royal power and founded the Académie française.|
+COLBERT|A minister of Louis XIV (1619-1683) who organised the economy and the navy. He developed the kingdom's factories.|
+ALCALIN|Said of very reactive metals, like sodium, potassium or lithium, and of their compounds that make basic solutions.|
+ANODE|The positive electrode where oxidation happens, where current enters a device.|
+ARGON|A rare gas, colourless and inert, about 1% of the air. Used in light bulbs.|
+BIOMASSE|All living matter, or waste of plant or animal origin, used to make energy.|
+CATHODE|The negative electrode of a device, where current leaves.|
+CELLULOSE|A substance that forms the wall of plant cells. It is the main part of wood, cotton and paper.|
+COBALT|A bluish metal, number 27, used in batteries, alloys and cobalt blue, a pigment.|
+ÉBULLITION|When a liquid turns to vapour, with bubbles throughout. Water does it at 100 °C at sea level.|
+ÉLECTRODE|A conducting part that brings or collects current in a liquid, a gas or a battery.|
+ÉMULSION|A mix of two liquids that do not mix naturally, like oil and vinegar, with tiny drops of one in the other. Mayonnaise is one.|
+FERMENT|A micro-organism (yeast, bacteria) or substance that causes fermentation, like that of wine or bread.|
+FLUOR|A very reactive gas (number 9) used in toothpaste to strengthen tooth enamel.|
+HÉMOGLOBINE|The red protein in red blood cells that carries oxygen in the blood.|
+HYDRAULIQUE|Working by the pressure of a liquid, like a car brake or a jack. Also: the science of how water flows.|
+INERTIE|The tendency of a body to keep moving or to stay at rest. Figuratively: a lack of reaction.|
+IODE|Chemical element number 53, needed by the thyroid. Its tincture is used as an antiseptic.|
+KELVIN|The unit of temperature in the international system. 0 kelvin is absolute zero, −273.15 °C.|
+PHOSPHORE|Chemical element number 15, needed for bones and DNA. Used to make matches and fertilisers.|
+POTASSIUM|A very reactive metal, number 19, vital for the body. Bananas contain it.|
+RADIUM|A radioactive metal, number 88, found by Pierre and Marie Curie in 1898. Once used in glow-in-the-dark paint and in medicine.|
+RÉFRACTION|A change of direction of a light ray when it goes from one medium to another, like from air to water. This is why a straw looks broken in a glass.|
+SALINITÉ|The amount of salt in water. In the ocean it is on average 35 grams per litre.|
+SÉDIMENT|A deposit of particles (sand, mud, debris) left by water, wind or ice, which slowly forms rocks.|
+VISCOSITÉ|How much a liquid resists flowing. Honey is more viscous than water.|
+ABSCISSE|The horizontal coordinate of a point, read on the x axis.|
+COEFFICIENT|A number that multiplies a quantity in an expression or an equation. At school: the weight of a mark in the average.|In 3x, the coefficient is 3.
+INTÉGRALE|In mathematics, a tool that measures the area under a curve. In everyday use, the complete set of a work.|
+MATRICE|A table of numbers in rows and columns, used for calculation in mathematics and computing. Also: a mould from which copies are made.|
+MÉDIANE|The value that splits a list of numbers into two equal halves. In geometry: a line from a corner to the middle of the opposite side.|
+ORDONNÉE|The vertical coordinate of a point, read on the y axis.|
+PYTHAGORE|A Greek mathematician of the 6th century BC, said to have found the theorem that links the sides of a right triangle.|
+ALTIMÈTRE|A tool that measures height above sea level, for example in a plane or a hiking watch.|
+MÉTALLURGIE|The science and industry of taking metals from their ores and working them.|
+PONTON|A floating platform or wooden pier where boats dock. In the past, an old ship used as a prison.|
+ROULEMENT|A mechanical part with balls or rollers that lets an axle turn with little friction. Also: taking turns between people.|

@@ -1,0 +1,153 @@
+SPHINX|Monstre au corps de lion et à tête humaine. Celui d'Égypte garde les pyramides de Gizeh ; dans la légende grecque, il posait une énigme aux voyageurs et dévorait ceux qui échouaient.|
+FLAUBERT|Gustave Flaubert (1821-1880), romancier français, auteur de Madame Bovary et de L'Éducation sentimentale. Il est célèbre pour sa recherche du mot juste.|
+PROUST|Marcel Proust (1871-1922), écrivain français, auteur de À la recherche du temps perdu, immense roman sur la mémoire. La madeleine trempée dans le thé y déclenche des souvenirs.|
+RIMBAUD|Arthur Rimbaud (1854-1891), poète français précoce, auteur du Bateau ivre. Il cesse d'écrire vers 20 ans, puis voyage et commerce en Afrique.|
+ESTUAIRE|Large embouchure d'un fleuve, ouverte sur la mer et soumise aux marées, où l'eau douce se mêle à l'eau salée.|L'estuaire de la Seine se jette dans la Manche.
+ISTHME|Bande de terre étroite qui relie deux terres plus grandes et sépare deux mers.|L'isthme de Panama relie l'Amérique du Nord à l'Amérique du Sud.
+MÉANDRE|Large courbe en forme de S que dessine une rivière dans une plaine. Le mot vient d'un fleuve de Turquie très sinueux.|
+ATOLL|Île de corail en forme d'anneau, qui entoure une lagune. Fréquent dans l'océan Pacifique et l'océan Indien.|
+FJORD|Vallée creusée par un glacier, puis envahie par la mer : longue entaille aux parois abruptes. Typique de la Norvège.|
+MAGMA|Roche en fusion, à l'intérieur de la Terre. Quand il sort d'un volcan, on l'appelle lave.|
+MOUSSON|Vent saisonnier d'Asie du Sud et d'Asie du Sud-Est, qui change de direction : il apporte des pluies diluviennes en été.|
+ALIZÉ|Vent régulier et doux qui souffle toute l'année vers l'équateur, dans les zones tropicales. Les navigateurs s'en servaient pour traverser l'Atlantique.|
+ÉQUINOXE|Moment de l'année où le jour et la nuit ont la même durée, au printemps (vers le 20 mars) et à l'automne (vers le 22 septembre).|
+SOLSTICE|Moment de l'année où le Soleil atteint sa position la plus haute ou la plus basse : le jour le plus long (juin) ou le plus court (décembre) dans l'hémisphère nord.|
+NÉBULEUSE|Immense nuage de gaz et de poussières dans l'espace, où naissent souvent des étoiles.|
+ÉLECTRON|Particule minuscule, de charge négative, qui tourne autour du noyau d'un atome. Le courant électrique est un déplacement d'électrons.|
+PHOTON|Grain de lumière : particule sans masse qui transporte l'énergie du rayonnement lumineux.|
+PROTON|Particule du noyau de l'atome, de charge positive. Le nombre de protons définit l'élément chimique.|
+NEUTRON|Particule du noyau de l'atome, sans charge électrique. Elle joue un rôle clé dans la fission nucléaire.|
+ENZYME|Protéine qui accélère une réaction chimique dans un être vivant. Par exemple, la lactase digère le lactose du lait.|
+ALCHIMIE|Pratique ancienne mêlant chimie, philosophie et magie, dont le but était de changer les métaux en or et de trouver l'élixir de longue vie. Elle a précédé la chimie moderne.|
+ALAMBIC|Appareil de distillation : on chauffe un liquide, la vapeur est refroidie et recueillie. On s'en sert pour faire de l'eau-de-vie ou des parfums.|
+PRISME|Bloc de verre transparent qui décompose la lumière blanche en arc-en-ciel. En géométrie : solide à deux bases identiques.|
+HOMONYME|Mot qui s'écrit ou se prononce comme un autre, mais ne veut pas dire la même chose.|« Vert », « verre » et « ver » sont homonymes.
+ANTONYME|Mot de sens contraire à un autre.|« Chaud » est l'antonyme de « froid ».
+MÉTAPHORE|Figure de style qui compare deux choses sans employer « comme ».|« Cet homme est un lion » veut dire qu'il est courageux.
+HYPERBOLE|Exagération volontaire pour frapper l'esprit.|« Je meurs de faim » est une hyperbole.
+PALINDROME|Mot ou phrase qui se lit de la même façon dans les deux sens.|« Radar » et « Esope reste ici et se repose » sont des palindromes.
+ALEXANDRIN|Vers de douze syllabes, le grand vers de la poésie et du théâtre classiques français. Il est coupé en deux moitiés de six syllabes.|
+HAIKU|Très court poème japonais de trois vers (traditionnellement 5, 7 et 5 syllabes), qui évoque un instant de nature.|
+ÉLÉGIE|Poème lyrique de plainte et de tristesse, à l'origine pour pleurer un mort.|
+ÉPOPÉE|Long poème qui raconte les exploits d'un héros ou d'un peuple.|L'Iliade et l'Odyssée sont des épopées.
+PARADOXE|Affirmation étonnante, qui semble contraire à la logique ou au bon sens, mais qui peut contenir une vérité.|
+ELLIPSE|Courbe fermée en forme d'ovale allongé, comme l'orbite d'une planète. En grammaire : omission d'un mot qu'on peut sous-entendre.|
+ANAGRAMME|Mot obtenu en changeant l'ordre des lettres d'un autre mot.|« Chien » donne l'anagramme « niche ».
+RENAISSANCE|Grand mouvement artistique et intellectuel des XVe-XVIe siècles, né en Italie, qui redécouvre l'Antiquité. Léonard de Vinci et Michel-Ange en sont des figures.|
+BAROQUE|Style artistique du XVIIe siècle, riche en décors, en courbes et en mouvements. Au figuré : extravagant.|
+OGIVE|Arc formé de deux courbes qui se croisent en pointe : l'élément typique de l'architecture gothique. Aussi : tête d'un missile.|
+CUBISME|Mouvement artistique du début du XXe siècle, qui décompose les objets en formes géométriques vues sous plusieurs angles. Picasso et Braque l'ont lancé.|
+AQUEDUC|Ouvrage qui amène l'eau sur de longues distances, souvent sur une suite d'arches. Les Romains en bâtirent beaucoup, comme le pont du Gard.|
+FÉODALITÉ|Organisation sociale du Moyen Âge : un seigneur donne une terre (fief) à un vassal en échange de sa fidélité et de son aide militaire.|
+SERF|Paysan du Moyen Âge, attaché à la terre d'un seigneur, qui lui devait travail et redevances. Il n'était pas esclave, mais n'était pas libre de partir.|
+AGORA|Place publique des cités grecques, où l'on se réunissait pour discuter, commercer et prendre les décisions. Au figuré : lieu de débat.|
+ODYSSÉE|Poème d'Homère qui raconte le long retour d'Ulysse chez lui après la guerre de Troie. Par extension : voyage plein d'épreuves.|
+MINOTAURE|Monstre de la mythologie, mi-homme mi-taureau, enfermé dans le Labyrinthe de Crète. Thésée le tua.|
+ATLAS|Titan de la mythologie grecque qui portait le ciel sur ses épaules. Aussi : recueil de cartes, et chaîne de montagnes du Maroc.|
+CERBÈRE|Chien monstrueux à trois têtes qui gardait l'entrée des Enfers dans la mythologie grecque. Par extension : gardien intraitable.|
+KRAKEN|Monstre marin géant des légendes scandinaves, qui entraînait les navires dans les profondeurs. Il ressemble à une pieuvre colossale.|
+VOLGA|Plus long fleuve d'Europe, qui traverse la Russie et se jette dans la mer Caspienne.|
+ALGORITHME|Suite d'étapes précises permettant de résoudre un problème ou d'effectuer une tâche, comme une recette de cuisine. Les ordinateurs en exécutent en permanence.|
+PROTOCOLE|Ensemble de règles qui permettent à deux systèmes de communiquer (par exemple HTTP sur le web). Plus généralement : règles de procédure ou de politesse officielle.|
+BINAIRE|Système de numération à deux chiffres seulement, 0 et 1, qui est le langage de base des ordinateurs.|
+OCTET|Groupe de 8 bits, l'unité de base de la taille des données. Un caractère de texte occupe en général un octet.|
+PROCESSEUR|Puce qui exécute les instructions d'un ordinateur : le cerveau de la machine.|
+THÉORÈME|Énoncé mathématique démontré, c'est-à-dire prouvé à partir de règles et de vérités de départ.|Le théorème de Pythagore relie les côtés d'un triangle rectangle.
+PARALLÈLE|Se dit de deux droites qui ne se croisent jamais. Aussi : cercle imaginaire de la Terre parallèle à l'équateur, qui indique la latitude.|
+OXYDATION|Réaction chimique où un corps perd des électrons, souvent en se combinant à l'oxygène. La rouille du fer en est un exemple.|
+FUSION|Passage d'un corps de l'état solide à l'état liquide. En physique nucléaire : union de deux noyaux légers qui libère de l'énergie, comme dans le Soleil.|
+ABSURDE|Qui va contre la raison, qui n'a pas de sens. Pour Camus, l'absurde naît du décalage entre le désir de sens de l'homme et le silence du monde.|
+CHIMÈRE|Monstre de la mythologie, mélange de lion, de chèvre et de serpent. Au figuré : rêve irréalisable, illusion.|
+CRYPTE|Salle souterraine sous une église, qui sert souvent de lieu de sépulture.|
+NEF|Grande salle centrale d'une église, où se tiennent les fidèles. Ancien mot pour un grand navire.|
+CLOÎTRE|Galerie couverte qui entoure une cour intérieure, dans un monastère. Par extension : monastère.|
+ABBAYE|Monastère dirigé par un abbé ou une abbesse, où vivent des moines ou des moniales.|
+ARGOT|Langage particulier d'un groupe (voleurs, élèves, métier…), souvent codé ou imagé. Il passe parfois dans le langage courant.|
+JARGON|Langage technique propre à un métier ou à un groupe, difficile à comprendre pour les autres.|
+MAT|Aux échecs, situation où le roi est attaqué sans pouvoir échapper : la partie est gagnée. Aussi : qui n'est pas brillant, sans reflet.|
+RESPAWN|Dans un jeu vidéo, réapparition d'un joueur ou d'un monstre après sa mort.|
+NERF|Dans un jeu vidéo, diminution de la puissance d'un personnage ou d'une arme par les développeurs. Le contraire est le buff.|
+BUFF|Dans un jeu vidéo, bonus temporaire ou amélioration d'un personnage. Le contraire est le nerf.|
+GRIND|Dans un jeu vidéo, répétition d'actions longues et peu amusantes pour gagner de l'expérience ou des objets.|
+SPEEDRUN|Terminer un jeu vidéo le plus vite possible, parfois en exploitant des bugs. Les plus rapides battent des records mondiaux.|
+FRAG|Dans un jeu de tir, élimination d'un adversaire. Le mot vient de « fragmentation ».|
+CAMPER|Dans un jeu de tir, rester caché au même endroit pour surprendre les adversaires, au lieu de se déplacer.|
+SANDBOX|Type de jeu vidéo « bac à sable », où le joueur est libre d'explorer et de construire, sans objectif imposé. Minecraft en est un. En informatique : environnement isolé pour tester du code.|
+TEXTURE|Image qui recouvre la surface d'un objet 3D pour lui donner de la matière : bois, pierre, peau.|
+ÉMULATEUR|Logiciel qui imite le fonctionnement d'une autre machine, pour faire tourner ses jeux ou programmes sur un ordinateur différent.|
+LOBBY|Dans un jeu en ligne, salle d'attente où les joueurs se rassemblent avant la partie. Hors jeu : groupe de pression.|
+RAID|Dans un jeu en ligne, mission très difficile faite en grand groupe contre un puissant monstre. Autre sens : attaque militaire éclair.|
+TANK|Dans un jeu en équipe, personnage très résistant dont le rôle est d'encaisser les coups. Autre sens : char de combat.|
+LATENCE|Délai entre une action et sa réponse, en particulier la durée de transmission sur un réseau. En jeu en ligne, on parle de « lag ».|
+MELBA|Dessert à base de pêche, de glace à la vanille et de coulis de framboise. Il a été créé en l'honneur de la cantatrice Nellie Melba.|
+JAMBONNEAU|Petite pièce de porc faite d'un morceau de jarret ou d'épaule, salée ou cuite, qu'on mange à l'os.|
+ÉCUMOIRE|Grande cuillère plate et percée de trous, qui sert à retirer l'écume d'un bouillon ou à sortir des aliments d'un liquide.|
+ÉPERLAN|Petit poisson argenté de mer et d'estuaire, qu'on mange frit.|
+LAMANTIN|Gros mammifère marin herbivore, au corps rond et à la queue en forme de palette. On l'appelle aussi « vache marine ».|
+NARVAL|Baleine de l'Arctique dont le mâle porte une longue défense torsadée sur le front. Elle a inspiré la légende de la licorne de mer.|
+PLIE|Poisson plat de la Manche et de l'Atlantique, voisin de la limande, à taches orangées sur le dos.|
+TURBOT|Grand poisson plat apprécié pour sa chair fine et sa forme en losange.|
+WOMBAT|Petit marsupial d'Australie, trapu, qui creuse des terriers. Ses crottes sont cubiques.|
+AJONC|Arbuste épineux aux fleurs jaunes, très courant dans les landes en Bretagne.|
+CHARME|Arbre de nos forêts, aux feuilles dentelées et au tronc cannelé, proche du noisetier.|
+FUSAIN|Bâtonnet de charbon de bois dont on se sert pour dessiner. Aussi : arbuste.|
+ÉBOULIS|Amas de pierres et de blocs détachés d'une paroi, qui s'accumulent au pied d'une montagne.|
+POLDER|Terre gagnée sur la mer ou sur un lac, protégée par des digues et asséchée. Typique des Pays-Bas.|
+TOURBIÈRE|Zone humide où s'accumulent des plantes mortes qui forment de la tourbe, un combustible.|
+TARENTULE|Grosse araignée velue. Le nom désigne soit une araignée d'Europe du Sud (la lycose), soit les mygales américaines.|
+TRITON|Petit amphibien à queue, proche de la salamandre, qui vit dans l'eau et sur terre. Dans la mythologie, dieu marin mi-homme mi-poisson.|
+CACHALOT|Grand cétacé à tête carrée, qui plonge très profond pour chasser les calmars. Il porte des dents sur la mâchoire inférieure.|
+SEICHE|Mollusque marin proche de la pieuvre et du calmar, doté d'un os intérieur (l'os de seiche) et qui lâche de l'encre.|
+ALPAGA|Animal des Andes proche du lama, élevé pour sa laine très douce et chaude.|
+LÉMURIEN|Petit primate, comme le lémur à queue annelée, qui vit à Madagascar.|
+SURICATE|Petit mammifère d'Afrique australe qui se tient debout pour surveiller. Il vit en colonie.|
+BELETTE|Petit carnivore au corps très allongé, au pelage roux et blanc. Il chasse les campagnols.|
+CHINCHILLA|Petit rongeur des Andes, à la fourrure extrêmement douce et dense.|
+JUMENT|Femelle du cheval.|
+OISON|Petit de l'oie.|
+LOUVETEAU|Petit du loup. Aussi : jeune scout de 8 à 11 ans.|
+TYPHON|Nom de la tempête tropicale dans l'ouest de l'océan Pacifique, équivalent de l'ouragan atlantique.|
+TRAMONTANE|Vent froid et sec du nord-ouest, qui souffle sur le Languedoc et le Roussillon.|
+SUPERNOVA|Explosion gigantesque d'une étoile en fin de vie, qui brille un temps autant qu'une galaxie entière.|
+CASSIOPÉE|Constellation en forme de W ou de M, du ciel du nord. Dans la mythologie, reine orgueilleuse d'Éthiopie.|
+TOUNDRA|Grande plaine glacée des régions polaires, où poussent seulement mousses, lichens et arbustes nains.|
+MANGROVE|Forêt d'arbres les pieds dans l'eau, le long des côtes tropicales, protégeant le littoral.|
+TRICÉRATOPS|Dinosaure herbivore à trois cornes sur la tête et à collerette osseuse.|
+HIÉROGLYPHE|Signe de l'écriture égyptienne ancienne : un dessin qui représente un son, une idée ou un objet. Champollion les a déchiffrés en 1822.|
+RICHELIEU|Cardinal de Richelieu (1585-1642), principal ministre de Louis XIII. Il renforça le pouvoir royal et fonda l'Académie française.|
+COLBERT|Ministre de Louis XIV (1619-1683), organisateur de l'économie et de la marine. Il développa les manufactures du royaume.|
+ALCALIN|Se dit des métaux très réactifs, comme le sodium, le potassium ou le lithium, et de leurs composés qui donnent des solutions basiques.|
+ANODE|Électrode positive où se produit l'oxydation, par où le courant entre dans un appareil.|
+ARGON|Gaz rare, incolore et inerte, qui représente environ 1 % de l'air. On l'utilise dans les ampoules.|
+BIOMASSE|Ensemble de la matière vivante, ou des déchets d'origine végétale ou animale, utilisée pour fabriquer de l'énergie.|
+CATHODE|Électrode négative d'un appareil, par où le courant sort.|
+CELLULOSE|Substance qui forme la paroi des cellules des plantes. C'est le principal constituant du bois, du coton et du papier.|
+COBALT|Métal bleuté de numéro 27, utilisé dans les batteries, les alliages et le bleu de cobalt, pigment.|
+ÉBULLITION|Passage d'un liquide à l'état de vapeur, avec des bulles dans toute sa masse. L'eau y arrive à 100 °C au niveau de la mer.|
+ÉLECTRODE|Pièce conductrice qui amène ou recueille du courant dans un liquide, un gaz ou une pile.|
+ÉMULSION|Mélange de deux liquides qui ne se mélangent pas naturellement, comme l'huile et le vinaigre, avec de fines gouttelettes de l'un dans l'autre. La mayonnaise en est une.|
+FERMENT|Micro-organisme (levure, bactérie) ou substance qui provoque une fermentation, comme celle du vin ou du pain.|
+FLUOR|Gaz très réactif (numéro 9) utilisé dans les dentifrices pour renforcer l'émail des dents.|
+HÉMOGLOBINE|Protéine rouge des globules rouges qui transporte l'oxygène dans le sang.|
+HYDRAULIQUE|Qui fonctionne grâce à la pression d'un liquide, comme un frein de voiture ou un vérin. Aussi : science qui étudie l'écoulement de l'eau.|
+INERTIE|Tendance d'un corps à garder son mouvement ou son repos. Au figuré : manque de réaction.|
+IODE|Élément chimique de numéro 53, indispensable à la thyroïde. Sa teinture sert d'antiseptique.|
+KELVIN|Unité de température du système international. 0 kelvin est le zéro absolu, soit −273,15 °C.|
+PHOSPHORE|Élément chimique de numéro 15, indispensable aux os et à l'ADN. Il entre dans la fabrication des allumettes et des engrais.|
+POTASSIUM|Métal très réactif de numéro 19, essentiel au fonctionnement du corps. Les bananes en contiennent.|
+RADIUM|Métal radioactif de numéro 88, découvert par Pierre et Marie Curie en 1898. Utilisé autrefois en peinture lumineuse et en médecine.|
+RÉFRACTION|Changement de direction d'un rayon de lumière quand il passe d'un milieu à un autre, comme de l'air à l'eau. C'est pourquoi une paille semble brisée dans un verre.|
+SALINITÉ|Teneur en sel de l'eau. Celle de l'océan est en moyenne de 35 grammes par litre.|
+SÉDIMENT|Dépôt de particules (sable, boue, débris) laissé par l'eau, le vent ou la glace, qui forme peu à peu des roches.|
+VISCOSITÉ|Résistance d'un liquide à l'écoulement. Le miel est plus visqueux que l'eau.|
+ABSCISSE|Coordonnée horizontale d'un point, lue sur l'axe des x.|
+COEFFICIENT|Nombre qui multiplie une grandeur dans une expression ou une équation. À l'école : poids d'une note dans la moyenne.|Dans 3x, le coefficient est 3.
+INTÉGRALE|En mathématiques, outil de calcul qui mesure l'aire sous une courbe. Au sens courant, ensemble complet d'une œuvre.|
+MATRICE|Tableau de nombres rangés en lignes et en colonnes, utilisé pour calculer en mathématiques et en informatique. Aussi : moule d'où l'on tire des copies.|
+MÉDIANE|Valeur qui partage une série de nombres en deux moitiés égales. En géométrie : droite qui joint un sommet au milieu du côté opposé.|
+ORDONNÉE|Coordonnée verticale d'un point, lue sur l'axe des y.|
+PYTHAGORE|Mathématicien grec du VIe siècle av. J.-C., à qui l'on attribue le théorème qui relie les côtés d'un triangle rectangle.|
+ALTIMÈTRE|Instrument qui mesure l'altitude, par exemple dans un avion ou une montre de randonnée.|
+MÉTALLURGIE|Science et industrie qui extraient les métaux de leurs minerais et les travaillent.|
+PONTON|Plateforme flottante ou jetée de bois où accostent les bateaux. Autrefois, vieux navire servant de prison.|
+ROULEMENT|Pièce mécanique à billes ou rouleaux qui permet à un axe de tourner avec peu de frottement. Aussi : alternance entre des personnes.|

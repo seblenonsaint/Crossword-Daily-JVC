@@ -1,0 +1,226 @@
+CHAT|Petit félin domestique, qui ronronne, chasse les souris et s'étire au soleil. Son petit est le chaton.|
+CHIEN|Animal domestique qui aboie, descendant du loup. On l'appelle « le meilleur ami de l'homme ». Il existe des centaines de races.|
+LUNE|Seul satellite naturel de la Terre. Elle met environ un mois à tourner autour de nous et change d'aspect selon les phases.|
+SOLEIL|Étoile au centre de notre système solaire, qui nous donne lumière et chaleur. Aussi : fleur de tournesol, ou l'astre du jour.|
+MER|Grande étendue d'eau salée, plus petite qu'un océan : la Méditerranée, la mer du Nord.|
+LAC|Étendue d'eau douce entourée de terre, plus grande qu'un étang : le lac Léman, le lac d'Annecy.|
+PLAGE|Bande de sable ou de galets au bord de la mer, où l'on se baigne et se détend.|
+PLUIE|Eau qui tombe du ciel en gouttes quand les nuages sont chargés.|
+NEIGE|Eau gelée qui tombe en flocons blancs quand il fait très froid.|
+VENT|Mouvement de l'air, qu'on sent sur la peau. Il peut être doux (brise) ou violent (tempête).|
+ARBRE|Grand végétal avec un tronc, des branches et des feuilles ou des aiguilles. Il peut vivre des centaines d'années.|
+FLEUR|Partie colorée d'une plante, qui devient fruit après la fécondation. On en offre en bouquet.|
+ROSE|Fleur parfumée du rosier, à épines sur la tige. Aussi : couleur entre le rouge et le blanc.|
+POMME|Fruit rond du pommier, vert, jaune ou rouge, croquant et sucré. Aussi : forme de sa tarte.|
+POIRE|Fruit du poirier, en forme de cloche, à chair fondante et juteuse.|
+CITRON|Agrume jaune, très acide, riche en vitamine C. Aussi : couleur jaune vif.|
+ORANGE|Agrume rond à peau orangée, sucré et juteux, dont on fait du jus. Aussi : la couleur entre le rouge et le jaune.|
+TABLE|Meuble formé d'un plateau sur des pieds, pour manger, travailler ou poser des objets. Aussi : tableau (table de multiplication).|
+CHAISE|Siège à dossier et sans accoudoirs, pour une personne.|
+PORTE|Panneau mobile qui ferme une ouverture : de maison, de pièce ou de voiture.|
+MAISON|Bâtiment où l'on habite. Aussi : foyer, famille, ou entreprise (maison d'édition).|
+TOIT|Partie haute d'un bâtiment, qui le couvre et protège de la pluie : tuiles, ardoises, terrasse. Aussi : habitation (avoir un toit).|
+MUR|Paroi verticale en pierre, briques ou béton, qui forme ou sépare des pièces ou entoure un terrain.|
+LIVRE|Ensemble de feuilles imprimées et reliées, qu'on lit. Aussi : ancienne monnaie (livre sterling).|
+STYLO|Instrument pour écrire avec de l'encre, à bille ou à plume. Abrégé de « stylographe ».|
+ÉCOLE|Lieu où les enfants apprennent à lire, à écrire et à compter. Aussi : courant artistique (école impressionniste).|
+JOUR|Durée de 24 heures, temps que met la Terre pour tourner sur elle-même. Aussi : période de lumière (le jour se lève).|
+NUIT|Période d'obscurité entre le coucher et le lever du soleil.|
+MATIN|Début de la journée, de l'aube jusqu'à midi.|
+SOIR|Fin de la journée, à la tombée de la nuit.|
+HIVER|Saison la plus froide de l'année, de décembre à mars dans l'hémisphère nord : neige, jours courts.|
+ÉTÉ|Saison la plus chaude, de juin à septembre : jours longs et vacances.|
+ROUTE|Voie aménagée pour les véhicules, qui relie des lieux. Aussi : itinéraire, direction.|
+TRAIN|Véhicule sur rails composé de wagons tirés par une locomotive. Le TGV est un train à grande vitesse.|
+AVION|Appareil à ailes et à moteur qui vole dans les airs et transporte des passagers ou du fret.|
+VÉLO|Véhicule à deux roues qu'on fait avancer en pédalant. Abrégé de « vélocipède ».|
+BATEAU|Véhicule qui flotte et navigue sur l'eau : voilier, ferry, péniche.|
+VILLE|Grande agglomération d'habitants, plus importante qu'un village, avec des rues, des commerces et des services.|
+RUE|Voie bordée de maisons dans une ville ou un village.|
+AMI|Personne à qui l'on est attaché par l'amitié, avec qui on partage des moments et des secrets. Au féminin : amie.|
+FAMILLE|Ensemble des parents et des enfants, et de leurs proches. Aussi : groupe d'espèces proches en biologie.|
+ENFANT|Jeune être humain entre la naissance et l'adolescence. Aussi : fils ou fille de quelqu'un, à tout âge.|
+FRÈRE|Garçon qui a les mêmes parents qu'un autre enfant. Aussi : moine, ou ami proche.|
+SOEUR|Fille qui a les mêmes parents qu'un autre enfant. Aussi : religieuse.|
+JEU|Activité qu'on pratique pour s'amuser, seul ou à plusieurs : jeu de société, jeu vidéo. Aussi : ensemble de cartes à jouer.|
+RIRE|Exprimer sa gaieté par des sons et des mouvements du visage. Aussi : nom, le fait de rire.|
+JOIE|Sentiment vif de bonheur et de plaisir, qu'on exprime par le sourire ou le rire.|
+PEUR|Émotion ressentie devant un danger, réel ou imaginé. Elle fait battre le cœur plus vite.|
+MAIN|Extrémité du bras, avec cinq doigts, qui sert à toucher, tenir, saisir.|
+PIED|Extrémité de la jambe, sur laquelle on marche. Aussi : unité de longueur ancienne, base d'un meuble.|
+TÊTE|Partie supérieure du corps, qui contient le cerveau, les yeux, le nez et la bouche. Aussi : début d'une file.|
+OEIL|Organe de la vue. Au pluriel, « yeux ». On a deux yeux, chacun avec une pupille, un iris et une rétine.|
+NEZ|Organe de l'odorat, au milieu du visage, aussi utilisé pour respirer.|
+BOUCHE|Ouverture du visage, avec les dents et la langue, qui sert à manger, parler et respirer.|
+COEUR|Organe musculaire qui pompe le sang dans tout le corps en battant. Aussi : siège des sentiments, ou symbole de l'amour.|
+BLEU|Couleur du ciel par temps clair et de la mer. Aussi : hématome (avoir un bleu).|
+ROUGE|Couleur du sang, de la tomate mûre et du feu tricolore qui impose l'arrêt.|
+VERT|Couleur de l'herbe et des feuilles. Aussi : écologique, ou pas mûr.|
+BLANC|Couleur de la neige et du lait. Aussi : espace vide dans un texte.|
+NOIR|Couleur de la nuit ou de l'encre, absence de lumière.|
+GRIS|Couleur entre le blanc et le noir, comme la cendre ou les nuages d'orage.|
+LION|Grand félin d'Afrique au pelage fauve dont le mâle porte une crinière. Il est appelé « roi des animaux ».|
+TIGRE|Grand félin d'Asie au pelage orange rayé de noir. Le plus gros des félins.|
+LOUP|Animal sauvage proche du chien, qui vit en meute dans les forêts et hurle à la lune.|
+OURS|Gros mammifère à fourrure épaisse, qui marche sur toute la plante des pieds (plantigrade) et hiberne l'hiver.|
+CHEVAL|Grand animal à crinière et à sabots, domestiqué depuis longtemps pour monter, tirer et courser. Sa femelle est la jument.|
+VACHE|Femelle du taureau, grand animal de ferme qui donne du lait et de la viande. Son petit est le veau.|
+MOUTON|Animal de ferme à toison épaisse, élevé pour sa laine, sa viande et son lait. La femelle est la brebis, le petit l'agneau.|
+POULE|Oiseau de basse-cour, femelle du coq, qui pond des œufs. Son petit est le poussin.|
+CANARD|Oiseau à bec plat et à pattes palmées, qui nage et cancane. Aussi : fausse nouvelle, ou morceau de sucre trempé.|
+LAPIN|Petit mammifère à longues oreilles et à courte queue, qui creuse des terriers. Il aime les carottes.|
+SOURIS|Petit rongeur gris à longue queue, qui grignote. Aussi : petit boîtier relié à l'ordinateur qu'on déplace pour bouger le curseur.|
+SINGE|Mammifère proche de l'homme, aux mains agiles, qui vit souvent dans les arbres : chimpanzé, macaque, babouin.|
+GIRAFE|Animal d'Afrique au cou très long, le plus grand animal terrestre, qui mange les feuilles des acacias.|
+ÉLÉPHANT|Plus gros animal terrestre, à grandes oreilles, longues défenses et trompe, qui vit en troupeau.|
+POISSON|Animal vertébré qui vit dans l'eau, respire par des branchies et nage grâce à ses nageoires. Aussi : signe du zodiaque.|
+ABEILLE|Insecte à rayures qui butine les fleurs, fabrique du miel et de la cire, et vit dans une ruche.|
+SERPENT|Reptile sans pattes, au corps long qui rampe. Certains sont venimeux. Aussi : symbole du diable dans la Bible.|
+TORTUE|Reptile à carapace, lent, qui vit sur terre ou dans l'eau. Elle gagne la course contre le lièvre.|
+DRAGON|Monstre fantastique ailé, qui crache du feu et garde un trésor dans les légendes. En Chine, c'est un symbole de chance.|
+BRAS|Membre du corps qui va de l'épaule à la main, avec le coude au milieu.|
+JAMBE|Membre du corps qui porte le poids du corps et sert à marcher, de la hanche au pied.|
+DENT|Organe dur dans la bouche, qui sert à mordre et à mâcher. L'adulte en a 32.|
+LANGUE|Organe mobile de la bouche, qui sert à goûter, avaler et parler. Aussi : système de mots d'un peuple (français, anglais).|
+OREILLE|Organe de l'ouïe, de chaque côté de la tête. La partie externe, le pavillon, capte les sons.|
+PAIN|Aliment de base fait de farine, d'eau, de sel et de levure, cuit au four : baguette, pain de campagne.|
+FROMAGE|Aliment fait de lait caillé, comme le camembert, le brie ou l'emmental. La France en compte plus de mille.|
+LAIT|Liquide blanc produit par les mammifères pour nourrir leurs petits. On boit surtout celui de la vache.|
+OEUF|Ovale protégé par une coquille, pondu par les oiseaux. Celui de la poule se mange : au plat, à la coque, en omelette.|
+SUCRE|Substance douce qui sert à sucrer les aliments. Elle vient de la canne à sucre ou de la betterave.|
+SEL|Substance blanche qui relève le goût des aliments. On l'extrait de la mer ou de mines. Sa formule chimique est NaCl.|
+CAFÉ|Boisson chaude, amère, tirée de graines torréfiées du caféier. Aussi : lieu où l'on boit.|
+GÂTEAU|Pâtisserie sucrée, cuite au four, qu'on mange en dessert ou pour un anniversaire.|
+BONBON|Petite friandise sucrée, dure, molle ou gélifiée, qu'on suce ou croque.|
+SOUPE|Plat liquide chaud, fait de légumes, de viande ou de poisson cuits dans de l'eau ou du bouillon.|
+FRAISE|Petit fruit rouge et sucré, parfumé, dont les graines sont à l'extérieur. Pousse au printemps.|
+BANANE|Fruit jaune et allongé, à peau épaisse, riche en potassium, qui pousse en régimes sur les bananiers.|
+EAU|Liquide transparent, sans goût, indispensable à la vie, qui compose notre corps à 60 %. Sa formule est H2O.|
+LIT|Meuble où l'on dort, composé d'un sommier, d'un matelas et de draps. Aussi : fond d'un cours d'eau.|
+LAMPE|Appareil qui éclaire, à ampoule, électrique ou à pétrole.|
+CLÉ|Petit objet métallique qui permet d'ouvrir ou de fermer une serrure. Aussi : solution (clé d'un mystère), ou signe musical.|
+BALAI|Instrument à manche avec des brins, pour nettoyer le sol en poussant la poussière. Dans les contes, c'est le moyen de transport des sorcières.|
+VALISE|Grand bagage rectangulaire à poignée, où l'on range ses vêtements pour un voyage.|
+SAC|Contenant souple en tissu, en papier ou en plastique, avec ou sans anses, pour transporter ou ranger des choses.|
+CHAPEAU|Coiffure avec ou sans bord, qu'on met sur la tête. Au figuré : « Chapeau ! » : bravo.|
+ROBE|Vêtement féminin d'une seule pièce, qui couvre le haut du corps et les jambes. Aussi : pelage d'un animal, ou couleur d'un vin.|
+VOITURE|Véhicule à moteur à quatre roues pour transporter quelques personnes. Aussi : wagon de train.|
+CAMION|Gros véhicule à moteur pour transporter des marchandises lourdes.|
+MOTO|Véhicule à deux roues et à moteur, qu'on enfourche, plus gros qu'un scooter. Abréviation de « motocyclette ».|
+BUS|Grand véhicule à moteur qui transporte de nombreux passagers sur une ligne régulière en ville. Abréviation d'autobus.|
+TAXI|Voiture avec chauffeur qu'on paie à la course, pour aller d'un lieu à un autre.|
+ÉGLISE|Édifice où les chrétiens se réunissent pour prier et célébrer le culte. Aussi : l'ensemble des chrétiens.|
+ROI|Homme qui dirige un royaume à vie, par héritage. Aux échecs, pièce principale qu'il faut protéger. Aussi : carte (le roi de cœur).|
+REINE|Épouse du roi, ou femme qui gouverne seule un royaume. Aux échecs, pièce la plus puissante.|
+FOOTBALL|Sport où deux équipes de onze joueurs s'affrontent avec un ballon rond qu'on frappe du pied, pour marquer des buts. Sport le plus populaire du monde.|
+TENNIS|Sport de raquette où deux joueurs ou deux paires s'envoient une balle par-dessus un filet. Roland-Garros est le grand tournoi français.|
+BALLON|Grosse balle gonflée d'air, pour jouer (foot, basket, volley). Aussi : montgolfière, verre à vin rond.|
+CONSOLE|Appareil qu'on branche sur la télévision pour jouer à des jeux vidéo : PlayStation, Xbox, Switch. Aussi : petit meuble.|
+PARIS|Capitale de la France, sur la Seine, avec la tour Eiffel, le Louvre et Notre-Dame. Aussi : prénom d'un héros grec.|
+FRANCE|Pays d'Europe de l'Ouest dont la capitale est Paris, et dont l'hymne est la Marseillaise.|
+AMOUR|Sentiment profond d'affection et d'attachement pour quelqu'un. Aussi : passion pour quelque chose.|
+CASSEROLE|Ustensile de cuisine rond, profond, à manche (la queue), pour cuire des aliments dans l'eau ou une sauce.|
+COUSSIN|Petit sac rembourré qu'on pose sur un siège ou un lit pour s'appuyer ou décorer.|
+DOUCHE|Jet d'eau qu'on prend pour se laver, ou installation qui le produit. Au figuré : douche froide : déception.|
+FAUTEUIL|Siège confortable à dossier et accoudoirs. Aussi : place de théâtre, ou poste de député.|
+FRIGO|Abréviation familière de « réfrigérateur » : appareil qui conserve les aliments au frais.|
+PANIER|Contenant souple, souvent en osier, à anse, pour transporter des provisions. Au basket, filet à travers lequel on marque.|
+POUBELLE|Récipient où l'on jette les déchets. Du nom d'Eugène Poubelle, préfet de Paris qui l'a imposée en 1884.|
+ROBINET|Dispositif qui ouvre ou ferme l'arrivée d'un liquide dans un tuyau : eau, gaz.|
+SERVIETTE|Linge pour s'essuyer les mains, le corps ou la bouche à table. Aussi : sac à documents.|
+TASSE|Petit récipient avec une anse, pour boire des liquides chauds comme le café, le thé ou le chocolat.|
+BOTTE|Chaussure montante qui couvre le pied et la jambe, souvent en caoutchouc ou en cuir. Aussi : paquet de fleurs ou de légumes.|
+BOUTON|Petite pièce ronde qui sert à fermer un vêtement. Aussi : bouton d'acné, de fleur, ou commande sur un appareil.|
+CASQUETTE|Coiffure à visière, en tissu souple, pour se protéger du soleil.|
+CEINTURE|Bande de cuir ou de tissu qu'on serre à la taille. Au judo, bande colorée qui indique le niveau.|
+CHAUSSETTE|Vêtement qui couvre le pied et le bas de la jambe, porté dans les chaussures.|
+JUPE|Vêtement féminin qui couvre le corps de la taille aux jambes, sans les séparer.|
+PULL|Vêtement tricoté chaud à manches, qu'on enfile par la tête. Abrégé de « pull-over ».|
+PYJAMA|Tenue de nuit composée d'une veste et d'un pantalon. Le mot vient de l'hindi.|
+VESTE|Vêtement à manches, qui s'ouvre sur le devant, porté sur une chemise ou un pull. Aussi : échec (prendre une veste).|
+BAGUETTE|Pain long et fin, de forme allongée, emblème de la France. Aussi : petit bâton (baguette magique, de chef d'orchestre) ou baguettes asiatiques.|
+BISCUIT|Gâteau sec, croquant, qui se conserve. Aussi : porcelaine non vernissée.|
+CROISSANT|Viennoiserie feuilletée en forme de croissant de lune, au beurre. Aussi : forme de la lune à son début.|
+FARINE|Poudre fine obtenue en moulant des céréales, surtout le blé, pour faire du pain, des gâteaux et des pâtes.|
+OMELETTE|Plat d'œufs battus et cuits à la poêle, nature ou garnie de fromage, de jambon, de champignons.|
+SANDWICH|Garniture glissée entre deux tranches de pain ou dans une baguette. Le nom vient du comte de Sandwich.|
+SARDINE|Petit poisson de mer argenté, qu'on mange grillé ou en conserve dans une boîte d'huile.|
+SPAGHETTI|Pâtes italiennes longues, fines et rondes, qu'on mange avec de la sauce tomate ou bolognaise. Signifie « petites ficelles ».|
+YAOURT|Lait fermenté épais et acidulé, nature ou aux fruits, qu'on mange à la cuillère. On dit aussi « yogourt ».|
+ABRICOT|Fruit orangé à noyau et à peau veloutée, qui mûrit en été.|
+BOISSON|Liquide qu'on avale pour se désaltérer : eau, jus, soda, thé, vin.|
+BONNET|Coiffure de laine ou de tissu qui couvre la tête et parfois les oreilles, contre le froid. Aussi : partie d'un soutien-gorge.|
+CHIPS|Fines rondelles de pomme de terre frites et salées, qu'on grignote. Mot anglais qui signifie « copeaux ».|
+CONFITURE|Fruits cuits avec du sucre, qu'on étale sur le pain ou les tartines.|
+CRÈME|Partie grasse du lait. Aussi : dessert, produit de soin pour la peau, ou le meilleur (la crème de la crème).|
+DÎNER|Repas du soir. Au Québec et en Belgique, c'est le repas de midi. Aussi : verbe : prendre ce repas.|
+HAMBURGER|Sandwich composé d'un pain rond et d'un steak haché, avec salade, fromage et sauce.|
+MANDARINE|Petit agrume proche de l'orange, à peau fine facile à éplucher, au goût sucré.|
+NOUILLE|Pâte alimentaire en rubans ou en fils, très courante en Asie. Familier : personne molle ou peu dégourdie.|
+OLIVE|Petit fruit vert ou noir de l'olivier, dont on tire l'huile. On la mange à l'apéritif.|
+PIZZA|Galette ronde de pâte garnie de tomate, de fromage et d'autres ingrédients, cuite au four. Plat italien, né à Naples.|
+CREVETTE|Petit crustacé marin à longues antennes, rose une fois cuit. Se mange en cocktail ou en salade.|
+KETCHUP|Sauce rouge à base de tomate et de vinaigre, qu'on met sur les frites et les hamburgers.|
+SHAMPOOING|Produit liquide qui lave les cheveux et le cuir chevelu. Le mot vient de l'hindi.|
+RIDEAUX|Pièces de tissu suspendues devant une fenêtre pour cacher ou filtrer la lumière. Pluriel de rideau.|
+AMPOULE|Globe de verre contenant un filament qui éclaire quand on y fait passer l'électricité. Aussi : cloque sur la peau, ou petit flacon.|
+PELLE|Outil à manche et à plateau, pour creuser et déplacer de la terre, du sable ou de la neige. Aussi : engin de chantier.|
+ÉCHELLE|Escalier portatif de barreaux, pour monter plus haut. Aussi : rapport entre une carte et la réalité.|
+VIS|Petite tige métallique filetée en spirale, qu'on enfonce en la tournant avec un tournevis.|
+COLLE|Substance qui sert à faire tenir deux choses ensemble. Familier : question difficile ou retenue à l'école.|
+VÊTEMENT|Habit qu'on porte pour couvrir et protéger son corps : pantalon, chemise, manteau.|
+GANT|Vêtement qui couvre la main, avec un compartiment pour chaque doigt, contre le froid ou pour protéger.|
+BILLET|Titre qui donne droit de voyager ou d'entrer (billet de train, de cinéma). Aussi : papier-monnaie, ou court message.|
+AUTOBUS|Grand véhicule à moteur pour transporter des passagers en ville, sur une ligne régulière. On dit plutôt « bus ».|
+FREIN|Dispositif qui permet de ralentir ou d'arrêter un véhicule. Au figuré : ce qui retient.|
+FEU ROUGE|Signal lumineux qui impose l'arrêt aux véhicules, à un carrefour. S'il est vert, on passe ; s'il est orange, on ralentit.|
+AUTOROUTE|Route rapide à plusieurs voies, sans croisement ni feu, souvent à péage.|
+DENTISTE|Médecin qui soigne les dents : caries, détartrage, appareils.|
+GENDARME|Policier de la gendarmerie, qui dépend de l'armée et patrouille surtout hors des grandes villes. Aussi : dit d'un agent de police en général.|
+COIFFEUR|Professionnel qui coupe, lave et coiffe les cheveux.|
+PÊCHEUR|Personne qui pêche des poissons, par métier ou par loisir, en mer ou en rivière.|
+PROFESSEUR|Personne qui enseigne une matière à des élèves ou à des étudiants.|
+ÉTUDIANT|Personne qui suit des études supérieures à l'université ou en école.|
+CAHIER|Assemblage de feuilles reliées dans une couverture, pour écrire ou dessiner, surtout à l'école.|
+GOMME|Petit objet en caoutchouc qui sert à effacer les traces de crayon. Aussi : matière gluante extraite des arbres.|
+POUPÉE|Jouet qui représente une petite figure humaine, qu'on habille et dont on s'occupe.|
+PUZZLE|Jeu composé de nombreuses pièces découpées qu'on assemble pour reconstituer une image. Mot anglais.|
+ÉCHECS|Jeu de société à deux joueurs sur un damier de 64 cases, avec 16 pièces chacun, dont le roi à protéger du « mat ».|
+MOUETTE|Oiseau de mer blanc et gris, au cri strident, qui suit les bateaux de pêche. Proche du goéland.|
+PANDA|Gros ours noir et blanc de Chine, qui mange du bambou. Espèce protégée, emblème du WWF.|
+PIGEON|Oiseau de ville au plumage gris, qui roucoule et picore. Aussi : personne qui se fait duper.|
+AGNEAU|Petit de la brebis, jusqu'à un an. Sa viande se mange à Pâques.|
+ÂNE|Animal proche du cheval, plus petit, aux longues oreilles, réputé têtu, qui brait. Familier : personne bête.|
+POUSSIN|Petit de la poule, qui sort de l'œuf couvert de duvet jaune. Aussi : jeune sportif de 6 à 9 ans.|
+PILE|Source portative d'électricité qui fait fonctionner une télécommande ou une lampe. Aussi : côté d'une pièce, ou tas.|
+ADDITION|Opération qui consiste à réunir des nombres pour en trouver le total. Aussi : note à payer au restaurant.|
+TRIANGLE|Figure plane à trois côtés et trois angles. Aussi : instrument de musique en métal qu'on frappe.|
+ASCENSEUR|Cabine qui monte et descend dans un immeuble pour éviter l'escalier.|
+MONNAIE|Argent sous forme de pièces ou de billets, qui sert à payer. Aussi : ce qu'on rend après paiement.|
+SALAIRE|Somme d'argent qu'un employé reçoit en échange de son travail, souvent chaque mois.|
+CONTRAT|Accord écrit entre deux ou plusieurs personnes qui s'engagent à respecter des conditions.|
+VOTE|Expression d'un choix lors d'une élection ou d'une décision, avec un bulletin ou à main levée.|
+LONDRES|Capitale du Royaume-Uni, sur la Tamise, avec Big Ben, Tower Bridge et le palais de Buckingham.|
+MADRID|Capitale de l'Espagne, au centre du pays, célèbre pour le musée du Prado et son club de football, le Real.|
+TOKYO|Capitale du Japon, l'une des plus grandes villes du monde, entre tradition et haute technologie.|
+CANNES|Ville de la Côte d'Azur, célèbre pour son festival de cinéma, avec la Palme d'or, chaque mois de mai.|
+CUBA|Île des Caraïbes dont la capitale est La Havane, célèbre pour ses vieilles voitures, son cigare et sa musique.|
+THÉÂTRE|Art de représenter une histoire sur scène avec des acteurs devant un public. Aussi : lieu où l'on joue des pièces.|
+ACTRICE|Femme qui joue un rôle dans une pièce, un film ou une série. L'équivalent masculin est « acteur ».|
+JOURNAL|Publication quotidienne d'informations, ou cahier où l'on note ses pensées chaque jour. Aussi : actualités télévisées.|
+ENCRE|Liquide coloré qui sert à écrire ou à imprimer. La seiche et la pieuvre en rejettent une noire.|
+TINTIN|Jeune reporter belge à la houppe blonde, héros de bandes dessinées d'Hergé, accompagné de son chien Milou.|
+ASTÉRIX|Petit guerrier gaulois à moustaches, héros de BD de Goscinny et Uderzo, qui résiste aux Romains grâce à une potion magique.|
+OBÉLIX|Gaulois très fort, ami d'Astérix, tailleur et livreur de menhirs, qui est tombé dans la marmite de potion quand il était petit.|
+TOILE|Tissu solide qu'on tisse. Aussi : tableau peint sur ce tissu, tissage de l'araignée, ou réseau (la Toile, internet).|
+LOUVRE|Plus grand musée d'art du monde, à Paris, ancien palais des rois de France, où l'on voit la Joconde. Sa pyramide de verre date de 1989.|
+AUJOURD'HUI|Le jour présent, celui où l'on est. Mot composé de « au jour d'hui », ancien « hui » signifiant « ce jour ».|
+RENDEZ-VOUS|Rencontre convenue à l'avance entre deux ou plusieurs personnes, à une heure et un lieu précis.|
+MOT DE PASSE|Suite secrète de caractères qui permet d'accéder à un compte ou à un appareil. Il vaut mieux qu'il soit long et unique.|
+CAFÉ NOIR|Café servi sans lait ni crème, juste avec ou sans sucre.|
+SALLE DE BAIN|Pièce de la maison où l'on fait sa toilette, avec baignoire ou douche et lavabo.|
+WEEK-END|Fin de semaine : le samedi et le dimanche, jours de repos pour beaucoup. Mot anglais qui signifie « fin de semaine ».|
+SAC À DOS|Sac qui se porte sur les deux épaules, pour les randonnées ou l'école.|
+TOUR EIFFEL|Tour de métal de 330 m, construite à Paris pour l'Exposition universelle de 1889 par Gustave Eiffel. Symbole de la capitale.|
+TOUT DE SUITE|Immédiatement, sans attendre. « J'arrive tout de suite ».|
+VERRE DE VIN|Quantité de vin qu'on sert dans un verre, souvent 12 cl. « Ballon » : verre à vin rond.|

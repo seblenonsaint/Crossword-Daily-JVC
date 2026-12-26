@@ -1,0 +1,210 @@
+RUSSIE|The largest country in the world, across Europe and Asia. Capital: Moscow. Russia.|
+MAROC|A North African country, west of Algeria, known for Marrakech and Casablanca. Capital: Rabat. Morocco.|
+ALGÉRIE|A North African country, the largest in Africa by area. Its capital is Algiers, whose old quarter is the Casbah. Algeria.|
+AUSTRALIE|A country-continent in the southern hemisphere, famous for its kangaroos, its koalas and the Sydney Opera House. Capital: Canberra. Australia.|
+DÉMOCRATIE|A political system where power belongs to the people, who choose their leaders by voting. The word comes from Greek "demos" (people) and "kratos" (power). Democracy.|
+NOOB|In online gaming slang, a clumsy beginner. It can be an insult or just a fact. It comes from English "newbie".|
+LAG|The delay between a player's action and the game's answer in an online game, caused by a slow connection.|
+BALAYETTE|A small brush with a short handle, used with a dustpan to pick up dust. Also: a judo move that trips the opponent.|
+BASSINE|A large, round, shallow basin, for washing or cooking (jam).|
+BIBELOT|A small decorative object put on a piece of furniture, not worth much.|
+CHANDELIER|A holder with several arms for candles. Also: a candle maker.|
+CHARNIÈRE|A metal part with two joined sections, which lets a door or a lid turn. Figuratively: a time of change. A hinge.|
+DÉTERGENT|A product that removes dirt, like laundry powder or washing-up liquid.|
+LITERIE|Everything that makes up a bed: base, mattress, sheets, duvets, pillows. Bedding.|
+LOCATAIRE|A person who rents a home and pays rent to the owner. A tenant.|
+MOQUETTE|A floor covering of thick cloth fixed over the whole surface of a room. A carpet.|
+PLAID|A large checked wool blanket, of Scottish origin, to cover yourself on a sofa or while travelling.|
+PLANCHER|The floor of a room made of wooden boards. Also: a minimum level of a figure.|
+RONDELLE|A small thin disc of metal, vegetable or sausage, or a hockey puck. Also: a flat part placed under a nut. A washer, or a slice.|
+VÉRANDA|A glass room built against a house, to enjoy the light.|
+VERROU|A fastening made of a metal rod that slides into a catch to lock a door. A bolt.|
+VESTIAIRE|A place where you leave your coat or things (theatre, pool, stadium). A cloakroom.|
+ANORAK|A warm, waterproof jacket with a hood, originally an Inuit garment.|
+BRETELLE|An elastic strap over the shoulders that holds up trousers. Also: a road section that links two roads.|
+IMPERMÉABLE|Not letting water through. Also the name of a coat for rain. A raincoat.|
+MOUFLE|A thick glove whose four fingers are together in one compartment, with the thumb apart. A mitten.|
+PEIGNOIR|A long, absorbent garment you put on after a bath or shower. A bathrobe.|
+SURVÊTEMENT|A comfortable sports outfit (jacket and trousers) in soft fabric. A tracksuit.|
+CÉLERI|A vegetable whose stalks (celery) or root (celeriac) are eaten, with an aniseed taste.|
+GINGEMBRE|A thick root with a hot, lemony taste, used in cooking, in tea and in gingerbread. Ginger.|
+MARMELADE|A citrus jam, like orange, with pieces of fruit or peel. Or a very cooked fruit compote.|
+PASTÈQUE|A big summer fruit with green skin and juicy red flesh full of black seeds. A watermelon.|
+POTIRON|A big orange autumn squash, used for soups and velouté. The Halloween pumpkin is close.|
+ROMARIN|A scented herb of the south, with narrow, fragrant leaves, which flavours meat and grilled vegetables. Rosemary.|
+TRUFFE|A mushroom that grows underground, much sought after and very expensive, with a strong smell. Also: a chocolate sweet. A truffle.|
+VINAIGRETTE|A cold sauce of oil, vinegar, salt and mustard, to dress raw vegetables and salads.|
+ARTICHAUT|A vegetable of which you eat the base of the scaly leaves and the tender heart, which is the unopened flower of a thistle. An artichoke.|
+ASPERGE|A vegetable shaped like a long stem with a tip, white, green or purple, eaten in spring. Asparagus.|
+BANQUET|A big meal for a party or ceremony, with many guests.|
+BOUCLE|A ring to fasten a belt or shoes. Also: a curl of hair, or a curve closed on itself. A buckle, or a loop.|
+BROCHETTE|A small stick on which you thread pieces of meat or vegetables to grill them. A skewer.|
+CHANTILLY|Sweetened whipped cream, which tops cakes and strawberries. Also a town in the Oise, famous for its castle.|
+CHORIZO|A Spanish sausage spiced with paprika, orange-red.|
+CORNICHON|A small cucumber kept in vinegar, eaten with cold meats or raclette. A gherkin.|
+CRUDITÉ|A raw vegetable eaten as a starter, like grated carrot or cucumber. Also: the raw or coarse nature of a remark.|
+ÉCHALOTE|A small bulb with a mild taste, finer than onion, often used in sauces and dressings. A shallot.|
+ESPRESSO|A short, strong Italian coffee, made by forcing hot water under pressure through ground coffee.|
+GRATIN|A dish covered with a golden crust in the oven, of cheese or breadcrumbs. "Le gratin" means the elite.|
+GRILLADE|Meat or fish cooked on embers or on a grill.|
+GUIMAUVE|A soft white or pink sweet made of sugar and egg white. Originally, a plant whose root was used to make it. Marshmallow.|
+MIRABELLE|A small, sweet yellow plum from Lorraine, used for jam and a brandy.|
+MUESLI|A mix of cereal flakes, dried fruit and seeds, eaten at breakfast with milk or yoghurt. Of Swiss origin.|
+PANCAKE|A thick American-style crêpe, eaten at breakfast with maple syrup.|
+POMMADE|A thick, greasy preparation put on the skin to treat it. "Passer de la pommade" means to flatter. An ointment.|
+PRALINE|An almond or hazelnut coated in caramelised sugar. In Lyon, a praline is pink. In Belgium: a chocolate sweet.|
+BETTERAVE|A red or yellow root with a sweet taste. It is eaten in salads and also used to make sugar. A beetroot.|
+NAVET|A white root with a purple top, put in pot-au-feu. Figuratively: a bad film or work. A turnip.|
+CHARCUTERIE|All the products made from pork: ham, sausage, pâté, rillettes. Also: the shop that sells them. Cold meats.|
+CÔTELETTE|A piece of meat (pork, lamb, veal) cut with a rib bone. A chop.|
+ESCALOPE|A thin slice of meat (veal, chicken, turkey) cooked in a pan, often breaded.|
+GIGOT|A leg of lamb or mutton, roasted in the oven, a traditional Easter dish.|
+MORUE|A fish of the North Atlantic, eaten fresh or salted and dried. Brandade is made of cod.|
+HOMARD|A big sea crustacean with large claws, dark blue when alive, which turns red when cooked. A lobster.|
+BEIGNET|A piece of batter, often filled (fruit, vegetables), dropped in hot oil. The carnival fritter is sweet.|
+NOUGAT|A sweet of honey, almonds or pistachios, egg white and sugar. A speciality of Montélimar.|
+BASILIC|A herb with a strong scent, an ingredient of pistou and pesto, much used in Italian and Provençal cooking. Basil.|
+LAURIER|A shrub whose leaves flavour dishes and go in the bouquet garni. The Romans crowned winners with it. Bay.|
+CANNELLE|A brown spice from the bark of a tree, sold in sticks or powder. It flavours pastries and mulled wine. Cinnamon.|
+CHOUCROUTE|White cabbage cut thin and fermented in salt water, served hot with cold meats. An Alsatian speciality. Sauerkraut.|
+CASSOULET|A slow-cooked dish of white beans, Toulouse sausage, duck confit and pork. A speciality of the south-west.|
+CRÈME BRÛLÉE|A dessert of egg custard topped with a thin sugar crust caramelised with a torch or grill.|
+MARMITE|A large cooking pot with two handles and a lid, for soups and stews.|
+COCOTTE|A cast-iron pot with a lid, for slow-cooked dishes. Also: a child's folded paper toy.|
+SPATULE|A flat, flexible tool to turn food, spread or scrape. A spatula.|
+SERPILLIÈRE|A piece of thick cloth used to wash the floor. A floor cloth.|
+POTAGER|A garden where vegetables, herbs and sometimes small fruit are grown for the kitchen.|
+BROUETTE|A small cart with one wheel and two handles, pushed to carry earth or materials. A wheelbarrow.|
+COLLANT|A thin, stretchy garment covering the legs up to the waist. Figuratively: clingy, annoying. Tights.|
+FOULARD|A square of light cloth, often silk, tied around the neck or on the head.|
+PÉAGE|A booth where you pay to use a motorway, a bridge or a tunnel. A toll.|
+KARATÉ|A Japanese martial art based on punches, kicks and elbow strikes. It means "empty hand".|
+SPRINT|A very fast race over a short distance. Also: a burst at the end of a race, or a period of intense effort at work.|
+TROPHÉE|An object given to the winner of a competition (cup, medal). Originally, loot taken from the enemy. A trophy.|
+ENTRAÎNEUR|A person in charge of preparing athletes for competition and leading the team. A coach.|
+ATTAQUANT|A player in a football, rugby or hockey team whose job is to score. A forward.|
+DÉFENSEUR|A player who protects the goal from the other side's attacks. Also: someone who stands up for another. A defender.|
+SERRURIER|A craftsman who makes, fits and repairs locks and keys. A locksmith.|
+VIGNERON|A person who grows vines and makes wine. A winegrower.|
+CARTABLE|A rigid or soft bag carried by schoolchildren for their books and notebooks. A school bag.|
+TOBOGGAN|A slippery slope you slide down, in a playground. Originally, a Canadian sledge. A slide.|
+FLÉCHETTES|A game where you throw small darts at a round board divided into numbered sectors. Darts.|
+TAROT|A card game of 78 cards, including the trumps numbered 1 to 21 and the Excuse. Also used for fortune telling.|
+BELOTE|A very popular French card game, played two against two with 32 cards. "Belote-rebelote" rewards the king and queen of trumps.|
+ALLIGATOR|A reptile close to the crocodile, with a wide, rounded snout, living in freshwater in America and China.|
+ANTILOPE|A slim plant-eating mammal with lyre-shaped or straight horns, living mostly in Africa and moving in herds. An antelope.|
+BABOUIN|A large African monkey with a dog-like long snout, living in troops on the ground. A baboon.|
+BÉLIER|The male sheep, with big spiral horns. Also: a war machine to break down doors, and a zodiac sign. A ram.|
+BISON|A big wild bovine with hunched shoulders and a massive head, which lived in herds on the American prairies.|
+BUFFLE|A massive bovine of Asia or Africa, with curved horns, sometimes used for field work. Mozzarella is made from its milk. A buffalo.|
+CALAMAR|A long sea mollusc with ten arms with suckers, eaten in fried rings or stuffed. Also spelled "calmar". Squid.|
+CASTOR|A water rodent with a flat tail that builds dams by cutting down trees with its teeth. Also: a star in Gemini. A beaver.|
+CHAMOIS|A nimble mountain antelope with small curved horns, living in the Alps and Pyrenees. Also: a soft leather for wiping.|
+CHIMPANZÉ|A large African ape very close to humans (98% of genes in common), which can use tools.|
+CIGOGNE|A large wading bird with a red beak, nesting on roofs and church towers in Alsace. In stories, it brings babies. A stork.|
+COLIBRI|A tiny American bird that beats its wings so fast it can hover to feed on flowers. A hummingbird.|
+CRIQUET|A jumping insect close to the grasshopper, which can form swarms that ruin crops. A locust.|
+DROMADAIRE|A camel with only one hump, very resistant to heat, living in the deserts of Africa and Asia.|
+ÉLAN|A large deer of northern Europe, Asia and America, with wide flat antlers. Also: a run-up for a jump, or a surge of feeling. A moose.|
+FAISAN|A game bird with long coloured feathers, especially the male, living in woods and plains. A pheasant.|
+FRELON|A big wasp with yellow and brown colours, whose sting hurts. The Asian hornet is an invader.|
+GAZELLE|A small, graceful, fast antelope with big eyes, living in savannas and deserts.|
+GUÉPARD|A very slim spotted cat, the fastest land animal in the world (over 100 km/h over short distances). A cheetah.|
+HARENG|A silver sea fish that lives in shoals. It is eaten fresh, smoked or pickled. A herring.|
+HÉRON|A large wading bird with a long neck and long beak, which fishes standing still at the water's edge. A heron.|
+HIPPOCAMPE|A small fish whose head looks like a horse's and whose tail curls up. The male carries the eggs. A seahorse.|
+HYÈNE|A scavenger meat-eating mammal of Africa, whose cry sounds like a laugh. A hyena.|
+IGUANE|A large American lizard, often green, with a saw-toothed crest on its back. An iguana.|
+JAGUAR|A large spotted cat of South America, stockier than the leopard and a great swimmer.|
+LÉOPARD|A large spotted cat of Africa and Asia, which climbs trees and drags its prey up. The black panther is a variant.|
+LIBELLULE|An insect with four big clear wings, which flies near water and hunts mosquitoes. A dragonfly.|
+LOUTRE|A water mammal with thick fur, a great swimmer, which eats fish. Once hunted a lot. An otter.|
+LYNX|A wild cat with spotted fur and ears ending in tufts of hair, shy and rare in Europe.|
+MAQUEREAU|A sea fish with a striped blue back and oily flesh, eaten grilled or tinned. A mackerel.|
+MULOT|A small rodent of fields and woods, bigger than a mouse, eating seeds. A field mouse.|
+OTARIE|A sea mammal with external ears, close to the seal, which can do circus tricks like juggling a ball. A sea lion.|
+PÉLICAN|A large water bird with a beak that has a stretchy pouch where it keeps its fish.|
+PINSON|A very common small songbird with colourful feathers. "Gai comme un pinson" means very cheerful. A finch.|
+POULPE|A sea mollusc with eight arms, of the octopus type. It is eaten grilled or in salad.|
+PUNAISE|An insect with a flat shell that gives off a foul smell. Also: a small metal pin with a wide head to fix a poster. A bug, or a drawing pin.|
+PYTHON|A large non-poisonous snake that squeezes its prey. Also: a very common programming language.|
+SÉSAME|A plant whose small seeds are used as food and give an oil. "Open Sesame" is a phrase from the Arabian Nights.|
+SOLE|A flat fish liked for its fine flesh, eaten "meunière" (pan-fried in butter).|
+SOURICEAU|A baby mouse.|
+TÉTARD|The larva of a frog or toad, living in water and breathing with gills. It slowly changes into an adult. A tadpole.|
+TOUCAN|A tropical American bird, easy to know by its huge coloured beak.|
+VAUTOUR|A large bird of prey that eats dead animals, which glides high. It has a bare head. A vulture.|
+VIPÈRE|A poisonous snake of Europe, with a triangular head and a vertical pupil. Its bite is dangerous but rarely deadly. A viper.|
+ACACIA|A thorny tree or shrub of the African savanna, with light leaves. Also: the false acacia, whose flowers can be eaten as fritters.|
+BOULEAU|A tree with white bark that peels in thin strips, with light, trembling leaves. A birch.|
+CÈDRE|A large, majestic conifer with scented, very resistant wood. The cedar of Lebanon is the country's symbol.|
+DAHLIA|A garden flower with many petals, in bright colours, which blooms in summer and autumn.|
+ÉRABLE|A tree whose lobed leaf is on the Canadian flag. Its sap is used to make maple syrup. A maple.|
+EUCALYPTUS|A large Australian tree with scented leaves, which koalas love. Its oil helps a blocked nose.|
+FOUGÈRE|A plant with no flowers and large cut leaves (fronds), growing in damp undergrowth. A fern.|
+HIBISCUS|A tropical flower with big coloured petals. Some kinds make a red tea, bissap.|
+HORTENSIA|A shrub with big balls of blue, pink or white flowers, depending on the soil's acidity. A hydrangea.|
+IRIS|A flower with three upright petals and three drooping ones, often blue-violet. Also: the coloured part of the eye, and the messenger of the gods.|
+JASMIN|A shrub with small, very fragrant white flowers, used in perfume and to flavour tea. Jasmine.|
+LIERRE|An evergreen climbing plant that clings to walls and trees. Ivy.|
+LOTUS|An aquatic flower sacred in India and Egypt, which rises above the water. A symbol of purity.|
+MIMOSA|A shrub with small fluffy yellow balls, which flowers in winter in the south. Also: a cocktail of champagne and orange juice.|
+MYRTILLE|A small dark blue berry of mountain woods, delicious in pie and jam. A bilberry or blueberry.|
+NARCISSE|A yellow or white spring flower shaped like a trumpet. In myth, a young man in love with his reflection. Narcissus.|
+PENSÉE|A small garden flower with velvety two-coloured petals. Also: what you think, an idea. A pansy.|
+PEUPLIER|A tall, slim, fast-growing tree, often planted in rows along roads and rivers. A poplar.|
+PISSENLIT|A plant with a yellow flower that becomes a ball of white fluff whose seeds blow in the wind. Its leaves are eaten in salad. A dandelion.|
+PLATANE|A large shade tree with wide lobed leaves and bark that flakes in patches. It lines the roads of the south. A plane tree.|
+ROSEAU|A marsh plant with a tall, hollow, flexible stem that bends in the wind without breaking, as in La Fontaine's fable. A reed.|
+SAULE|A tree that grows by water, with flexible branches. The weeping willow has hanging branches. A willow.|
+SOUCI|An orange garden flower. Also: worry, trouble, concern. A marigold.|
+TILLEUL|A large tree whose dried flowers are used to make a calming herbal tea. A linden.|
+TRÈFLE|A small plant with three leaflets. The four-leaf clover brings luck. A clover.|
+VIOLETTE|A small scented wild flower of mauve colour, which announces spring. Also: a colour. A violet.|
+AVALANCHE|A mass of snow that suddenly breaks loose and rushes down a mountain slope. Figuratively: a large quantity.|
+BANQUISE|A layer of ice formed by sea water freezing in polar regions. Pack ice.|
+CANYON|A deep valley with steep sides, cut by a river into a plateau. The Grand Canyon is in the United States.|
+CRATÈRE|A bowl-shaped hollow at the top of a volcano, or dug in the ground by a meteorite impact. A crater.|
+DÉLUGE|Torrential rain. In the Bible, a flood that covers the Earth, hence Noah and his ark.|
+FALAISES|Walls of chalk or rock along the sea. The ones at Étretat, in Normandy, are famous. Cliffs.|
+GORGE|A narrow, deep valley with sides very close together. Also: part of the neck, or someone's throat.|
+MARAIS|Land covered with shallow standing water and full of reeds. Also: a district of Paris. A marsh.|
+MIRAGE|An optical illusion in deserts where you think you see water far away. Figuratively: a misleading illusion.|
+PLATEAU|A stretch of flat land, high up, bordered by slopes. Also: a flat tray for carrying dishes, or a film set.|
+RAFALE|A sudden gust of wind that lasts a short time. Also: a burst of gunfire, or a French fighter plane.|
+RIVAGE|The strip of land along the sea, a lake or a river. A shore.|
+ROSÉE|Fine water droplets that settle on grass and leaves in early morning. Dew.|
+SÉISME|An earthquake: a sudden shaking of the ground, caused by the movement of tectonic plates.|
+TORNADE|A violent whirl of air shaped like a funnel, which starts from a storm cloud and destroys everything in its path. A tornado.|
+TORRENT|A fast, noisy mountain stream that runs down a steep slope. Figuratively: a violent flow.|
+TSUNAMI|A giant wave caused by an earthquake or an eruption under the sea, which can wreck coasts. A Japanese word, "harbour wave".|
+ARCHIPEL|A group of islands close to one another, like Polynesia or the Azores. An archipelago.|
+ATMOSPHÈRE|The layer of gas around the Earth that protects us. Also: the mood of a place.|
+CLIMAT|The weather conditions (temperature, rain, wind) of a region over long periods. Not the same as today's weather. Climate.|
+ÉQUATEUR|An imaginary circle at an equal distance from both poles, which separates the northern and southern hemispheres. Also: a South American country. The equator.|
+FAUNE|All the animal species of a region. In Roman myth, a god of the forests. Fauna.|
+FLORE|All the plant species of a region. Also: the Roman goddess of flowers. Flora.|
+BOURDON|A big hairy insect close to the bee. Also: a big, deep-sounding bell, or a printing error (a missing word). A bumblebee.|
+PUCERON|A tiny green or black insect that sucks the sap of plants and invades rose bushes. An aphid.|
+TERMITE|A social insect living in colonies, in termite mounds, which eats wood.|
+PHOQUE|A sea mammal with short fur and flippers, living in cold waters and eating fish. A seal.|
+MORSE|A large sea mammal of Arctic seas, with long tusks and whiskers. Morse code, though, comes from an inventor. A walrus.|
+RAIE|A flat fish with big wing-shaped fins, living on the bottom. Also: a line, a stripe, or the parting of hair. A ray or skate.|
+LAMA|A mammal of the Andes close to the camel, used as a pack animal, which spits. Also: a Tibetan monk. A llama.|
+PUMA|A large American cat with plain fur, also called a cougar. Also a sports brand.|
+POULAIN|A young horse under three years old. Figuratively: a young protégé who is supported. A foal.|
+VERGLAS|A thin layer of ice that forms on the ground when rain freezes on contact, making roads dangerous. Black ice.|
+CYCLONE|A tropical storm made of violent winds spinning around a calm centre, the eye. Also called hurricane or typhoon.|
+MISTRAL|A violent, cold and dry wind that blows in the Rhône valley and Provence, from north to south.|
+NEPTUNE|The eighth planet of the solar system, very far, blue. Also the Roman god of the sea.|
+MENHIR|A long stone standing upright, put up in prehistoric times, often in Brittany, as at Carnac.|
+CHARLEMAGNE|A king of the Franks who became emperor of the West, crowned in Rome in the year 800. He founded schools and reformed the administration.|
+LOUIS XIV|King of France from 1643 to 1715, nicknamed the Sun King. He had Versailles built and reigned for 72 years, the longest reign in Europe.|
+ACIDE|A substance with a sour taste that can eat away metals. Lemon and vinegar are acidic. Acid.|
+ADN|A double-helix molecule that holds the genetic instructions of every living thing. It stands for "acide désoxyribonucléique". DNA.|
+ANTENNE|A device that picks up or sends radio or TV waves. Also: a sense organ on the head of insects and crustaceans. An aerial, or antenna.|
+AZOTE|A gas making up about 78% of the air, symbol N. It is used in fertilisers. Nitrogen.|
+BACTÉRIE|A microscopic living thing with one cell and no nucleus. Some cause diseases, many are useful, like those in yoghurt. Bacteria.|
+BASE|A substance that cancels acids, like soda or baking soda. Also: a foundation, or a military camp.|
+CALCIUM|A mineral essential to bones and teeth, plentiful in milk and dairy products.|
+CALORIE|A unit of energy supplied by food. An excess of unused calories is stored as fat.|

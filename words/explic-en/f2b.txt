@@ -1,0 +1,220 @@
+CAMÉRA|A device that records moving pictures: in cinema, on TV, for surveillance, or on a phone. A camera.|
+MICRO|A device that picks up voice or sounds and turns them into an electric signal to amplify or record them. Short for microphone.|
+CASQUE|A hard head covering that protects the head (motorbike, building site, bike). Also: a device with earphones for listening to music. A helmet, headphones.|
+TRÉSOR|A set of precious objects (gold, jewels) hidden or piled up. In pirate stories, it is buried and marked with a cross on a map. Also: something of great value. A treasure.|
+PIRATE|A bandit who attacks ships to rob them. Also: a person who copies things illegally (a hacker).|
+MAGIE|The art of producing surprising, supernatural or seemingly impossible effects: spells, tricks. Also: charm. Magic.|
+ÉPÉE|A blade weapon with a long, straight, pointed blade. The one of d'Artagnan and the musketeers is famous. A sword.|
+BOUCLIER|A defensive weapon held in front of you to block blows. Figuratively: something that protects. A shield.|
+ARC|A weapon that shoots arrows using a stretched string. Also: a half-circle curve (arc de triomphe, arc-en-ciel). A bow.|
+FLÈCHE|A long, thin, pointed missile shot with a bow. Also: a sign that shows a direction. An arrow.|
+ORC|A monstrous, warlike creature of fantasy worlds like The Lord of the Rings, often green and brutal.|
+ELFE|An imaginary being of Nordic legends and fantasy, often slim, immortal, living in forests and gifted with magic. An elf.|
+NAIN|A small being of legends, a miner and blacksmith. Also: a very short person, or a star (white dwarf). A dwarf.|
+VIE|All the phenomena that mark a living thing. In a video game, a chance to continue after a defeat. Life.|
+TABLEAU|A work painted on canvas, hung on a wall. Also: a board you write on in class, or an organised list of data. A painting, a table.|
+STATUE|A sculpture of a person, an animal or a figure, set on a base.|
+ROMAN|A long prose story that tells an invented tale. Also: a medieval building style with half-circle arches (l'art roman). A novel.|
+POÈME|A text in verse or poetic prose, often rhymed, that plays with sounds and images. A poem.|
+CONTE|A short story of imaginary adventures, often magical, like those of Perrault or Andersen. A tale.|
+FABLE|A short story in verse or prose, with animals, that ends with a moral. La Fontaine's are famous.|
+OPÉRA|A theatre show that is entirely sung, with an orchestra. Also: the place where it is performed (the Opéra Garnier). An opera.|
+CONCERT|A show where musicians or singers play for an audience. "De concert" means in agreement.|
+GUITARE|A plucked or strummed string instrument with a figure-eight body and a long neck, usually six strings. A guitar.|
+PIANO|A large keyboard instrument whose strings are hit by hammers. It has 88 keys.|
+VIOLON|A four-string instrument played with a bow, with a high, singing sound. The leader of the orchestra. A violin.|
+FLÛTE|A wind instrument with a mouthpiece, shaped like a tube, that you blow into. Also: a long, thin bread, or a champagne glass. A flute.|
+TAMBOUR|A cylindrical percussion instrument with a stretched skin, hit with sticks. Also: the drum of a washing machine. A drum.|
+TROMPETTE|A brass wind instrument with valves and a bright sound, used in orchestras and jazz. A trumpet.|
+ALBUM|A collection of an artist's music tracks. Also: a book of pictures or photos.|
+COMÉDIE|A play or film that makes people laugh, with a happy ending. "La comédie humaine" is a work by Balzac. A comedy.|
+DRAME|A play or film on a serious, sad subject. Also: a tragic event. A drama.|
+HÉROS|The main character of a story. Also: a person who shows great courage. Feminine: heroine. A hero.|
+BANDIT|An outlaw who lives from theft and violence, often outside society.|
+CRIME|A very serious offence, like murder, tried in the assize court. In everyday speech, any guilty act. A crime.|
+PRISON|A place where people sentenced by the courts or awaiting trial are locked up.|
+LOI|A compulsory rule made by political power that everyone must follow. In France it is voted by Parliament. A law.|
+FROID|A low temperature, the opposite of hot. Also: a feeling of distance (a cold welcome). Cold.|
+MOTEUR|A machine that turns an energy (petrol, electricity) into movement, to move a vehicle. Figuratively: what drives you to act. An engine.|
+GUERRE|An armed conflict between countries, groups or peoples. Also: a struggle (price war). The two world wars were in 1914-18 and 1939-45. War.|
+HAINE|A feeling of violent dislike toward someone, with the wish to harm them. The opposite of love. Hatred.|
+COLÈRE|A sharp reaction of irritation and rage at something you find unjust or annoying. Anger.|
+TRISTESSE|A feeling of sorrow, of low spirits. The opposite of joy. Sadness.|
+COURAGE|Strength of spirit that lets you face fear, danger or difficulty.|
+BONHEUR|A state of deep satisfaction, lasting joy. Also: luck ("porter bonheur", to bring luck). Happiness.|
+LIBERTÉ|The power to act and choose without constraint, while respecting others. "Liberté, égalité, fraternité" is the motto of France. Freedom.|
+JUSTICE|The principle that gives each person what they are due. Also: the institution that judges disputes (the courts).|
+VÉRITÉ|What is true, matching reality. The opposite of a lie. Truth.|
+MENSONGE|A false statement made to deceive. The opposite of truth. A lie.|
+AVENTURE|An unexpected and risky experience, full of events. Also: a story about such experiences. An adventure.|
+VOYAGE|A move from one place to another, often far from home. "Travel broadens the mind". A trip.|
+VACANCES|A period of leave to rest, away from school or work. Holidays.|
+REPOS|A stop in activity to recover from tiredness. Also: calm, quiet. Rest.|
+TRAVAIL|An activity by which you earn a living or complete a task. In physics: energy supplied by a force. Work.|
+DÉFI|A dare to do something hard, a test set for someone or for yourself. Like the challenge of the day.|
+RISQUE|The possibility that a harmful event happens. "Prendre un risque" means to knowingly expose yourself to danger. A risk.|
+SURPRISE|An unexpected event that amazes, pleasant or not. Also: a gift hidden before giving it.|
+PATIENCE|The ability to wait calmly without getting upset. Also: a card game played alone. Patience.|
+SILENCE|No noise or words. "Silence is golden".|
+JAUNE|The colour of lemon, the sun and sunflowers. Between orange and green. Yellow.|
+VIOLET|A colour between blue and red, like an aubergine or a violet. Purple.|
+MARRON|A brown colour, like a chestnut or chocolate. Also: the fruit of the horse chestnut tree.|
+DORÉ|Having the colour or shine of gold. Also: covered with a thin layer of gold. Golden.|
+ASPIRATEUR|A household device that sucks dust and crumbs from the floor, with a motor and a bag or bin. A vacuum cleaner.|
+BOCAL|A glass container with a wide opening and a lid, to keep food or fish. A jar.|
+BOUILLOIRE|A container with a spout, used to heat water for tea, coffee or herbal tea. A kettle.|
+CAFETIÈRE|A device that makes coffee by passing hot water through ground coffee. Also: a container for serving coffee. A coffee maker.|
+CENDRIER|A small container where you put ashes and cigarette butts. An ashtray.|
+CINTRE|A shoulder-shaped support to hang a garment in a wardrobe. Also: the curve of an arch. A coat hanger.|
+COMMODE|A low piece of furniture with drawers, to keep linen and clothes. Also: handy, which makes life easier. A chest of drawers.|
+CONGÉLATEUR|A device that keeps food at a very low temperature, around −18 °C. A freezer.|
+COUETTE|A large thick cover filled with down, feathers or fibres, which replaces sheets and blankets. A duvet.|
+CUVETTE|A wide, shallow container for washing yourself or laundry. Also: the bowl of a toilet, or a dip in the land. A basin.|
+ÉPONGE|A soft material that soaks up water and is used for cleaning. The natural sponge is a sea animal. Also: terry cloth. A sponge.|
+ÉVIER|A large kitchen basin with a tap, for washing dishes. A sink.|
+GOBELET|A small cup with no handle, of metal, plastic or cardboard, for drinking. Also: a dice cup.|
+HAMAC|A bed of cloth or net hung between two points, which swings. Invented by South American peoples. A hammock.|
+LAVABO|A fixed basin with a tap, in a bathroom, where you wash your hands and face. A washbasin.|
+LESSIVE|A product to wash clothes. Also: the act of washing (faire la lessive). Laundry detergent.|
+MATELAS|A big padded piece you sleep on, placed on the bed base. A mattress.|
+NAPPE|A cloth spread on a table for eating. Also: a large sheet of liquid or gas (oil slick, water table). A tablecloth.|
+OREILLER|A cushion on which you rest your head in bed. A pillow.|
+PASSOIRE|A container with holes that holds back solid food and lets water out, as when draining pasta. A colander.|
+PLACARD|A cupboard built into a wall, closed with a door, to store things. "Mettre au placard" means to push someone aside.|
+PLAFOND|The upper surface that closes a room, above your head. Also: a limit not to exceed (income ceiling). A ceiling.|
+POIGNÉE|The part of an object you grab with your hand, to hold or open it. Also: the amount you can hold in one hand, or a small number. A handle, a handful.|
+PRISE|A wall device where you plug in an electric appliance. Also: the act of grabbing or capturing. A socket.|
+RADIATEUR|A heating device that gives off heat in a room. Also: a car part that cools the engine. A radiator.|
+RÂTEAU|A garden tool with long teeth to gather leaves and stones or to level soil. A rake.|
+SOUCOUPE|A small plate on which you put the cup. "Flying saucers" are imaginary alien craft. A saucer.|
+TABOURET|A seat with no back or arms, often with three or four legs. A stool.|
+THÉIÈRE|A container with a spout and lid, where tea is brewed and served. A teapot.|
+TORCHON|A piece of cloth for drying dishes or cleaning. Slang: a badly written, dirty text. A tea towel.|
+TOURNEVIS|A tool with a handle and a flat or cross-shaped tip to tighten or loosen screws. A screwdriver.|
+TUYAU|A rigid or flexible tube through which a liquid or gas flows. Slang: a good tip. A pipe.|
+VAISSELLE|All the plates, glasses, cups and cutlery used to eat. "Faire la vaisselle" means to wash them. Dishes.|
+VITRINE|The glass front of a shop where products are shown. Also: a cabinet with glass doors. A shop window.|
+VOLET|A wooden, plastic or metal panel you close in front of a window. Also: each part of a plan or set. A shutter.|
+BÉRET|A round, flat hat with no brim, of felt or wool. Typical of the Basque Country and a traditional symbol of the Frenchman. A beret.|
+BLOUSON|A short, loose jacket, tight at the waist, often of leather or thick cloth.|
+COSTUME|A matching jacket and trousers. Also: a special outfit for dress-up or theatre. A suit.|
+CRAVATE|A strip of cloth tied around the neck, under the shirt collar. The word comes from Croatia. A tie.|
+GILET|A sleeveless garment buttoned or zipped at the front, worn under a jacket. A life jacket, a yellow vest.|
+LACET|A thin cord used to tighten and close a shoe. Also: a tight bend of a mountain road. A shoelace.|
+SANDALE|A light, open shoe held by straps, worn in summer. A sandal.|
+TABLIER|A garment tied in front of you to protect your clothes, in the kitchen or when doing DIY. Also: the deck of a bridge. An apron.|
+AUBERGINE|A dark purple, shiny vegetable with spongy white flesh, used in ratatouille or moussaka. Slang: a traffic warden. An aubergine.|
+BRIOCHE|A soft, sweet pastry made of risen dough, eggs and butter.|
+CHAMPAGNE|A sparkling white wine made in Champagne, in north-east France, served at parties. Only wine from this region has the name.|
+CHOU|A vegetable with leaves packed in a ball (white cabbage, red cabbage, Brussels sprout). Also: a pet name ("mon chou"), or a pastry (cream puff). A cabbage.|
+CITROUILLE|A big orange squash with soft flesh, the symbol of Halloween. In the tale, Cinderella uses it as a coach. A pumpkin.|
+COURGETTE|A long green vegetable of the squash family, eaten cooked: gratin, ratatouille. A courgette.|
+ÉPINARD|A green vegetable with tender leaves, cooked as a purée or eaten in salad. Popeye eats it to get strong. Spinach.|
+FLAN|A baked dessert made of eggs, milk and sugar; or a custard tart. Also: a metal disc before it becomes a coin.|
+FRAMBOISE|A small, fragile red berry made of little juicy grains, growing on a raspberry bush. A raspberry.|
+HARICOT|A legume plant whose seeds (white, red beans) or pods (green beans) are eaten. A bean.|
+KIWI|A fruit with brown, hairy skin and green flesh full of small black seeds, rich in vitamin C. Also: a bird of New Zealand.|
+LASAGNE|An Italian dish of wide sheets of pasta layered with meat, tomato sauce and béchamel, baked with a gratin top. Lasagne.|
+LÉGUME|A garden plant whose leaves, stems, roots, flowers or fruit are eaten: carrot, spinach, courgette. A vegetable.|
+LENTILLE|A small flat seed, brown or green, a legume rich in protein. Green lentils from Le Puy are well known. Also: an optical glass. A lentil, a lens.|
+MAYONNAISE|A cold sauce made of egg and oil whisked together, flavoured with mustard and vinegar. It goes with hard-boiled eggs and chips.|
+MOUTARDE|A hot condiment made of crushed mustard seeds with vinegar. Dijon is its capital. Mustard.|
+NOISETTE|A small round brown nut with a hard shell, from the hazel tree. Also: a small amount (une noisette de beurre). A hazelnut.|
+PÂTISSERIE|Cakes, tarts and sweets. Also: a shop that sells them, or the art of making them. Pastry.|
+POIREAU|A vegetable with a long white stem and flat green leaves, with a mild onion taste, used in soups and quiches. A leek.|
+RADIS|A small round red root with a peppery taste, eaten raw with butter and salt. A radish.|
+RAVIOLI|A small square of pasta stuffed (meat, cheese, vegetables), from Italy, cooked in water or baked.|
+THON|A large, fast sea fish with red or pink flesh. It is eaten fresh or tinned. Tuna.|
+VANILLE|A soft flavour from the pod of a tropical orchid, used in pastry and ice cream. Vanilla.|
+BAGAGE|Suitcases, bags and other things you take on a trip. Also: all your knowledge (intellectual baggage). Luggage.|
+CACAHUÈTE|The seed of a plant that grows underground, sold roasted and salted, snacked on with drinks. Also: peanut butter. A peanut.|
+CARAMEL|Sugar heated until golden and brown, used to coat desserts. Also: a soft sweet.|
+COMPOTE|A dessert of fruit cooked into a purée with sugar, like apple compote.|
+FONDUE|A dish of melted cheese (Savoyard fondue) in which you dip bread. There is also fondue bourguignonne (meat dipped in oil).|
+GAUFRE|A pastry cooked in a grid mould, crisp, eaten sweet, often with icing sugar or whipped cream. A waffle.|
+MACARON|A small round biscuit, crisp outside, soft inside, made with almonds, filled with cream, ganache or jam.|
+MADELEINE|A small soft cake shaped like a shell. In Proust, it brings back a whole world of childhood memories.|
+MOZZARELLA|A white, stringy Italian soft cheese, made from buffalo or cow milk, which tops pizzas.|
+PAELLA|A Spanish dish of rice cooked with saffron, seafood, chicken and vegetables, in a big pan.|
+PÂTÉ|A mix of minced meat cooked in a terrine or in a crust. Also: an ink blot, or a block of houses.|
+QUICHE|A savoury tart from Lorraine filled with bacon bits, eggs and cream, baked in the oven.|
+POIVRON|A big hollow vegetable, green, yellow or red, with a mild or slightly hot taste, eaten raw or cooked. A pepper.|
+CONCOMBRE|A long green, refreshing vegetable, mostly water, eaten in salad or in tzatziki. A cucumber.|
+BROCOLI|A green vegetable that looks like a small tree, from the cabbage family. Rich in vitamins. Broccoli.|
+LENTILLES|Small flat seeds cooked in a savoury dish, notably with petit salé (pork). Rich in iron and protein. Lentils.|
+SEMOULE|Crushed grains of durum wheat, used to make couscous or desserts. Semolina.|
+SAUCISSON|A pork cold cut, a big dry or cooked sausage, eaten in slices. Also: a tied-up parcel.|
+RÔTI|A piece of meat cooked in the oven or on a spit. The Sunday roast is a tradition. Also: cooked that way. A roast.|
+DINDE|A large bird, the female of the turkey cock, traditional at Christmas meals. Slang: a not very smart woman. A turkey.|
+PERSIL|A herb with curly or flat green leaves, much used in cooking, chopped over dishes. Parsley.|
+THYM|A strongly scented herb of the scrubland, part of herbes de Provence and the bouquet garni. Thyme.|
+BOUILLON|A liquid made by cooking meat or vegetables in water. Also: the bubbles of a boiling liquid. Broth.|
+POTAGE|A thick soup of vegetables, blended or not. Light or hearty, it is eaten hot.|
+KEBAB|Meat grilled on a vertical spit, cut in thin slices and served in bread with raw vegetables and sauce.|
+COUSCOUS|A dish from the Maghreb made of wheat semolina, with vegetables, meat and a spicy broth.|
+RACLETTE|A semi-hard cheese that is melted and browned, and the dish where you eat it with potatoes and cold cuts. A speciality of the Alps.|
+LOUCHE|A big deep spoon with a long handle, to serve soup or sauce. Also: suspicious or doubtful. A ladle, or shady.|
+CARAFE|A glass container with a narrow neck and no handle, for serving water or wine at the table. A jug.|
+MICRO-ONDES|An oven that heats food fast using electromagnetic waves. Great for warming up. A microwave.|
+DENTIFRICE|A paste or gel you put on the toothbrush to clean teeth and freshen breath. Toothpaste.|
+RASOIR|A blade tool used to shave hair or beard. Comes in manual or electric versions. A razor.|
+TONDEUSE|A machine that cuts the grass of a lawn. Also: a device to cut hair or wool. A mower, clippers.|
+ARROSOIR|A container with a spout and a sprinkler head with holes, for watering plants. A watering can.|
+PERCEUSE|An electric tool that drills holes in wood, metal or walls, with a bit. A drill.|
+PANTOUFLE|A soft, comfortable shoe worn at home, indoors. Figuratively: "pantoufler" means to leave public service for the private sector. A slipper.|
+PASSEPORT|An official ID document that lets you cross borders and travel abroad. A passport.|
+QUAI|The edge of a port or river built to moor boats. Also: the platform where you wait for the train. A quay, a platform.|
+TRAMWAY|An electric city train that runs on rails in the streets of a town. Also called "tram".|
+SCOOTER|A motorised two-wheeler with a floor for the feet and a small body, handy in town.|
+TROTTINETTE|A means of transport on two small wheels, with a board and handlebars, pushed with one foot. There are electric ones. A scooter (kick scooter).|
+VOLANT|The wheel you turn to steer a car. Also: the small feathered ball in badminton, or a gathered strip of cloth. A steering wheel, a shuttlecock.|
+PNEU|A rubber casing filled with air, fitted on a wheel rim. Short for "pneumatique". A tyre.|
+CARREFOUR|A place where several roads cross. Figuratively: a meeting point. A crossroads.|
+TROTTOIR|A raised side strip of a street, for pedestrians. A pavement.|
+HANDBALL|A team sport where you score by throwing the ball by hand into a goal, on a court with a goalkeeper area. Played by seven.|
+VOLLEY|Short for volleyball: a sport where two teams hit a ball over a net without letting it touch the ground.|
+ÉQUITATION|The art and sport of horse riding. It includes show jumping, dressage and eventing. Horse riding.|
+SURF|A board sport where you stand on a board and glide on a wave. Also: "to surf" the internet.|
+YOGA|A discipline from India that combines postures, breathing and meditation for body and mind.|
+MARATHON|A 42.195 km foot race, in memory of a Greek soldier's run from Marathon to Athens. Figuratively: an endurance test.|
+SIFFLET|A small instrument that makes a high sound when you blow it. The referee uses it to stop play. A whistle.|
+MAILLOT|A sports garment covering the upper body, in a team's colours. Also: a swimsuit, the yellow jersey of the Tour de France. A shirt, a jersey.|
+GARDIEN|The player who defends the goal and may use his hands. Also: a person who watches over a place or protects. A goalkeeper, a guard.|
+PÂTISSIER|A craftsman who makes and sells cakes and desserts. A pastry chef.|
+INFIRMIÈRE|A health professional who cares for the sick under a doctor's orders: injections, dressings, monitoring. Masculine: infirmier. A nurse.|
+PHARMACIEN|A professional who prepares and sells medicines in a pharmacy and advises patients. A pharmacist.|
+ÉLECTRICIEN|A craftsman who installs, maintains and repairs electrical circuits and appliances. An electrician.|
+MENUISIER|A craftsman who works wood to make doors, windows, furniture or stairs. A carpenter.|
+ARCHITECTE|A professional who designs the plans of buildings and oversees their construction. Also, figuratively: the author of a project. An architect.|
+COMPAS|A tool with two hinged arms, one with a dry point and one a pencil, for drawing circles. Also: an instrument that shows north. A compass.|
+TABLEAU NOIR|A large dark board on which you write with chalk, in class. Today often replaced with a whiteboard. A blackboard.|
+CRAIE|A stick of soft white rock used to write on the board. It is also a limestone rock. Chalk.|
+RÉCRÉATION|A break in the school yard between two classes. Also: entertainment. Break time.|
+DIPLÔME|An official document that proves you passed an exam or finished studies: baccalauréat, degree. A diploma.|
+PELUCHE|A soft toy made of fluffy cloth, like a teddy bear. Also: a soft, velvety fabric. Plush.|
+LEGO|A game of small plastic bricks that you snap together to build all kinds of objects. A Danish brand born in 1932.|
+BALANÇOIRE|A seat hung by ropes or chains that swings back and forth. Also: a seesaw plank. A swing.|
+DAMES|A board game for two players with pieces on a board of 100 or 64 squares. The first to take all the other's pieces wins. Draughts (checkers).|
+DOMINO|A rectangular tile divided into two parts marked with dots, used in a game where you line up the tiles. Also: a masked-ball costume.|
+BILLARD|A game where you hit balls with a cue on a table covered with green cloth, with six pockets (pool) or none. Billiards.|
+POKER|A card game where you bet money, based on luck, probability and bluff.|
+ANCHOIS|A small silver sea fish, eaten salted and tinned. It tops pizzas and appears in anchoïade. An anchovy.|
+AUTRUCHE|The biggest bird in the world (up to 2.5 m), which runs very fast (70 km/h) but does not fly. Myth: it hides its head in the sand. An ostrich.|
+CAFARD|A flat brown insect with a shiny body, living in dark, damp places, and invading kitchens. Slang: "avoir le cafard" means to feel sad. A cockroach.|
+CANARI|A small ornamental bird with yellow feathers, raised for its song, from the Canary Islands. A canary.|
+CHENILLE|The larva of a butterfly, with a soft body in rings, which later becomes a chrysalis. Also: a soft fabric, or a vehicle with tracks. A caterpillar.|
+CHOUETTE|A small night bird of prey, with round, fixed eyes and no ear tufts (unlike the eagle owl). Slang: great. An owl.|
+CIGALE|An insect with clear wings whose male makes a shrill song in summer. In the fable, she sings all summer instead of storing food. A cicada.|
+COCCINELLE|A small round insect, red or yellow with black dots, that eats aphids. Also called "bête à bon Dieu". A ladybird.|
+CRAPAUD|An amphibian with warty skin and short legs, more land-living than the frog. In tales, it may become a prince. A toad.|
+CROCODILE|A large water reptile with strong jaws and many teeth, living in rivers of hot regions.|
+FLAMANT|A large pink wading bird with a long curved neck, living in groups in lagoons. It is pink because of its food. A flamingo.|
+GORILLE|The largest of the primates, living in African forest, in groups led by a silverback male. Also: a bodyguard. A gorilla.|
+GUÊPE|An insect striped yellow and black, with a sting, which stings and builds a paper nest. "Taille de guêpe" means a very slim waist. A wasp.|
+HAMSTER|A small stocky rodent with stretchy cheeks, kept as a pet. It runs in its wheel at night.|
+KANGOUROU|An Australian marsupial that moves by hopping on its strong back legs. The female carries her young in a pouch. A kangaroo.|
+KOALA|A small Australian marsupial with grey fur, which lives in eucalyptus trees and sleeps most of the day.|
+LÉZARD|A small reptile with four legs and a long tail, which warms itself in the sun. Its tail grows back if cut. A lizard.|
+MARMOTTE|A big mountain rodent that lives in a family in a burrow and hibernates in winter. It whistles to warn of danger. A marmot.|
+PANTHÈRE|A big cat with spotted fur (leopard) or black, very agile. Also: a fierce person. A panther.|
+PUCE|A tiny jumping insect that lives on animals and bites to feed on their blood. Also: an electronic component (a chip). A flea.|

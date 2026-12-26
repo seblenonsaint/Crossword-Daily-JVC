@@ -1,0 +1,134 @@
+HITBOX|An invisible zone around a video game character. It decides if a hit or a bullet touches you, not the picture on the screen.|His hitbox is smaller than his sprite, so the hit looks real but misses.
+ROGUELIKE|A video game where the dungeon is new every time you play, and if you die you start again from zero. The name comes from Rogue, a game from 1980.|Every run of this roguelike is different, and you lose everything when you die.
+SHADER|A small program run by the graphics card. It decides how each point of a 3D image looks: colour, light, shine and shadow.|This shader makes the sunlight look hand-drawn.
+POLYGONE|In 3D, a small flat surface, often a triangle. Many of them together make an object. The more there are, the more detailed (and heavy) the model is.|This character is made of 30,000 polygons.
+FRAMERATE|The number of images shown each second, measured in FPS. Around 60 looks smooth. Under 30 it looks jerky.|My framerate drops to 20 FPS when there are too many enemies.
+PHISHING|A scam where a fake message (email or text) pretends to be your bank or a known site. It tries to get your passwords or card number. In French: hameçonnage.|Do not click this link. It is phishing.
+COMPILATEUR|A program that turns code written by a person (C, Rust...) into instructions the processor can run.|The compiler shows an error on line 12.
+PÉRIHÉLIE|The point on a planet's orbit where it is closest to the Sun. The opposite is the aphelion. Earth passes it in early January.|Earth is at perihelion in January, in the middle of winter in the north.
+QUASAR|A very far and very bright object. It is the centre of a young galaxy, where a giant black hole eats matter and shines more than billions of stars.|
+PULSAR|A dead star, very dense and spinning very fast. Its radio beam sweeps space like a lighthouse, so we receive regular pulses.|
+ENTROPIE|A measure of disorder in a system. In an isolated system it can only grow. That is why a broken cup does not fix itself.|
+ISOTOPE|A kind of the same chemical element: the same number of protons but a different number of neutrons. Carbon 14, for example, is used to date old objects.|
+MITOSE|When one cell divides into two identical cells with the same number of chromosomes. This is how the body grows and heals.|
+CHROMOSOME|A small rod in the nucleus of cells, made of coiled DNA, that carries genes. Humans have 46, or 23 pairs.|
+EUPHÉMISME|A softer way to say something hard or shocking.|Saying "he has left us" instead of "he died" is a euphemism.
+ALLITÉRATION|Repeating the same consonant sound in a group of words, to create a sound effect.|"Three big grey rats gnaw" repeats the sound [gr] in French.
+PÉGASE|A white winged horse from Greek myths, born from the blood of Medusa. The hero Bellerophon rode him to defeat the Chimera.|
+STALACTITE|A point of limestone that hangs from the roof of a cave. It grows drop by drop from water full of minerals. It grows down; a stalagmite grows up.|
+STALAGMITE|A point of limestone that grows up from the floor of a cave, where drops fall from the roof. It is often right under a stalactite.|
+BEFFROI|A town tower (mostly in northern France and Belgium) that held the alarm bell and a lookout. It shows the freedom of medieval towns. Several are UNESCO sites.|
+GAMBIT|In chess, an opening where you give up a pawn (or a piece) on purpose to get a better position later.|The Queen's Gambit is a famous opening.
+ANACOLUTHE|A break in the structure of a sentence. It starts one way and ends another, against the rules of grammar. We often do it when speaking without noticing.|
+SYNECDOQUE|A figure of speech that names the whole by one of its parts (or the other way round).|"A sail on the horizon" to mean a boat.
+OXYMORE|Two words with opposite meanings put together for a strong effect.|A "deafening silence" or a "dark clarity".
+PLÉONASME|Saying the same thing twice. Sometimes it is a mistake, sometimes it is on purpose to stress a point.|"Going up upstairs" is a pleonasm.
+APHORISME|A short, strong sentence that sums up a truth, a piece of advice or a thought.|"Know yourself" is a famous aphorism.
+ÉPITAPHE|Text carved on a tomb to honour the dead person (name, dates, sometimes a few words).|
+PALIMPSESTE|A parchment where the text was wiped off to write a new one, but the first writing can often still be read. Figuratively: something that keeps traces of many layers.|
+ASTROLABE|An old tool to measure how high stars are in the sky. It helps you find your way, the time or the latitude. It came before the sextant.|
+SEXTANT|A navigation tool that measures the angle between a star and the horizon, to find your latitude at sea. Its name comes from "a sixth of a circle".|
+CHRONOMÈTRE|A very precise watch. In the 18th century, sea chronometers helped sailors find their longitude, by keeping the time of the port they left.|
+HOMÈRE|A Greek poet of ancient times. He is said to have written the Iliad (the Trojan War) and the Odyssey (Ulysses' return). We know almost nothing about him, and some doubt he existed.|
+SOCRATE|An Athenian philosopher of the 5th century BC. He wrote nothing: he asked questions to make people think. He was sentenced to death and drank hemlock.|
+PLATON|A Greek philosopher, student of Socrates and teacher of Aristotle. He wrote dialogues, such as The Republic, and the myth of the cave.|
+ARISTOTE|A Greek philosopher, student of Plato and teacher of Alexander the Great. He studied logic, ethics, politics and natural science.|
+NIETZSCHE|A German philosopher of the 19th century. He attacked traditional morals, said "God is dead" and dreamed of a "superman" who creates his own values.|
+DESCARTES|A French philosopher and mathematician of the 17th century. He started from doubt to find one sure thing: "I think, therefore I am". "Cartesian" coordinates come from him.|
+PASCAL|Blaise Pascal, a French scientist and writer of the 17th century. He built a calculator (the Pascaline), studied pressure and wrote the Pensées. Also a unit of pressure.|
+LOGARITHME|A function that answers: "what power must I raise the base to, to get this number?" It turns multiplications into additions.|In base 10, the logarithm of 1,000 is 3, because 10 × 10 × 10 = 1,000.
+HYPOTHÉNUSE|The longest side of a right triangle, opposite the right angle. The modern spelling is "hypoténuse". Pythagoras' theorem links it to the other two sides.|
+ASYMPTOTE|A line that a curve gets closer and closer to, but never touches.|The curve of 1/x gets close to the axes but never reaches them. They are its asymptotes.
+ISOCÈLE|Said of a triangle with two sides of the same length. It also has two equal angles at the base.|
+PÉRIPLE|A long journey, first by boat around a sea or a continent. Today, any big trip with stops and detours.|
+SYMBIOSE|A long link between two living things that both gain from it. Figuratively, a close and happy union.|A lichen is a symbiosis between a fungus and an alga.
+OSMOSE|Water moving through a very thin wall, from the side with less dissolved matter to the side with more. Figuratively: a mutual influence.|
+MÉTABOLISME|All the chemical changes in a living thing: making, changing and using energy.|His basal metabolism burns energy even at rest.
+CATALYSEUR|A substance that speeds up a chemical reaction without being used up. Figuratively: something that starts or speeds up a change.|
+PLASMA|A gas so hot or so charged that its atoms are torn into ions. It is the fourth state of matter, after solid, liquid and gas. The Sun, lightning and neon lights have it. In medicine: the liquid part of blood.|
+PARADIGME|The main way of thinking, which sets what is seen as normal or true in a field at a given time.|The Copernican revolution changed the paradigm of astronomy.
+SYLLOGISME|A logical argument in three steps: two starting statements (premises) and a conclusion that follows.|All men are mortal; Socrates is a man; so Socrates is mortal.
+DIALECTIQUE|The art of reasoning by putting opposite ideas against each other (thesis, antithesis) to reach a richer idea (synthesis).|
+GENETTE|A small meat-eating animal, slim, spotted, with a long ringed tail. It lives mostly in Africa and southern Europe, and hunts at night.|
+HYGROMÈTRE|A tool that measures how wet the air is. The simplest ones use a hair, which gets longer when the air is humid.|
+LOIR|A small rodent with a long bushy tail. It sleeps all winter in a hole. In French, "sleep like a dormouse" means sleep very well.|
+LEVRAUT|A young hare, before it is an adult.|
+ISARD|The name for the chamois in the Pyrenees: a kind of mountain goat with horns curved like hooks.|
+MOUFLON|A wild mountain sheep. The male has big curled horns. It lives in Corsica and Sardinia, among other places.|
+SIROCCO|A hot, dry wind from the Sahara. It blows over the Mediterranean and can fill the air with red sand.|
+ARC-BOUTANT|A half arch built outside a Gothic cathedral. It balances the push of the roof and holds up the walls. Notre-Dame in Paris has many.|
+PLÉIADES|A group of young blue stars in the constellation Taurus, visible to the naked eye. It is also called the Seven Sisters.|
+CROMLECH|A circle of menhirs (tall standing stones) from prehistory. The word comes from Breton.|
+NÉOLITHIQUE|A period of prehistory, the "polished stone age". Humans became farmers, herders and settled in one place. They made pottery.|
+ANION|An atom or molecule that has gained electrons, so it has a negative electric charge.|Chloride Cl⁻ is an anion.
+BORE|Chemical element number 5 (symbol B). It is found in boric acid, heat-proof glass and some fertilisers.|
+DIFFRACTION|The spreading of a wave (light, sound, water) when it meets an obstacle or goes through a very small opening.|
+GYROSCOPE|A device with a wheel that spins very fast and keeps its direction. It helps keep ships and planes steady, and it is inside phones.|
+IONISATION|Turning atoms or molecules into ions by taking away or adding electrons.|
+MICRON|One thousandth of a millimetre, written µm. A hair is about 70 microns thick.|
+POLYMÈRE|A very large molecule made by repeating the same small unit. Plastics, rubber and DNA are polymers.|
+PROTOZOAIRE|A living thing made of only one cell, but with a real nucleus, like the amoeba or the paramecium. Some cause diseases, like malaria.|
+RUBIDIUM|A soft, very reactive metal (number 37, symbol Rb) that catches fire in water. Used in some atomic clocks.|
+SUBLIMATION|When a solid turns straight into gas without becoming liquid.|Dry ice "smokes" by sublimation.
+OLÉODUC|A long pipe, buried or on the ground, that carries crude oil over long distances.|
+COCCYX|A small bone at the end of the spine. It is what remains of the tail of our far ancestors.|
+MÉNISQUE|A small crescent-shaped piece of cartilage in the knee. It softens shocks between the thigh bone and the shin bone. Athletes often tear it.|
+MUQUEUSE|A thin wet skin inside the nose, mouth or gut. It makes mucus to protect them.|
+PÉRONÉ|A long, thin bone in the leg, on the outside, next to the tibia.|
+SCOLIOSE|A bending of the spine to the side, with a small twist. It often appears in the teenage years.|
+ABROGER|To officially cancel a law or a rule, by a decision of the authority that made it.|The law is repealed by a new text.
+ASSIGNATION|A legal paper given by a bailiff to call someone to a trial. We also say "assignation à résidence" (house arrest).|
+ORATORIO|A large piece of music for choir, soloists and orchestra, often on a religious theme, played with no stage or costumes. Handel's Messiah is one.|
+PICCOLO|A very small flute that plays one octave higher than the normal flute. The word means "small" in Italian.|
+PIZZICATO|A music instruction: play by plucking the strings with your fingers instead of using the bow.|
+RONDO|A musical form where the same tune comes back many times, between different verses.|
+DIPHTONGUE|A vowel whose sound changes inside one syllable, as in the English word "bike". It is rare in French.|
+BASTINGAGE|A railing around the deck of a ship, so that people do not fall into the water.|The passengers lean on the rail to see the port.
+CABESTAN|A winch with an upright axis, used on a ship to lift the anchor or pull heavy ropes.|
+CHAMBELLAN|A court officer in charge of the king's room, and later of rules and ceremonies.|
+CONCORDAT|An agreement between a state and the pope about the place of the Catholic Church in the country. Napoleon signed one in 1801.|
+ÉCHEVIN|A town magistrate before the French Revolution. In Belgium it is still the title of a deputy mayor.|
+HÉRALDIQUE|About coats of arms, or the study of them: their colours, shapes and rules of description.|
+HOPLITE|A heavily armed soldier in ancient Greece (helmet, round shield, spear). He fought in tight lines called a phalanx.|
+OLIGARCHIE|A system where power belongs to a small number of people (rich, a family, a party).|
+PLÉBÉIEN|In ancient Rome, a member of the plebs, the common people, as opposed to the patricians. Figuratively: with common or popular taste.|
+PLÉBISCITE|A vote where all the people answer yes or no to one question, often to approve a leader. Napoleon III held several.|
+SUZERAIN|A feudal lord with vassals who owed him loyalty and service in return for land and protection.|
+TRIUMVIRAT|A government of three men. In Rome, the first one was Caesar, Pompey and Crassus.|
+BOLCHEVIK|A Russian revolutionary from Lenin's group, who took power in 1917. The word means "majority" in Russian.|
+CROMWELL|Oliver Cromwell (1599-1658), leader of the English Parliament's army. He had King Charles I executed and ruled England as Lord Protector.|
+FRONDE|A revolt of judges and great lords against minister Mazarin and the regent Anne of Austria, from 1648 to 1653, when Louis XIV was a child.|
+MAZARIN|An Italian-born cardinal, minister of Louis XIII, then main adviser to the regent Anne of Austria. He trained the young Louis XIV and faced the Fronde.|
+PÉRICLÈS|An Athenian statesman of the 5th century BC. Under him Athens had its golden age: democracy, arts, the Parthenon.|
+BAKOU|The capital of Azerbaijan, a port on the Caspian Sea and a big oil city.|
+NICOSIE|The capital of Cyprus. It is the only capital in Europe still split in two by a dividing line.|
+VILNIUS|The capital of Lithuania, known for its baroque old town.|
+YANGTSÉ|The longest river in Asia (about 6,300 km). It crosses China and is also called the Blue River. The Three Gorges Dam is on it.|
+STROMBOLI|An island and volcano north of Sicily, almost always in light eruption. It is called the lighthouse of the Mediterranean.|
+MATTERHORN|The German name of the Cervin, a pyramid-shaped mountain 4,478 m high, on the border of Switzerland and Italy.|
+NAMIB|A coastal desert in Namibia, along the Atlantic Ocean. It is one of the oldest in the world and famous for its giant red dunes.|
+ATACAMA|A desert in northern Chile and one of the driest in the world. Some places almost never get rain. Its clear sky attracts big observatories.|
+BOTSWANA|A country in southern Africa with no coast, famous for the Okavango delta and its elephants. Its capital is Gaborone.|
+OCTOSYLLABE|A line of verse with eight syllables, often used in songs and simple poems.|
+HÉMISTICHE|Half a line of verse, split from the other half by a pause (the caesura). The alexandrine has two halves of six syllables.|
+CALLIGRAMME|A poem whose letters are placed to form a picture linked to its subject (a tower, rain...). Apollinaire made them famous.|
+ACROSTICHE|A poem where the first letters of each line, read from top to bottom, make a word or a name.|
+THÉSAURUS|A book or database that sorts words by idea and synonym, to help you find the best word.|
+ÉPIGRAPHE|A quote placed at the start of a book or a chapter to set its tone. Also: writing carved on a monument.|
+CALAME|A reed cut to a point, used as a pen in ancient times and in the East to write with ink.|
+MALLARMÉ|Stéphane Mallarmé (1842-1898), French symbolist poet, author of L'Après-midi d'un faune and Un coup de dés jamais n'abolira le hasard.|
+VIGNY|Alfred de Vigny (1797-1863), French romantic writer. He wrote poems like La Mort du loup and the play Chatterton.|
+NERVAL|Gérard de Nerval (1808-1855), French romantic poet and storyteller, author of Sylvie and Les Chimères.|
+GIONO|Jean Giono (1895-1970), a writer from Provence, author of Regain, Colline and Le Hussard sur le toit.|
+SOPHOCLE|A tragic poet of Athens in the 5th century BC, author of Oedipus the King and Antigone.|
+ESCHYLE|The first great Greek tragic poet, in the 5th century BC: The Persians, the Oresteia.|
+EURIPIDE|A Greek tragic poet of the 5th century BC, known for his heroines: Medea, The Trojan Women, The Bacchae.|
+ARISTOPHANE|An Athenian comic writer (5th-4th century BC) who made fun of powerful people in The Frogs, The Clouds or Lysistrata.|
+LAVIS|A way of drawing or painting with ink or colour mixed with a lot of water. It gives clear shades and soft gradients.|
+CAMÉE|A fine stone with several coloured layers, cut in relief: the picture stands out in light colour on a dark background. Used for brooches and jewels.|
+FAUVISME|A painting movement born in 1905: pure, bright and bold colours. Matisse and Derain are the main names. A critic spoke of a "cage of wild beasts".|
+VERMEER|A Dutch painter of the 17th century, who lived in Delft. He painted indoor scenes full of soft light, like The Milkmaid or Girl with a Pearl Earring.|
+DÜRER|Albrecht Dürer (1471-1528), German painter and engraver of the Renaissance, famous for prints like Melencolia I.|
+GIOTTO|A painter and architect from Florence (around 1267-1337), seen as a forerunner of the Renaissance. His figures have volume and feelings.|
+UFFIZI|An art gallery in Florence, one of the biggest museums in the world, full of Renaissance masterpieces, like Botticelli's Birth of Venus.|
+HERMITAGE|A huge museum in Saint Petersburg, in the former Winter Palace of the tsars, with millions of works.|

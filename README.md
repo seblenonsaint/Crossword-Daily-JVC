@@ -20,6 +20,9 @@ Le jeu s'ouvre depuis **🧩 Mots du jour**, à droite de la barre « Liste des 
 - **Tactile** : touchez une case ou une définition ; ‹ › (barre de définition) change de mot.
 - Une nouvelle grille 11 × 11 chaque jour à minuit (heure de Paris), identique pour tous. Un mot juste se verrouille tout seul.
 
+## Comprendre le mot (depuis le 26/12/2026)
+Une fois un mot trouvé, le bouton **💡 Comprendre** apparaît à côté de sa définition. Il ouvre une fiche : explication simple, exemple, et liens vers Wiktionnaire, CNRTL et Wikipédia (ouverts dans un nouvel onglet, seulement si vous cliquez). Les flèches « Mot précédent / suivant » parcourent les mots déjà trouvés ; Échap ferme la fiche. Tous les mots du dictionnaire (2 901) sont expliqués. Le bouton **🌐 EN** de la fiche affiche le texte en **anglais simple (niveau B1)** pour les non-francophones ou ceux qui apprennent le français ; **🌐 FR** revient au français. Le choix est mémorisé sur l'appareil.
+
 ## Grilles précédentes
 Les flèches ‹ › (ou la liste déroulante) en haut du panneau permettent de rejouer toutes les grilles passées depuis le défi n°1. Chaque jour garde sa progression et son chrono. **Une grille d'archive ne compte pas dans la série** : la série ne récompense que les grilles terminées le jour même.
 
@@ -41,6 +44,8 @@ Pour proposer un mot, ouvrez un ticket (*Issues*) au format `MOT|indice|force`, 
 Pour effacer toutes vos données du jeu (progression, statistiques, série), dans la console du navigateur (`Ctrl + Maj + J`) : `Object.keys(localStorage).filter(k=>k.startsWith('cdj:')).forEach(k=>localStorage.removeItem(k))`, puis recharger la page.
 
 ## Vie privée
+Les explications sont embarquées dans le script : il ne contacte aucun serveur. Seuls les liens « Pour aller plus loin » mènent à des sites extérieurs, et uniquement si vous cliquez dessus.
+
 Aucune donnée n'est envoyée : le script n'utilise aucun serveur. Votre progression est stockée dans le navigateur (clés commençant par `cdj:`). Vider les données du site jeuxvideo.com l'efface. Le script ne lit ni ne poste aucun message.
 
 ## Limites

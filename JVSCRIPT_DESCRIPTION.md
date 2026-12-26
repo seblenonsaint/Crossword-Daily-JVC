@@ -15,6 +15,7 @@ Un bouton « Mots du jour » apparaît à côté du titre du forum (« Forum Bla
 - Tapez vos lettres. **Les accents comptent** (ÉTÉ n'est pas ETE) : touches mortes ou barre d'accents sous la grille. Un mot juste se verrouille tout seul.
 - Score simple et affiché : temps de jeu + 30 s par indice + 15 s par vérification. Plus bas = mieux.
 - **Grilles précédentes** : rejouez tous les anciens défis avec les flèches ‹ › (elles ne comptent pas dans la série).
+- **💡 Comprendre le mot (nouveau, dès le 26/12)** : une fois un mot trouvé, un bouton ouvre une fiche avec une explication simple, un exemple et des liens vers des dictionnaires. Tous les mots sont expliqués (2 901), avec une version **anglaise simple (B1)** accessible par un petit bouton 🌐 EN.
 - Série de jours terminés, record et meilleur temps.
 - Bouton « Partager » : copie un résultat sans spoiler.
 
