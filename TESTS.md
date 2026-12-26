@@ -8,7 +8,7 @@ Environnement : Node v22.22.2, Chromium headless (chromium-1194) piloté par Pla
 node tests/generator.test.js       # 31 tests : dictionnaire, accents, forces, mélange, dates, générateur (400 jours)
 node tests/browser.test.js         # 192 tests navigateur (nécessite playwright + chromium)
 node tests/v2.test.js              # moteur v2 : rotation, mots composés, anciennes grilles
-node tests/learn.test.js           # 45 tests « Comprendre le mot » (v1.2.0) : activation à minuit Paris, fiche, accessibilité, réseau, mobile, version anglaise
+node tests/learn.test.js           # 45 tests « Comprendre le mot » (v2.0.0) : activation à minuit Paris, fiche, accessibilité, réseau, mobile, version anglaise
 node tools/check-explic.js         # validation des explications FR et EN (words/explic, words/explic-en)
 ```
 

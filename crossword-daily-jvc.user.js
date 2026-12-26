@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Crossword Daily JVC
 // @namespace    https://jvscript.fr/
-// @version      1.2.0
+// @version      2.0.0
 // @description  Mots croisés quotidiens sur les forums JVC : une grille par jour, identique pour tout le monde. Chrono, série et partage du résultat, 100 % local.
 // @match        https://www.jeuxvideo.com/forums/*
 // @match        https://jeuxvideo.com/forums/*
@@ -19,7 +19,7 @@
 // ==/UserScript==
 
 /*
- * Crossword Daily JVC — v1.2.0
+ * Crossword Daily JVC — v2.0.0
  *
  * Aucune requête réseau, aucune donnée envoyée : tout reste dans le localStorage
  * du navigateur. La grille du jour est calculée à partir de la date (fuseau
@@ -35,7 +35,7 @@
   if (document.getElementById('cdj-panel')) return; // garde anti double injection
 
   /* <pure> — bloc sans accès au DOM, extrait tel quel par les tests Node */
-  const VERSION = '1.2.0';
+  const VERSION = '2.0.0';
   // Alphabet français : majuscules accentuées comprises, en Unicode NFC (é = U+00E9, jamais « e » + accent combinant).
   // Les ligatures œ / æ sont saisies comme deux lettres (OE, AE), comme dans une grille classique.
   const STRICT_RE = /^[A-ZÀÂÄÇÉÈÊËÎÏÔÖÙÛÜŸ]$/;

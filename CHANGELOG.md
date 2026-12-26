@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.0 — « 💡 Comprendre le mot » (mise en service le 26/12/2026 à minuit, heure de Paris)
+## 2.0.0 — « 💡 Comprendre le mot » + version anglaise B1 (en service depuis le 26/12/2026, heure de Paris ; numérotée 2.0.0 au lieu de 1.2.0)
 - **Nouveau bouton « 💡 Comprendre »** à côté de chaque mot trouvé : ouvre une fiche avec une explication simple (vulgarisation), un exemple, la taille et la force du mot, et des liens vers Wiktionnaire, CNRTL et Wikipédia.
 - **2 901 explications rédigées** : tout le dictionnaire (forces 1 à 6). Un mot sans explication afficherait l'indice et les liens dictionnaires.
 - **Activation programmée** : `LEARN_FROM = '2026-12-26'` (date du jour à Paris). Avant, le script se comporte comme la 1.1.0.
@@ -9,7 +9,7 @@
 - **Aucune requête réseau du script** ; liens externes en `target="_blank" rel="noopener noreferrer"`, ouverts seulement sur clic.
 - **Grilles inchangées** (400 jours comparés à la 1.1.0).
 - Outils : `tools/check-explic.js`, `tools/embed-explic.js` ; sources dans `words/explic/`. Tests : `tests/learn.test.js` (45).
-- Fiche détaillée : `FICHE_VERSION_1.2.0.md`. L'ancienne version 1.1.0 est conservée dans `old/`.
+- Fiche détaillée : `FICHE_VERSION_2.0.0.md`. L'ancienne version 1.1.0 est conservée dans `old/`.
 
 ## 1.1.0 — 2 063 nouveaux mots, rotation sans répétition rapprochée, mots composés
 - **Dictionnaire : 838 → 2 901 mots** (2 063 nouveaux, tous uniques, force 1 à 6, orthographe et indice vérifiés par `tests/v2.test.js`). Littérature, arts, histoire, sciences, médecine, droit, musique, géographie, vocabulaire soutenu, métiers, nature, expressions. 137 sont des **mots composés** (`ARC-EN-CIEL`, `SOUS-COTÉ`, `AUJOURD'HUI`, `LIEU-DIT`…).

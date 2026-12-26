@@ -1,4 +1,4 @@
-# Fiche descriptive — Crossword Daily JVC v1.2.0
+# Fiche descriptive — Crossword Daily JVC v2.0.0
 **Nouveauté : « 💡 Comprendre le mot »** · Mise en service : **samedi 26 décembre 2026 à 00 h 00, heure de Paris**
 Version précédente : 1.1.0 (15 novembre 2026, mise en service du nouveau moteur le 16/11/2026).
 Document rédigé le 25 décembre 2026 pour te permettre de t'y retrouver : *quoi de neuf, qu'est-ce qui a changé, où c'est dans le code, comment publier, comment ajouter des explications.*
@@ -27,11 +27,11 @@ Document rédigé le 25 décembre 2026 pour te permettre de t'y retrouver : *quo
 | 9 | Tests | `tests/learn.test.js` : 45 tests (voir §7). |
 | 10 | Bouton 🌐 EN / FR | Dans la fiche, à côté de la croix : discret (légèrement estompé, s'éclaire au survol / focus), 38 px de haut minimum pour le tactile, accessible au clavier, `aria-label` traduit, attribut `lang` de la fiche mis à jour (lecteurs d'écran). Le focus reste sur le bouton après la bascule. Mémorisé dans `localStorage` (`cdj:learn-lang`). |
 | 11 | 2 901 textes anglais B1 | Explication et exemple de chaque mot, en phrases courtes et vocabulaire courant, avec la traduction du mot quand elle aide (« A cat. »). Sources : `words/explic-en/`. Les titres et libellés de la fiche (En bref, Exemple, Pour aller plus loin…) sont aussi traduits. |
-| 12 | Cette fiche | `FICHE_VERSION_1.2.0.md`. |
+| 12 | Cette fiche | `FICHE_VERSION_2.0.0.md`. |
 
 ## 3. Ce qui a été modifié (et ce qui ne l'a PAS été)
 **Modifié dans `crossword-daily-jvc.user.js` :**
-- `@version` et `VERSION` : `1.1.0` → `1.2.0`.
+- `@version` et `VERSION` : `1.1.0` → `2.0.0`.
 - Un bloc de données `/* <explain> */ … /* </explain> */` (les 2 901 explications), juste après le dictionnaire v2, **dans le bloc pur** (`<pure>`) pour que les tests puissent le lire.
 - Dans le bloc pur : `LEARN_FROM`, `learnActive()`, `explainOf()`, `learnLinks()`.
 - Interface : `syncLearnButtons()` (ajoute / retire les boutons), `buildLearn()` / `fillLearn()` / `showLearn()` / `hideLearn()` (la fiche), le CSS correspondant (`#cdj-learn…`, `button.learn`).
@@ -46,7 +46,7 @@ Document rédigé le 25 décembre 2026 pour te permettre de t'y retrouver : *quo
 - `LEARN_FROM = '2026-12-26'` : le bouton est créé seulement si la **date du jour à Paris** (fonction `parisDate()`, la même que celle qui change la grille) est ≥ cette date. Donc : **dès 00 h 00 à Paris le 26/12**, quel que soit le fuseau de l'ordinateur du joueur.
 - Le test vérifie : 25/12 à 23 h 59 → rien ; 26/12 à 00 h 00 → actif.
 - Un joueur dont la page est restée ouverte pendant minuit voit le bouton à la prochaine mise à jour de la grille (ou à l'actualisation de la page).
-- **À faire de ton côté :** publier la v1.2.0 sur GitHub / JVScript **avant minuit** (idéalement ce soir). Les joueurs reçoivent la mise à jour selon le rythme de leur gestionnaire de scripts (Tampermonkey vérifie en général une fois par jour). Ceux qui auraient la v1.1.0 pendant quelques heures n'auront simplement pas encore le bouton.
+- **À faire de ton côté :** publier la v2.0.0 sur JVScript. Le script est actif dès sa mise en ligne (la date d’activation, le 26/12/2026, est passée).
 - Pour décaler la date : modifier la seule ligne `const LEARN_FROM = '…';`, puis republier.
 
 ## 5. Vie privée et sécurité
@@ -79,8 +79,8 @@ Couverture actuelle : F1 226/226 · F2 663/663 · F3 760/760 · F4 549/549 · **
 Le nouveau fichier vérifie : date d'activation (veille 23 h 59 / minuit pile), 2 901 explications valides, tout le dictionnaire couvert, **400 grilles identiques à la v1.1.0**, bouton absent avant résolution, bouton présent après, ouverture / fermeture de la fiche, Échap (ferme la fiche seule), retour du focus, navigation, repli sans explication, piège du clavier (Tab), liens sûrs, absence de requête réseau et d'erreur JS, rendu mobile 375 px (fiche en bas d'écran, sans défilement horizontal), et pour l'anglais : 2 901 textes EN présents, bouton de langue, bascule FR/EN, `lang="en"`, focus conservé, choix mémorisé et retrouvé à la réouverture.
 
 ## 8. Publier (pas à pas)
-1. Remplacer `crossword-daily-jvc.user.js` dans le dépôt GitHub `seblenonsaint/Crossword-Daily-JVC` par la version 1.2.0 ; ajouter les dossiers `words/explic/` et `words/explic-en/`, les deux outils, le test et cette fiche ; mettre à jour `CHANGELOG.md`, `README.md`, `TESTS.md`, `JVSCRIPT_DESCRIPTION.md`.
-2. Sur JVScript.fr : passer la **version à 1.2.0** et coller la nouvelle description (`JVSCRIPT_DESCRIPTION.md`).
+1. Remplacer `crossword-daily-jvc.user.js` dans le dépôt GitHub `seblenonsaint/Crossword-Daily-JVC` par la version 2.0.0 ; ajouter les dossiers `words/explic/` et `words/explic-en/`, les deux outils, le test et cette fiche ; mettre à jour `CHANGELOG.md`, `README.md`, `TESTS.md`, `JVSCRIPT_DESCRIPTION.md`.
+2. Sur JVScript.fr : passer la **version à 2.0.0** et coller la nouvelle description (`JVSCRIPT_DESCRIPTION.md`).
 3. Contrôle rapide après publication : installer le script, ouvrir la grille, trouver un mot → le bouton doit apparaître **à partir du 26/12/2026**. Pour tester avant, utiliser le mode testeur (voir `NOTES_ADMIN.md`) n'active pas le bouton : il dépend de la vraie date.
 4. L'ancienne version reste archivée dans `old/crossword-daily-jvc.v1.1.0.user.js` (et la 1.0.0 dans `old/`).
 
@@ -96,13 +96,13 @@ Le nouveau fichier vérifie : date d'activation (veille 23 h 59 / minuit pile), 
 
 ## 10. Où est quoi
 ```
-crossword-daily-jvc.user.js     le script (v1.2.0)
+crossword-daily-jvc.user.js     le script (v2.0.0)
 words/explic/*.txt              sources des explications FR (à éditer)
 words/explic-en/*.txt           sources des textes anglais B1 (à éditer)
 tools/check-explic.js           validation des explications
 tools/embed-explic.js           intégration dans le script
 tests/learn.test.js             tests de la nouvelle fonction
-FICHE_VERSION_1.2.0.md          ce document
-CHANGELOG.md                    historique (entrée 1.2.0 ajoutée)
+FICHE_VERSION_2.0.0.md          ce document
+CHANGELOG.md                    historique (entrée 2.0.0 ajoutée)
 old/                            anciennes versions
 ```
